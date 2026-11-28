@@ -4,7 +4,7 @@ import { User } from '../../models/index.js';
 import { AppError } from '../../utils/AppError.js';
 import { OTP_PURPOSES, ROLES } from '../../utils/constants.js';
 import { createOtp } from '../../services/otpService.js';
-import { sendEmail } from '../../services/emailService.js';
+import { trySendEmail } from '../../services/emailService.js';
 import { verificationCodeEmail } from '../../services/emailTemplates.js';
 
 // POST /api/v1/auth/register  (Public)
@@ -30,10 +30,16 @@ export async function register(req, res) {
   });
 
   const code = await createOtp(user._id, OTP_PURPOSES.VERIFY_ACCOUNT);
-  await sendEmail({ to: user.email, ...verificationCodeEmail(user.full_name, code) });
+  const emailSent = await trySendEmail(
+    { to: user.email, ...verificationCodeEmail(user.full_name, code) },
+    { label: 'verification code', userId: user._id },
+  );
 
+  // Still 201 when the email fails, because the account was created. The user can resend.
   res.status(201).json({
-    message: 'Account created. Check your email for a 6-digit verification code',
-    data: { user },
+    message: emailSent
+      ? 'Account created. Check your email for a 6-digit verification code'
+      : "Account created, but we couldn't send your code. Tap resend in a few minutes",
+    data: { user, email_sent: emailSent },
   });
 }
