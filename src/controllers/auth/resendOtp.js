@@ -2,7 +2,7 @@
 import { User } from '../../models/index.js';
 import { OTP_PURPOSES } from '../../utils/constants.js';
 import { createOtp } from '../../services/otpService.js';
-import { sendEmail } from '../../services/emailService.js';
+import { trySendEmail } from '../../services/emailService.js';
 import { verificationCodeEmail } from '../../services/emailTemplates.js';
 
 // POST /api/v1/auth/resend-otp  (Public)
@@ -15,7 +15,11 @@ export async function resendOtp(req, res) {
   if (user && !user.is_verified) {
     const code = await createOtp(user._id, OTP_PURPOSES.VERIFY_ACCOUNT);
     if (code) {
-      await sendEmail({ to: user.email, ...verificationCodeEmail(user.full_name, code) });
+      // Logged, not shown, so the reply doesn't reveal that the account exists
+      await trySendEmail(
+        { to: user.email, ...verificationCodeEmail(user.full_name, code) },
+        { label: 'verification code resend', userId: user._id },
+      );
     }
   }
 

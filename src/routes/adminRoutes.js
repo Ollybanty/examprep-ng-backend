@@ -11,6 +11,13 @@ import {
   updateUserRules,
   analyticsRules,
 } from '../validators/adminValidators.js';
+import {
+  createQuestionRules,
+  listAdminQuestionsRules,
+  getAdminQuestionRules,
+  updateQuestionRules,
+  changeQuestionStatusRules,
+} from '../validators/questionValidators.js';
 import { createQuestion } from '../controllers/admin/createQuestion.js';
 import { listAdminQuestions } from '../controllers/admin/listAdminQuestions.js';
 import { getAdminQuestion } from '../controllers/admin/getAdminQuestion.js';
@@ -28,14 +35,44 @@ import { getUsageAnalytics } from '../controllers/admin/getUsageAnalytics.js';
 
 const router = Router();
 
-router.post('/admin/questions', requireAuth, requireRole(ROLES.ADMIN), createQuestion);
-router.get('/admin/questions', requireAuth, requireRole(ROLES.ADMIN), listAdminQuestions);
-router.get('/admin/questions/:id', requireAuth, requireRole(ROLES.ADMIN), getAdminQuestion);
-router.patch('/admin/questions/:id', requireAuth, requireRole(ROLES.ADMIN), updateQuestion);
+router.post(
+  '/admin/questions',
+  requireAuth,
+  requireRole(ROLES.ADMIN),
+  createQuestionRules,
+  validate,
+  createQuestion,
+);
+router.get(
+  '/admin/questions',
+  requireAuth,
+  requireRole(ROLES.ADMIN),
+  listAdminQuestionsRules,
+  validate,
+  listAdminQuestions,
+);
+router.get(
+  '/admin/questions/:id',
+  requireAuth,
+  requireRole(ROLES.ADMIN),
+  getAdminQuestionRules,
+  validate,
+  getAdminQuestion,
+);
+router.patch(
+  '/admin/questions/:id',
+  requireAuth,
+  requireRole(ROLES.ADMIN),
+  updateQuestionRules,
+  validate,
+  updateQuestion,
+);
 router.patch(
   '/admin/questions/:id/status',
   requireAuth,
   requireRole(ROLES.ADMIN),
+  changeQuestionStatusRules,
+  validate,
   changeQuestionStatus,
 );
 router.post(
