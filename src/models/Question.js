@@ -36,6 +36,8 @@ const questionSchema = new Schema(
 
     status: { type: String, enum: Object.values(QUESTION_STATUS), default: QUESTION_STATUS.DRAFT },
     version: { type: Number, default: 1 }, // goes up each time a question is corrected
+    // Set on first publish and never cleared, so later edits are versioned
+    first_published_at: { type: Date, default: null },
     source: {
       type: String,
       enum: Object.values(QUESTION_SOURCES),
