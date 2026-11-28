@@ -45,6 +45,20 @@ async function sendWithBrevo({ to, subject, text, html }) {
   }
 }
 
+// Never throws, so a failed email can't turn a saved action into a 500.
+// Logs the user id, not the address, and returns whether the email went out.
+export async function trySendEmail(message, { label, userId } = {}) {
+  try {
+    await sendEmail(message);
+    return true;
+  } catch (err) {
+    console.error(
+      `Email failed (${label ?? 'email'}${userId ? `, user ${userId}` : ''}): ${err.message}`,
+    );
+    return false;
+  }
+}
+
 export async function sendEmail({ to, subject, text, html }) {
   if (!isEmailConfigured) {
     // Never print emails in production: they contain login codes and invite links

@@ -66,6 +66,9 @@ paths:
         Teachers start as `pending` until an admin approves them.
         Phone is optional, must be Nigerian, and is saved as `+234...`.
         Rate limit: 10 requests per 15 minutes.
+
+        If the code email can't be sent, the account is still created (201) with `email_sent: false`.
+        Show the same "enter your code" screen and suggest tapping resend in a few minutes.
       security: []
       requestBody:
         required: true
@@ -86,7 +89,7 @@ paths:
                 role: { type: string, enum: [student, teacher], default: student }
       responses:
         '201':
-          description: Account created, code sent
+          description: Account created. `email_sent` says whether the code went out.
           content:
             application/json:
               schema:
@@ -101,6 +104,7 @@ paths:
                     type: object
                     properties:
                       user: { $ref: '#/components/schemas/User' }
+                      email_sent: { type: boolean, example: true }
         '400': { $ref: '#/components/responses/ValidationError' }
         '409':
           description: Email or phone already used
@@ -1460,7 +1464,9 @@ paths:
     patch:
       tags: [Admin users]
       summary: Approve or reject a teacher
-      description: Emails the teacher the result. An admin can change a decision later.
+      description: |
+        Emails the teacher the result. An admin can change a decision later.
+        If the email can't be sent, the decision is still saved and `email_sent` is false.
       parameters:
         - $ref: '#/components/parameters/Id'
       requestBody:
@@ -1474,10 +1480,18 @@ paths:
                 decision: { type: string, enum: [approved, rejected] }
       responses:
         '200':
-          description: Decision saved and email sent
+          description: Decision saved. `email_sent` says whether the teacher was emailed.
           content:
             application/json:
-              schema: { $ref: '#/components/schemas/UserResponse' }
+              schema:
+                type: object
+                properties:
+                  message: { type: string, example: Teacher approved }
+                  data:
+                    type: object
+                    properties:
+                      user: { $ref: '#/components/schemas/User' }
+                      email_sent: { type: boolean, example: true }
         '400': { $ref: '#/components/responses/ValidationError' }
         '401': { $ref: '#/components/responses/Unauthenticated' }
         '403': { $ref: '#/components/responses/Forbidden' }
@@ -1527,6 +1541,18 @@ paths:
                 {
                   error:
                     { code: EMAIL_ALREADY_REGISTERED, message: This email already has an account },
+                }
+        '503':
+          description: The invite email couldn't be sent, so no invite was created. Try again later.
+          content:
+            application/json:
+              example:
+                {
+                  error:
+                    {
+                      code: EMAIL_UNAVAILABLE,
+                      message: We couldn't send the invite email right now. Try again in a few minutes,
+                    },
                 }
 
   /admin/users:

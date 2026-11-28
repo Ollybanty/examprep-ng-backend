@@ -2,7 +2,7 @@
 import { User } from '../../models/index.js';
 import { AppError } from '../../utils/AppError.js';
 import { ROLES } from '../../utils/constants.js';
-import { sendEmail } from '../../services/emailService.js';
+import { trySendEmail } from '../../services/emailService.js';
 import { teacherReviewEmail } from '../../services/emailTemplates.js';
 
 // PATCH /api/v1/admin/teachers/:id/approval  (Admin)
@@ -21,7 +21,14 @@ export async function reviewTeacher(req, res) {
   teacher.teacher_status = decision;
   await teacher.save();
 
-  await sendEmail({ to: teacher.email, ...teacherReviewEmail(teacher.full_name, decision) });
+  // The decision is saved either way. The teacher also sees it on their next login.
+  const emailSent = await trySendEmail(
+    { to: teacher.email, ...teacherReviewEmail(teacher.full_name, decision) },
+    { label: `teacher ${decision}`, userId: teacher._id },
+  );
 
-  res.json({ message: `Teacher ${decision}`, data: { user: teacher } });
+  res.json({
+    message: emailSent ? `Teacher ${decision}` : `Teacher ${decision}, but we couldn't email them`,
+    data: { user: teacher, email_sent: emailSent },
+  });
 }

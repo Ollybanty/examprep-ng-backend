@@ -3,7 +3,7 @@ import { Assignment, ClassMember, Session } from '../models/index.js';
 import { AppError } from '../utils/AppError.js';
 import { ASSIGNMENT_STATUS, SESSION_MODES, SESSION_STATUS } from '../utils/constants.js';
 import { autoSubmitIfExpired, findRunningMock } from './sessionTimer.js';
-import { sendEmail } from './emailService.js';
+import { trySendEmail } from './emailService.js';
 import { newAssignmentEmail } from './emailTemplates.js';
 
 const FINISHED = [SESSION_STATUS.SUBMITTED, SESSION_STATUS.AUTO_SUBMITTED];
@@ -125,9 +125,9 @@ export async function notifyClassOfAssignment(assignment, classDoc, teacherName)
 
   for (const { student } of members) {
     if (!student?.is_active) continue;
-    try {
-      // One email each, so no student sees the others' addresses
-      await sendEmail({
+    // One email each, so no student sees the others' addresses
+    await trySendEmail(
+      {
         to: student.email,
         ...newAssignmentEmail(student.full_name, {
           teacherName,
@@ -136,9 +136,8 @@ export async function notifyClassOfAssignment(assignment, classDoc, teacherName)
           questionCount: assignment.question_ids.length,
           deadline: assignment.deadline,
         }),
-      });
-    } catch (err) {
-      console.error(`Assignment email to student ${student._id} failed: ${err.message}`);
-    }
+      },
+      { label: 'new assignment', userId: student._id },
+    );
   }
 }

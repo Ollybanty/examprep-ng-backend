@@ -5,7 +5,7 @@ import { User, AdminInvite } from '../../models/index.js';
 import { AppError } from '../../utils/AppError.js';
 import { RULES } from '../../utils/constants.js';
 import { hashToken } from '../../utils/token.js';
-import { sendEmail } from '../../services/emailService.js';
+import { trySendEmail } from '../../services/emailService.js';
 import { adminInviteEmail } from '../../services/emailTemplates.js';
 
 // POST /api/v1/admin/invites  (Admin)
@@ -30,7 +30,20 @@ export async function inviteAdmin(req, res) {
 
   // The real token only goes out in this email. The database only has its hash.
   const link = `${env.frontendUrl}/accept-invite?token=${token}`;
-  await sendEmail({ to: email, ...adminInviteEmail(req.user.full_name, link) });
+  const emailSent = await trySendEmail(
+    { to: email, ...adminInviteEmail(req.user.full_name, link) },
+    { label: 'admin invite' },
+  );
+
+  // The link only exists in the email, so an unsent invite is removed and the admin retries
+  if (!emailSent) {
+    await AdminInvite.deleteOne({ _id: invite._id });
+    throw new AppError(
+      503,
+      'EMAIL_UNAVAILABLE',
+      "We couldn't send the invite email right now. Try again in a few minutes",
+    );
+  }
 
   res.status(201).json({
     message: 'Invite sent',
