@@ -32,6 +32,8 @@ tags:
     description: How a student is doing per topic (students only)
   - name: Classes
     description: Teachers create classes, students join them with a code
+  - name: Admin questions
+    description: The question bank. Draft, Reviewed, Published, with version history (admins only)
   - name: Admin users
     description: Teacher approval, admin invites and user management (admins only)
 
@@ -498,6 +500,69 @@ paths:
                   data:
                     type: array
                     items: { $ref: '#/components/schemas/Exam' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+
+  /subjects:
+    get:
+      tags: [Catalog]
+      summary: List the active subjects
+      description: |
+        Sorted by name, each with the exams it's offered for. Pass `exam_id` to get only that
+        exam's subjects, e.g. for onboarding after the student picks JAMB or WAEC.
+        An unknown exam returns an empty list.
+      parameters:
+        - name: exam_id
+          in: query
+          schema: { $ref: '#/components/schemas/ObjectId' }
+      responses:
+        '200':
+          description: Active subjects
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        _id: { $ref: '#/components/schemas/ObjectId' }
+                        name: { type: string, example: Physics }
+                        code: { type: string, example: physics }
+                        exams:
+                          type: array
+                          items: { $ref: '#/components/schemas/NameAndCode' }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+
+  /topics:
+    get:
+      tags: [Catalog]
+      summary: List the topics in a subject
+      description: Active topics, sorted by name. An unknown subject returns an empty list.
+      parameters:
+        - name: subject_id
+          in: query
+          required: true
+          schema: { $ref: '#/components/schemas/ObjectId' }
+      responses:
+        '200':
+          description: The subject's topics
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        _id: { $ref: '#/components/schemas/ObjectId' }
+                        name: { type: string, example: Motion }
+                        subject: { $ref: '#/components/schemas/ObjectId' }
+        '400': { $ref: '#/components/responses/ValidationError' }
         '401': { $ref: '#/components/responses/Unauthenticated' }
 
   /years:
@@ -1555,6 +1620,242 @@ paths:
                     },
                 }
 
+  /admin/questions:
+    post:
+      tags: [Admin questions]
+      summary: Create a question (always as a draft)
+      description: |
+        Saved as `draft` with source `manual`. A `status` or `source` in the body is ignored:
+        publishing is a separate step, so every question is reviewed first.
+        The exam must be active, the subject offered for it, and the topic (if any) part of the subject.
+        `topic_id` and `explanation_text` can be left out on a draft, but publishing needs both.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/QuestionInput' }
+      responses:
+        '201':
+          description: Saved as a draft
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message: { type: string, example: Question saved as a draft }
+                  data:
+                    type: object
+                    properties:
+                      question: { $ref: '#/components/schemas/AdminQuestion' }
+        '400':
+          description: Validation failed, or the topic isn't part of the subject (`INVALID_TOPIC`)
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404':
+          description: '`EXAM_NOT_FOUND` or `SUBJECT_NOT_FOUND`'
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+    get:
+      tags: [Admin questions]
+      summary: List questions in any status
+      description: |
+        Newest first, with the correct answer and explanation. `search` looks in the question text.
+        `source=aloc&status=draft` is the review queue for imported questions.
+      parameters:
+        - name: status
+          in: query
+          schema: { type: string, enum: [draft, reviewed, published, flagged] }
+        - name: source
+          in: query
+          schema: { type: string, enum: [manual, csv, aloc] }
+        - name: exam_id
+          in: query
+          schema: { $ref: '#/components/schemas/ObjectId' }
+        - name: subject_id
+          in: query
+          schema: { $ref: '#/components/schemas/ObjectId' }
+        - name: topic_id
+          in: query
+          schema: { $ref: '#/components/schemas/ObjectId' }
+        - name: year
+          in: query
+          schema: { type: integer, example: 2021 }
+        - name: search
+          in: query
+          schema: { type: string, maxLength: 100 }
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/Limit'
+      responses:
+        '200':
+          description: One page of questions
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/AdminQuestion' }
+                  pagination: { $ref: '#/components/schemas/Pagination' }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+
+  /admin/questions/{id}:
+    get:
+      tags: [Admin questions]
+      summary: Get one question with its version history
+      description: '`versions` holds what the question said before each correction, newest first.'
+      parameters:
+        - $ref: '#/components/parameters/Id'
+      responses:
+        '200':
+          description: The question and its versions
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: object
+                    properties:
+                      question: { $ref: '#/components/schemas/AdminQuestion' }
+                      versions:
+                        type: array
+                        items: { $ref: '#/components/schemas/QuestionVersion' }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404':
+          description: No question with this id
+          content:
+            application/json:
+              example: { error: { code: QUESTION_NOT_FOUND, message: This question was not found } }
+    patch:
+      tags: [Admin questions]
+      summary: Edit a question
+      description: |
+        Send only the fields to change, plus an optional `reason`. The status doesn't change here.
+
+        **Versioning:** once a question has ever been published, a change to its content saves the
+        old content as a version first and increases `version`, so past answers stay explainable.
+        Drafts that were never published are edited without versions.
+
+        A question that has been published can't move to another exam or subject
+        (`409 QUESTION_ALREADY_PUBLISHED`). A published question must keep its explanation and topic.
+      parameters:
+        - $ref: '#/components/parameters/Id'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              allOf:
+                - $ref: '#/components/schemas/QuestionInput'
+                - type: object
+                  properties:
+                    reason: { type: string, maxLength: 300, example: The answer key was wrong }
+            example: { correct_option: B, reason: The answer key was wrong }
+      responses:
+        '200':
+          description: Updated, or "Nothing changed" if every value was the same
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message: { type: string, example: Question updated }
+                  data:
+                    type: object
+                    properties:
+                      question: { $ref: '#/components/schemas/AdminQuestion' }
+        '400':
+          description: Validation failed, `NOTHING_TO_UPDATE`, `INVALID_TOPIC`, or a published question would lose its explanation or topic
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404':
+          description: '`QUESTION_NOT_FOUND`, `EXAM_NOT_FOUND` or `SUBJECT_NOT_FOUND`'
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+        '409':
+          description: '`QUESTION_ALREADY_PUBLISHED`'
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+
+  /admin/questions/{id}/status:
+    patch:
+      tags: [Admin questions]
+      summary: Move a question between draft, reviewed and published
+      description: |
+        Allowed moves: draft to reviewed; reviewed to published or draft; published to draft
+        (unpublish); flagged to published or draft. There's no draft to published: review comes first.
+        Publishing needs an explanation and a topic, or it fails with a 400 naming what's missing.
+        Only a student report can flag a question.
+      parameters:
+        - $ref: '#/components/parameters/Id'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [status]
+              properties:
+                status: { type: string, enum: [draft, reviewed, published] }
+      responses:
+        '200':
+          description: Status changed
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message: { type: string, example: Question published }
+                  data:
+                    type: object
+                    properties:
+                      question: { $ref: '#/components/schemas/AdminQuestion' }
+        '400':
+          description: Bad status, or publishing without an explanation or topic
+          content:
+            application/json:
+              example:
+                {
+                  error:
+                    {
+                      code: VALIDATION_ERROR,
+                      message: A question cannot be published without an explanation,
+                    },
+                }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404':
+          description: No question with this id
+          content:
+            application/json:
+              example: { error: { code: QUESTION_NOT_FOUND, message: This question was not found } }
+        '409':
+          description: Already in that status (`NO_CHANGE`), or a move that isn't allowed (`INVALID_STATUS_CHANGE`)
+          content:
+            application/json:
+              example:
+                {
+                  error:
+                    {
+                      code: INVALID_STATUS_CHANGE,
+                      message: 'A draft question can only be moved to: reviewed',
+                    },
+                }
+
   /admin/users:
     get:
       tags: [Admin users]
@@ -1651,6 +1952,90 @@ components:
       type: string
       pattern: '^[a-f0-9]{24}$'
       example: 6650f1a2b3c4d5e6f7a8b9c0
+
+    QuestionInput:
+      type: object
+      required: [exam_id, subject_id, stem_text, options, correct_option]
+      properties:
+        exam_id: { $ref: '#/components/schemas/ObjectId' }
+        subject_id: { $ref: '#/components/schemas/ObjectId' }
+        topic_id:
+          allOf: [{ $ref: '#/components/schemas/ObjectId' }]
+          nullable: true
+          description: Needed to publish. null clears it.
+        year: { type: integer, nullable: true, minimum: 1970, example: 2021 }
+        stem_text: { type: string, maxLength: 2000, example: What is the SI unit of force? }
+        options:
+          type: array
+          minItems: 2
+          maxItems: 4
+          items:
+            type: object
+            required: [label, text]
+            properties:
+              label: { type: string, enum: [A, B, C, D] }
+              text: { type: string, maxLength: 500 }
+          example:
+            [
+              { label: A, text: Newton },
+              { label: B, text: Joule },
+              { label: C, text: Watt },
+              { label: D, text: Pascal },
+            ]
+        correct_option: { type: string, enum: [A, B, C, D], example: A }
+        explanation_text:
+          type: string
+          maxLength: 5000
+          description: Needed to publish
+          example: Force is measured in newtons (N).
+
+    AdminQuestion:
+      type: object
+      properties:
+        _id: { $ref: '#/components/schemas/ObjectId' }
+        exam: { $ref: '#/components/schemas/NameAndCode' }
+        subject: { $ref: '#/components/schemas/NameAndCode' }
+        topic:
+          type: object
+          nullable: true
+          properties:
+            _id: { $ref: '#/components/schemas/ObjectId' }
+            name: { type: string, example: Motion }
+        year: { type: integer, nullable: true, example: 2021 }
+        stem_text: { type: string }
+        options:
+          type: array
+          items:
+            type: object
+            properties:
+              label: { type: string, example: A }
+              text: { type: string, example: Newton }
+        correct_option: { type: string, example: A }
+        explanation_text: { type: string }
+        status: { type: string, enum: [draft, reviewed, published, flagged] }
+        version: { type: integer, example: 1 }
+        source: { type: string, enum: [manual, csv, aloc] }
+        first_published_at: { type: string, format: date-time, nullable: true }
+        created_by: { $ref: '#/components/schemas/ObjectId' }
+        created_at: { type: string, format: date-time }
+        updated_at: { type: string, format: date-time }
+
+    QuestionVersion:
+      type: object
+      properties:
+        _id: { $ref: '#/components/schemas/ObjectId' }
+        question: { $ref: '#/components/schemas/ObjectId' }
+        version: { type: integer, example: 1, description: The version this content was }
+        snapshot:
+          type: object
+          description: stem_text, options, correct_option, explanation_text, topic and year as they were
+        edited_by:
+          type: object
+          properties:
+            _id: { $ref: '#/components/schemas/ObjectId' }
+            full_name: { type: string, example: Oladele Ogunyemi }
+        reason: { type: string, example: The answer key was wrong }
+        created_at: { type: string, format: date-time }
 
     NameAndCode:
       type: object
