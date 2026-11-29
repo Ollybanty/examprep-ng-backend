@@ -1879,6 +1879,71 @@ paths:
         '401': { $ref: '#/components/responses/Unauthenticated' }
         '403': { $ref: '#/components/responses/Forbidden' }
 
+  /admin/questions/bulk-csv:
+    post:
+      tags: [Admin questions]
+      summary: Upload many questions from a CSV file
+      description: |
+        Send the file as multipart form data in the field `file` (a .csv, max 2 MB, max 500 rows).
+        Columns, as in `templates/questions-template.csv`: exam, subject, topic, year, stem_text,
+        option_a, option_b, option_c, option_d, correct_option, explanation_text.
+        Column order doesn't matter and headers like "Option A" work too.
+
+        - exam and subject can be a name or a code in any case (JAMB, WAEC, Physics, mathematics).
+          topic is the topic's name and is optional.
+        - option_a and option_b are needed, option_c and option_d are optional.
+        - year and explanation_text are optional. Publishing later needs an explanation and a topic.
+
+        Good rows are saved as drafts with source csv. Bad rows are skipped and listed in `errors`,
+        one entry per problem. Row numbers match the spreadsheet: the header is row 1. A question
+        already in the bank (same exam, subject and text) is skipped, so uploading the same file
+        twice is safe.
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [file]
+              properties:
+                file: { type: string, format: binary }
+      responses:
+        '201':
+          description: At least one question imported
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/BulkUploadResult' }
+              example:
+                message: Imported 48 questions as drafts. 2 rows were skipped, see errors
+                data:
+                  imported: 48
+                  failed: 2
+                  errors:
+                    - { row: 12, message: correct_option is missing }
+                    - { row: 30, message: this question is already in the bank }
+        '200':
+          description: Nothing imported, every row had a problem
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/BulkUploadResult' }
+        '400':
+          description: |
+            The file itself is wrong: `INVALID_FILE` (no file, not a .csv, over 2 MB), `INVALID_CSV`
+            (can't be read, e.g. a quote never closed), `EMPTY_CSV`, `MISSING_COLUMNS` or
+            `TOO_MANY_ROWS` (over 500, nothing is saved)
+          content:
+            application/json:
+              example:
+                {
+                  error:
+                    {
+                      code: MISSING_COLUMNS,
+                      message: 'The file is missing these columns: option_c, option_d. Use the template.',
+                    },
+                }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+
   /admin/questions/{id}:
     get:
       tags: [Admin questions]
@@ -2361,6 +2426,23 @@ components:
         resolved_at: { type: string, format: date-time, nullable: true }
         created_at: { type: string, format: date-time }
         updated_at: { type: string, format: date-time }
+
+    BulkUploadResult:
+      type: object
+      properties:
+        message: { type: string }
+        data:
+          type: object
+          properties:
+            imported: { type: integer, description: Questions saved as drafts }
+            failed: { type: integer, description: Rows skipped }
+            errors:
+              type: array
+              items:
+                type: object
+                properties:
+                  row: { type: integer, example: 12 }
+                  message: { type: string, example: correct_option is missing }
 
     NameAndCode:
       type: object
