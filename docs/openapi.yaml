@@ -26,6 +26,8 @@ tags:
     description: The logged in user's own account
   - name: Catalog
     description: Exams, subjects and topics
+  - name: Questions
+    description: Browsing published questions and bookmarks (students only)
   - name: Sessions
     description: Practice sessions and CBT mocks (students only)
   - name: Analytics
@@ -564,6 +566,115 @@ paths:
                         subject: { $ref: '#/components/schemas/ObjectId' }
         '400': { $ref: '#/components/responses/ValidationError' }
         '401': { $ref: '#/components/responses/Unauthenticated' }
+
+  /questions:
+    get:
+      tags: [Questions]
+      summary: Browse published questions
+      description: |
+        Newest first, without answers or explanations (those come after answering in a session).
+        `is_bookmarked` says whether this student saved each one. Up to 50 per page.
+      parameters:
+        - name: exam_id
+          in: query
+          schema: { $ref: '#/components/schemas/ObjectId' }
+        - name: subject_id
+          in: query
+          schema: { $ref: '#/components/schemas/ObjectId' }
+        - name: topic_id
+          in: query
+          schema: { $ref: '#/components/schemas/ObjectId' }
+        - name: year
+          in: query
+          schema: { type: integer, example: 2021 }
+        - $ref: '#/components/parameters/Page'
+        - name: limit
+          in: query
+          schema: { type: integer, minimum: 1, maximum: 50, default: 20 }
+      responses:
+        '200':
+          description: One page of questions
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      allOf:
+                        - $ref: '#/components/schemas/StudentQuestion'
+                        - type: object
+                          properties:
+                            is_bookmarked: { type: boolean }
+                  pagination: { $ref: '#/components/schemas/Pagination' }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+
+  /questions/{id}/bookmark:
+    post:
+      tags: [Questions]
+      summary: Bookmark a question, or remove the bookmark
+      description: |
+        One button that toggles. The reply says the new state, so set the icon from it.
+        Adding needs a published question. Removing works even if the question was unpublished since.
+      parameters:
+        - $ref: '#/components/parameters/Id'
+      responses:
+        '200':
+          description: Bookmark removed
+          content:
+            application/json:
+              example: { message: Bookmark removed, data: { bookmarked: false } }
+        '201':
+          description: Bookmarked
+          content:
+            application/json:
+              example: { message: Question bookmarked, data: { bookmarked: true } }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404':
+          description: No published question with this id
+          content:
+            application/json:
+              example: { error: { code: QUESTION_NOT_FOUND, message: This question was not found } }
+
+  /bookmarks:
+    get:
+      tags: [Questions]
+      summary: My bookmarked questions
+      description: |
+        Most recently saved first, without answers. Questions that were flagged or unpublished
+        while being fixed are hidden, and come back once republished.
+      parameters:
+        - name: subject_id
+          in: query
+          schema: { $ref: '#/components/schemas/ObjectId' }
+        - $ref: '#/components/parameters/Page'
+        - name: limit
+          in: query
+          schema: { type: integer, minimum: 1, maximum: 50, default: 20 }
+      responses:
+        '200':
+          description: One page of bookmarks
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        bookmarked_at: { type: string, format: date-time }
+                        question: { $ref: '#/components/schemas/StudentQuestion' }
+                  pagination: { $ref: '#/components/schemas/Pagination' }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
 
   /years:
     get:
@@ -1952,6 +2063,29 @@ components:
       type: string
       pattern: '^[a-f0-9]{24}$'
       example: 6650f1a2b3c4d5e6f7a8b9c0
+
+    StudentQuestion:
+      type: object
+      description: A question as students see it before answering. No correct_option or explanation_text.
+      properties:
+        _id: { $ref: '#/components/schemas/ObjectId' }
+        exam: { $ref: '#/components/schemas/NameAndCode' }
+        subject: { $ref: '#/components/schemas/NameAndCode' }
+        topic:
+          type: object
+          nullable: true
+          properties:
+            _id: { $ref: '#/components/schemas/ObjectId' }
+            name: { type: string, example: Motion }
+        year: { type: integer, nullable: true, example: 2021 }
+        stem_text: { type: string, example: What is the SI unit of force? }
+        options:
+          type: array
+          items:
+            type: object
+            properties:
+              label: { type: string, example: A }
+              text: { type: string, example: Newton }
 
     QuestionInput:
       type: object

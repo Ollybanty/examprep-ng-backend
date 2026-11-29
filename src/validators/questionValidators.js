@@ -115,3 +115,29 @@ export const listAdminQuestionsRules = [
 ];
 
 export const getAdminQuestionRules = [idParamRule];
+
+// Students get at most 50 a page
+const STUDENT_PAGE_MAX = 50;
+const studentPaginationRules = [
+  query('page').optional().isInt({ min: 1 }).withMessage('page must be 1 or more').toInt(),
+  query('limit')
+    .optional()
+    .isInt({ min: 1, max: STUDENT_PAGE_MAX })
+    .withMessage(`limit must be between 1 and ${STUDENT_PAGE_MAX}`)
+    .toInt(),
+];
+
+export const listQuestionsRules = [
+  query('exam_id').optional().isMongoId().withMessage('exam_id is not valid'),
+  query('subject_id').optional().isMongoId().withMessage('subject_id is not valid'),
+  query('topic_id').optional().isMongoId().withMessage('topic_id is not valid'),
+  query('year').optional().isInt({ min: 1970, max: 2100 }).withMessage('year is not valid').toInt(),
+  ...studentPaginationRules,
+];
+
+export const toggleBookmarkRules = [idParamRule];
+
+export const listBookmarksRules = [
+  query('subject_id').optional().isMongoId().withMessage('subject_id is not valid'),
+  ...studentPaginationRules,
+];
