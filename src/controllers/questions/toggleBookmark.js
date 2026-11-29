@@ -1,16 +1,30 @@
-// to be handled by: Taiwo Ganiyu
-import { notImplemented } from '../../utils/notImplemented.js';
+// to be handled by: Taiwo Ganiyu (finished with Oladele Ogunyemi)
+import { Bookmark, Question } from '../../models/index.js';
+import { QUESTION_STATUS } from '../../utils/constants.js';
+import { notFound } from '../../services/questionService.js';
 
-// POST /api/v1/questions/:id/bookmark
-// Access: Student
-//
-// Task: Bookmark a question, or remove the bookmark if it already exists.
-//
-// Rules:
-//   - Question must exist and be published.
-//   - If a Bookmark exists for (user, question), delete it and return { bookmarked: false }; otherwise create it and return { bookmarked: true }.
-//
-// Spec: Tech Doc B3 (Question actions)
+// POST /api/v1/questions/:id/bookmark  (Students)
+// Saves or unsaves. The reply says which: { bookmarked: true | false }
 export async function toggleBookmark(req, res) {
-  return notImplemented(res);
+  const user = req.user._id;
+  const question = req.params.id;
+
+  // Remove first, so a bookmark on a since unpublished question can still be removed
+  const removed = await Bookmark.findOneAndDelete({ user, question });
+  if (removed) {
+    return res.json({ message: 'Bookmark removed', data: { bookmarked: false } });
+  }
+
+  if (!(await Question.exists({ _id: question, status: QUESTION_STATUS.PUBLISHED }))) {
+    throw notFound();
+  }
+
+  try {
+    await Bookmark.create({ user, question });
+  } catch (err) {
+    // A double tap already saved it
+    if (err.code !== 11000) throw err;
+  }
+
+  res.status(201).json({ message: 'Question bookmarked', data: { bookmarked: true } });
 }
