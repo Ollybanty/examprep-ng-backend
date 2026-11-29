@@ -1,18 +1,54 @@
-// to be handled by: Taiwo Ganiyu
-import { notImplemented } from '../../utils/notImplemented.js';
+// to be handled by: Taiwo Ganiyu (finished with Oladele Ogunyemi)
+import { Question, QuestionReport } from '../../models/index.js';
+import { AppError } from '../../utils/AppError.js';
+import { QUESTION_STATUS } from '../../utils/constants.js';
+import { notFound } from '../../services/questionService.js';
 
-// POST /api/v1/questions/:id/report
-// Access: Student
-//
-// Task: Report a wrong answer or unclear question.
-//
-// Rules:
-//   - Body: reason (required, max 1000 characters).
-//   - Create a QuestionReport (status "open").
-//   - Set the question's status to "flagged" so it goes into the admin review queue. Use question.save().
-//   - Don't create a second open report from the same student for the same question.
-//
-// Spec: Tech Doc B3 (Question actions); Users Guide 3.5
+const { PUBLISHED, FLAGGED } = QUESTION_STATUS;
+
+// POST /api/v1/questions/:id/report  (Students)
+// Body: { reason }
+// Flags the question, which keeps it out of anything new until an admin deals with it.
+// Sessions already in progress keep it.
 export async function reportQuestion(req, res) {
-  return notImplemented(res);
+  const { reason } = req.body;
+  const reporter = req.user._id;
+
+  // Already flagged is fine: several students may spot the same mistake
+  const question = await Question.findOne({
+    _id: req.params.id,
+    status: { $in: [PUBLISHED, FLAGGED] },
+  }).select('_id');
+  if (!question) throw notFound();
+
+  let report;
+  try {
+    report = await QuestionReport.create({ question: question._id, reporter, reason });
+  } catch (err) {
+    // The unique index on open reports: this student already has one here
+    if (err.code === 11000) {
+      throw new AppError(
+        409,
+        'ALREADY_REPORTED',
+        "You've already reported this question. We'll email you when an admin has looked at it.",
+      );
+    }
+    throw err;
+  }
+
+  // One step on the database, so it can't overwrite an admin's change made at the same time
+  await Question.updateOne({ _id: question._id, status: PUBLISHED }, { status: FLAGGED });
+
+  res.status(201).json({
+    message: "Thanks for reporting this. We'll email you when an admin has looked at it.",
+    data: {
+      report: {
+        _id: report._id,
+        question: report.question,
+        reason: report.reason,
+        status: report.status,
+        created_at: report.created_at,
+      },
+    },
+  });
 }

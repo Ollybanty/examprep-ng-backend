@@ -17,6 +17,8 @@ import {
   getAdminQuestionRules,
   updateQuestionRules,
   changeQuestionStatusRules,
+  listReportsRules,
+  resolveReportRules,
 } from '../validators/questionValidators.js';
 import { createQuestion } from '../controllers/admin/createQuestion.js';
 import { listAdminQuestions } from '../controllers/admin/listAdminQuestions.js';
@@ -82,8 +84,22 @@ router.post(
   uploadCsv,
   bulkUploadQuestions,
 );
-router.get('/admin/reports', requireAuth, requireRole(ROLES.ADMIN), listReports);
-router.patch('/admin/reports/:id', requireAuth, requireRole(ROLES.ADMIN), resolveReport);
+router.get(
+  '/admin/reports',
+  requireAuth,
+  requireRole(ROLES.ADMIN),
+  listReportsRules,
+  validate,
+  listReports,
+);
+router.patch(
+  '/admin/reports/:id',
+  requireAuth,
+  requireRole(ROLES.ADMIN),
+  resolveReportRules,
+  validate,
+  resolveReport,
+);
 router.get(
   '/admin/teachers',
   requireAuth,

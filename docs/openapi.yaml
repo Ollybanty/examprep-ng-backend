@@ -27,7 +27,7 @@ tags:
   - name: Catalog
     description: Exams, subjects and topics
   - name: Questions
-    description: Browsing published questions and bookmarks (students only)
+    description: Browsing published questions, bookmarks and reporting mistakes (students only)
   - name: Sessions
     description: Practice sessions and CBT mocks (students only)
   - name: Analytics
@@ -35,7 +35,7 @@ tags:
   - name: Classes
     description: Teachers create classes, students join them with a code
   - name: Admin questions
-    description: The question bank. Draft, Reviewed, Published, with version history (admins only)
+    description: The question bank (Draft, Reviewed, Published, with version history) and the error review queue (admins only)
   - name: Admin users
     description: Teacher approval, admin invites and user management (admins only)
 
@@ -675,6 +675,69 @@ paths:
         '400': { $ref: '#/components/responses/ValidationError' }
         '401': { $ref: '#/components/responses/Unauthenticated' }
         '403': { $ref: '#/components/responses/Forbidden' }
+
+  /questions/{id}/report:
+    post:
+      tags: [Questions]
+      summary: Report a wrong answer or an unclear question
+      description: |
+        Puts the question in the admin review queue and flags it, which takes it out of new
+        sessions, mocks, assignments, the question list and bookmarks until an admin deals with it.
+        Sessions already in progress keep it. The student gets an email when an admin closes the report.
+        One open report per student per question. Several students can report the same question.
+      parameters:
+        - $ref: '#/components/parameters/Id'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [reason]
+              properties:
+                reason: { type: string, maxLength: 1000, example: The answer should be B, not C }
+      responses:
+        '201':
+          description: Reported
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    example: Thanks for reporting this. We'll email you when an admin has looked at it.
+                  data:
+                    type: object
+                    properties:
+                      report:
+                        type: object
+                        properties:
+                          _id: { $ref: '#/components/schemas/ObjectId' }
+                          question: { $ref: '#/components/schemas/ObjectId' }
+                          reason: { type: string }
+                          status: { type: string, example: open }
+                          created_at: { type: string, format: date-time }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404':
+          description: No published or flagged question with this id
+          content:
+            application/json:
+              example: { error: { code: QUESTION_NOT_FOUND, message: This question was not found } }
+        '409':
+          description: This student already has an open report on this question
+          content:
+            application/json:
+              example:
+                {
+                  error:
+                    {
+                      code: ALREADY_REPORTED,
+                      message: "You've already reported this question. We'll email you when an admin has looked at it.",
+                    },
+                }
 
   /years:
     get:
@@ -1967,6 +2030,106 @@ paths:
                     },
                 }
 
+  /admin/reports:
+    get:
+      tags: [Admin questions]
+      summary: The error review queue
+      description: |
+        Reports from students. `status` defaults to open. Open reports are oldest first; resolved
+        and rejected ones are most recently closed first. Each report has the full question,
+        including the answer and explanation, so it can be judged without another request.
+      parameters:
+        - name: status
+          in: query
+          schema: { type: string, enum: [open, resolved, rejected], default: open }
+        - name: question_id
+          in: query
+          description: Only the reports on one question
+          schema: { $ref: '#/components/schemas/ObjectId' }
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/Limit'
+      responses:
+        '200':
+          description: One page of reports
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/QuestionReport' }
+                  pagination: { $ref: '#/components/schemas/Pagination' }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+
+  /admin/reports/{id}:
+    patch:
+      tags: [Admin questions]
+      summary: Resolve or reject a report
+      description: |
+        Fix the question first with PATCH /admin/questions/{id} if the student was right, then
+        resolve the report. Reject it if the question was fine. The note in `resolution` is
+        emailed to the student. When the last open report on a question is closed and the
+        question is still flagged, it goes back to published. If it was moved to draft, it stays a draft.
+      parameters:
+        - $ref: '#/components/parameters/Id'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [action, resolution]
+              properties:
+                action: { type: string, enum: [resolve, reject] }
+                resolution:
+                  type: string
+                  maxLength: 1000
+                  example: The answer key said C. It is now B.
+      responses:
+        '200':
+          description: Report closed
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    example: Report resolved
+                    description: Ends with ", but we couldn't email the student" if the email failed
+                  data:
+                    type: object
+                    properties:
+                      report: { $ref: '#/components/schemas/QuestionReport' }
+                      question_status:
+                        type: string
+                        enum: [draft, reviewed, published, flagged]
+                        description: The question's status after this, flagged if other reports are still open
+                      email_sent: { type: boolean }
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404':
+          description: No report with this id
+          content:
+            application/json:
+              example: { error: { code: REPORT_NOT_FOUND, message: This report was not found } }
+        '409':
+          description: Already resolved or rejected
+          content:
+            application/json:
+              example:
+                {
+                  error:
+                    {
+                      code: REPORT_ALREADY_CLOSED,
+                      message: This report has already been dealt with,
+                    },
+                }
+
   /admin/users:
     get:
       tags: [Admin users]
@@ -2170,6 +2333,34 @@ components:
             full_name: { type: string, example: Oladele Ogunyemi }
         reason: { type: string, example: The answer key was wrong }
         created_at: { type: string, format: date-time }
+
+    QuestionReport:
+      type: object
+      properties:
+        _id: { $ref: '#/components/schemas/ObjectId' }
+        question:
+          description: The question with its answer and explanation (the id only in the resolve reply)
+          oneOf:
+            - $ref: '#/components/schemas/AdminQuestion'
+            - $ref: '#/components/schemas/ObjectId'
+        reporter:
+          type: object
+          properties:
+            _id: { $ref: '#/components/schemas/ObjectId' }
+            full_name: { type: string, example: Ada Obi }
+            email: { type: string, example: ada@example.com }
+        reason: { type: string, example: The answer should be B, not C }
+        status: { type: string, enum: [open, resolved, rejected] }
+        resolution: { type: string, example: The answer key said C. It is now B. }
+        resolved_by:
+          type: object
+          nullable: true
+          properties:
+            _id: { $ref: '#/components/schemas/ObjectId' }
+            full_name: { type: string, example: Oladele Ogunyemi }
+        resolved_at: { type: string, format: date-time, nullable: true }
+        created_at: { type: string, format: date-time }
+        updated_at: { type: string, format: date-time }
 
     NameAndCode:
       type: object
