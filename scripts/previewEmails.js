@@ -6,6 +6,7 @@ import {
   teacherReviewEmail,
   adminInviteEmail,
   newAssignmentEmail,
+  reportOutcomeEmail,
 } from '../src/services/emailTemplates.js';
 
 const outDir = new URL('../email-previews/', import.meta.url);
@@ -27,6 +28,17 @@ const emails = {
     title: 'Week 3 algebra',
     questionCount: 20,
     deadline: new Date(Date.now() + 3 * 24 * 60 * 60 * 1000),
+  }),
+  'report-resolved': reportOutcomeEmail('Ada Obi', {
+    action: 'resolve',
+    questionText:
+      'A body moves with a uniform velocity of 20 m/s for 5 seconds and then comes to rest. Which of the following is the total distance covered by the body during the motion?',
+    resolution: 'The answer key said C. It is now B, and the explanation has been updated.',
+  }),
+  'report-rejected': reportOutcomeEmail('Ada Obi', {
+    action: 'reject',
+    questionText: 'What is the SI unit of force?',
+    resolution: 'Newton (option A) is the correct answer, so the question stays as it is.',
   }),
 };
 

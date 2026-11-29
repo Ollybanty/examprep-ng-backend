@@ -20,4 +20,10 @@ const questionReportSchema = new Schema(
 questionReportSchema.index({ status: 1, created_at: 1 }); // the admin queue, oldest first
 questionReportSchema.index({ question: 1 });
 
+// One open report per student per question. Closed reports don't count, so they can report again.
+questionReportSchema.index(
+  { question: 1, reporter: 1 },
+  { unique: true, partialFilterExpression: { status: REPORT_STATUS.OPEN } },
+);
+
 export const QuestionReport = mongoose.model('QuestionReport', questionReportSchema);
