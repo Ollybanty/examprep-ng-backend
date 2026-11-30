@@ -18,12 +18,13 @@ REST API for **ExamPrep NG**, a WAEC and JAMB exam practice platform: verified p
    ```bash
    cp .env.example .env
    ```
-   Fill in the values. Ask the backend lead for the shared ones (Atlas, Gmail). If the Gmail values are empty, emails are printed in the terminal instead of being sent.
+   Fill in the values. Ask a team member for the shared ones (Atlas, Gmail). If the Gmail values are empty, emails are printed in the terminal instead of being sent.
 4. **Seed the database**
    ```bash
    npm run seed:taxonomy    # exams, subjects and topics
    npm run seed:admin       # first admin (from ADMIN_* in .env)
    npm run seed:dev-users   # test accounts + tokens (development only)
+   npm run seed:questions   # the question bank in data/questions (published)
    ```
 5. **Start the server**
    ```bash
@@ -72,17 +73,19 @@ If the frontend sees a CORS error, check Render's logs for `CORS blocked: <addre
 
 ## Scripts
 
-| Command                      | What it does                                                 |
-| ---------------------------- | ------------------------------------------------------------ |
-| `npm run dev`                | Start with nodemon (restarts on changes)                     |
-| `npm start`                  | Start without nodemon                                        |
-| `npm test`                   | Run the automated tests (no database needed)                 |
-| `npm run format`             | Format every file with Prettier                              |
-| `npm run format:check`       | Check formatting without changing files                      |
-| `npm run seed:taxonomy`      | Create/update exams, subjects and topics (safe to re-run)    |
-| `npm run seed:admin`         | Create the first admin from `.env`                           |
-| `npm run seed:dev-users`     | Create test accounts for each role and print their tokens    |
-| `npm run seed:dev-questions` | Add sample questions for testing sessions (development only) |
+| Command                      | What it does                                                        |
+| ---------------------------- | ------------------------------------------------------------------- |
+| `npm run dev`                | Start with nodemon (restarts on changes)                            |
+| `npm start`                  | Start without nodemon                                               |
+| `npm test`                   | Run the automated tests (no database needed)                        |
+| `npm run format`             | Format every file with Prettier                                     |
+| `npm run format:check`       | Check formatting without changing files                             |
+| `npm run seed:taxonomy`      | Create/update exams, subjects and topics (safe to re-run)           |
+| `npm run seed:admin`         | Create the first admin from `.env`                                  |
+| `npm run seed:dev-users`     | Create test accounts for each role and print their tokens           |
+| `npm run seed:dev-questions` | Add sample questions for testing sessions (development only)        |
+| `npm run seed:questions`     | Load the question bank in `data/questions` (skips ones already in)  |
+| `npm run questions:generate` | Write new AI questions into `data/questions` (needs `GROQ_API_KEY`) |
 
 ## Project structure
 

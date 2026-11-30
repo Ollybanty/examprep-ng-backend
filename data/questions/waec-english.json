@@ -1,0 +1,2611 @@
+{
+  "exam": "WAEC",
+  "subject": "english",
+  "checked_by": "openai/gpt-oss-20b",
+  "questions": [
+    {
+      "topic": "Comprehension",
+      "stem_text": "In the lowland regions of the Amazon, forest cover has been disappearing at an alarming rate. Satellite images reveal that each year, vast areas of dense trees are stripped away to make room for new farms. While some trees are cut for timber, the majority are removed to create fields for soy and cattle. This conversion not only reduces biodiversity but also releases large amounts of carbon dioxide, worsening global warming.\nWhat is the main cause of the forest loss mentioned in the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Agricultural clearing"
+        },
+        {
+          "label": "B",
+          "text": "Urban expansion"
+        },
+        {
+          "label": "C",
+          "text": "Mining"
+        },
+        {
+          "label": "D",
+          "text": "Illegal logging"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The passage states that most trees are removed to create fields for soy and cattle, which is agricultural clearing.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "Chinedu, a final‑year student at the University of Ibadan, recently bought his first smartphone. He marvelled at how the device could connect him instantly to friends across the country, stream movies, and even assist with his coursework through educational apps. Yet, he admitted that he often found himself scrolling aimlessly for hours, checking social media updates and playing games. He wondered whether the convenience outweighed the distraction, especially during exam preparation.\nAccording to the passage, what is Chinedu's primary concern about his new smartphone?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has poor battery life"
+        },
+        {
+          "label": "B",
+          "text": "It distracts him from studies"
+        },
+        {
+          "label": "C",
+          "text": "It lacks useful apps"
+        },
+        {
+          "label": "D",
+          "text": "It is too expensive"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Chinedu worries that the device's convenience may outweigh the distraction it causes during exam preparation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "The ancient Egyptians revered the Nile as the lifeblood of their civilisation. Each year, when the waters rose, the river deposited a thin layer of fertile silt on its banks, enabling the cultivation of wheat and barley. This predictable flooding allowed communities to plan agricultural cycles, store surplus grain, and support a growing population. Moreover, the Nile served as a natural highway for trade, linking distant regions and fostering cultural exchange throughout the kingdom.\nWhat is the main reason the Nile was vital to ancient Egyptian society?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It served as a source of drinking water only"
+        },
+        {
+          "label": "B",
+          "text": "It offered protection from invaders"
+        },
+        {
+          "label": "C",
+          "text": "It provided fertile soil for crops"
+        },
+        {
+          "label": "D",
+          "text": "It supplied precious minerals"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The passage highlights the fertile silt deposited by the Nile, which made the land suitable for agriculture.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "A balanced diet supplies the body with essential nutrients in the right proportions. Carbohydrates furnish energy, proteins repair tissues, fats support hormone production, while vitamins and minerals regulate biochemical reactions. Consuming too much of one food group, such as excessive sugary drinks, can lead to deficiencies in others, increasing the risk of ailments like obesity, diabetes, and heart disease. Health experts therefore advise incorporating a variety of fruits, vegetables, whole grains, lean meats, and dairy into daily meals.\nIn the passage, the phrase \"right proportions\" most closely means:",
+      "options": [
+        {
+          "label": "A",
+          "text": "The most popular foods"
+        },
+        {
+          "label": "B",
+          "text": "The exact same quantity of each nutrient"
+        },
+        {
+          "label": "C",
+          "text": "The cheapest combination of foods"
+        },
+        {
+          "label": "D",
+          "text": "The correct amount needed for health"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "\"Right proportions\" refers to the appropriate amounts of each nutrient required for good health.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "Every evening, as the sun dips behind the skyscrapers of Lagos Island, the city’s arteries swell with honking cars, motorcycles, and overloaded buses. Commuters inch forward, their patience tested by endless red lights and sudden roadblocks. Although the government has promised new flyovers and better public transport, progress remains slow, and the daily grind feels relentless. For many, the traffic has become a symbol of the city’s growing pains, reflecting both its booming economy and its infrastructural woes.\nWhat is the author's overall attitude towards Lagos traffic?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Critical"
+        },
+        {
+          "label": "B",
+          "text": "Indifferent"
+        },
+        {
+          "label": "C",
+          "text": "Optimistic"
+        },
+        {
+          "label": "D",
+          "text": "Humorous"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The description of endless honking, slow progress and the traffic as a symbol of growing pains shows a critical stance.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "Renewable energy technologies have advanced dramatically over the past decade. Solar panels, once bulky and expensive, are now lightweight and affordable, delivering higher efficiency rates. Wind turbines, strategically placed along coastal regions, capture breezes to generate electricity even on cloudy days. As governments introduce incentives and reduce subsidies for fossil fuels, investment in clean power is surging. Consequently, analysts predict that the cost of solar electricity will continue to fall, making it the most competitive source of energy in many developing nations.\nBased on the passage, which renewable energy source is expected to become the cheapest option?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydroelectric power"
+        },
+        {
+          "label": "B",
+          "text": "Solar power"
+        },
+        {
+          "label": "C",
+          "text": "Wind power"
+        },
+        {
+          "label": "D",
+          "text": "Biomass energy"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The passage states that analysts predict the cost of solar electricity will keep falling, making it the most competitive source.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "Scientists monitoring the Great Barrier Reef have observed a worrying trend over the past decade. Rising sea temperatures caused by climate change have led to widespread coral bleaching, where the symbiotic algae are expelled, leaving the corals pale and vulnerable. In 2022, satellite data indicated that nearly 30% of the reef's surface showed signs of bleaching, a figure that surpasses previous records. Researchers warn that if the warming continues, the reef could lose its biodiversity, affecting fish stocks and tourism alike.\nWhat is the main concern expressed by the scientists about the future of the reef?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Coral bleaching will improve fish populations."
+        },
+        {
+          "label": "B",
+          "text": "The reef will become too hot for swimmers."
+        },
+        {
+          "label": "C",
+          "text": "Continued warming could cause loss of biodiversity and damage to tourism."
+        },
+        {
+          "label": "D",
+          "text": "Satellite data is unreliable."
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The passage stresses that ongoing temperature rise may lead to loss of biodiversity and harm to tourism.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "During the pandemic, Aisha, a second‑year biology student at a university in Nairobi, relied heavily on an online learning platform called EduConnect. The system allowed her to attend live lectures, submit assignments, and receive instant feedback from tutors. She appreciated the platform's discussion forums, where peers could debate topics such as gene editing. However, she found that occasional internet outages disrupted her study routine, forcing her to download lecture recordings beforehand. Despite these challenges, Aisha believes that blended learning will remain a staple of higher education.\nWhich statement best reflects Aisha's attitude towards the online platform?",
+      "options": [
+        {
+          "label": "A",
+          "text": "She thinks the platform should replace all face‑to‑face classes."
+        },
+        {
+          "label": "B",
+          "text": "She believes internet outages improve her concentration."
+        },
+        {
+          "label": "C",
+          "text": "She dislikes all aspects of online learning."
+        },
+        {
+          "label": "D",
+          "text": "She values its interactive features but is frustrated by connectivity issues."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Aisha likes the interactive parts but is annoyed by the occasional outages, as described in the passage.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "The Roman Empire's success owed much to its extensive network of roads, which stretched over 400,000 kilometres at its height. These highways were constructed using layered stones, gravel, and a flat paving surface, allowing legions, merchants, and messengers to travel swiftly across the provinces. Milestones placed every mile informed travelers of the distance to the nearest city. By facilitating trade and military movement, the roads helped integrate diverse cultures under Roman rule and left a lasting legacy that influences modern infrastructure planning.\nWhat was the primary purpose of the Roman milestones mentioned in the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To inform travelers of the distance to the next city."
+        },
+        {
+          "label": "B",
+          "text": "To display the emperor's portrait."
+        },
+        {
+          "label": "C",
+          "text": "To indicate locations of military forts."
+        },
+        {
+          "label": "D",
+          "text": "To mark the boundaries of Roman territories."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The passage states the milestones told travelers how far the next city was.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "The rapid clearance of forests in the Niger Delta has accelerated soil erosion, reduced rainfall, and threatened the livelihood of countless fishing communities. Illegal logging, driven by short‑term profit, has also destroyed habitats for endangered species such as the white‑bellied pangolin. While the government has pledged to enforce stricter regulations, enforcement remains weak, and many locals continue to depend on timber sales for income. Unless sustainable practices are adopted, the ecological damage could become irreversible.\nWhich option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The government’s new policies have successfully halted illegal logging in the region."
+        },
+        {
+          "label": "B",
+          "text": "Deforestation in the Niger Delta is causing environmental damage and threatening local livelihoods, with inadequate enforcement of regulations exacerbating the problem."
+        },
+        {
+          "label": "C",
+          "text": "Tourism is the main economic activity affected by forest loss."
+        },
+        {
+          "label": "D",
+          "text": "Community education programs have eliminated the need for timber sales."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The correct answer captures the main points: environmental harm, impact on livelihoods, and weak enforcement. The other options introduce inaccurate details.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "Reading regularly expands vocabulary, improves concentration, and enhances imagination. Students who dedicate at least thirty minutes a day to books often perform better in examinations because they develop critical thinking skills and a broader knowledge base. Moreover, literature exposes readers to diverse cultures and perspectives, fostering empathy and social awareness. Schools that integrate reading circles into their curriculum report higher attendance and lower dropout rates.\nWhich statement best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Reading circles have been shown to increase physical fitness among students."
+        },
+        {
+          "label": "B",
+          "text": "Only digital reading platforms can provide the benefits mentioned."
+        },
+        {
+          "label": "C",
+          "text": "Consistent reading improves academic performance and social understanding, benefiting both students and schools."
+        },
+        {
+          "label": "D",
+          "text": "Reading is only important for language subjects, not for science or mathematics."
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The summary reflects the passage’s claim that regular reading aids academic success and empathy, whereas the distractors misrepresent the content.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "Malaria remains a leading health challenge in tropical regions, especially during the rainy season when mosquito breeding sites proliferate. Preventive measures such as sleeping under insecticide‑treated nets, draining stagnant water, and using indoor residual spraying have proven effective. However, resistance to common antimalarial drugs is rising, prompting researchers to develop new therapies and vaccines. Public education campaigns are crucial to ensure community participation in control programmes.\nWhich option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Vaccines have completely eradicated malaria in the region."
+        },
+        {
+          "label": "B",
+          "text": "The rainy season has no impact on malaria transmission rates."
+        },
+        {
+          "label": "C",
+          "text": "Insecticide‑treated nets are ineffective against mosquito bites."
+        },
+        {
+          "label": "D",
+          "text": "Malaria control relies on preventive actions and new treatments, but drug resistance and community involvement are key challenges."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The correct summary includes prevention, drug resistance, and the need for public participation, matching the passage. Wrong answers contradict the information given.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "Mobile banking has transformed financial transactions across Nigeria, allowing users to transfer funds, pay bills, and receive salaries through smartphones. This convenience reduces the need for physical bank branches, especially in rural areas where access was previously limited. However, security concerns persist, as fraudsters exploit weak passwords and phishing schemes. To mitigate risks, banks encourage two‑factor authentication and educate customers on safe digital practices.\nWhich statement best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mobile banking offers convenient financial services and expands access, but security threats require protective measures and user education."
+        },
+        {
+          "label": "B",
+          "text": "Only urban residents benefit from mobile banking services."
+        },
+        {
+          "label": "C",
+          "text": "Mobile banking has eliminated all physical banks from the country."
+        },
+        {
+          "label": "D",
+          "text": "Security issues have made mobile banking unpopular among Nigerians."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The summary captures both the benefits and the security challenges mentioned. The distractors either overstate or misstate the situation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "In many Nigerian cultures, a traditional wedding involves several rites that symbolise the joining of two families. The ceremony begins with the 'Introduction', where families meet and discuss expectations. This is followed by the 'Bride Price' negotiation, where the groom’s family presents gifts to the bride’s family as a sign of respect. Finally, the couple exchanges vows and a communal feast is held, reinforcing communal bonds and shared heritage.\nWhich option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Modern weddings in Nigeria no longer include any traditional rites."
+        },
+        {
+          "label": "B",
+          "text": "A traditional Nigerian wedding comprises an introduction, bride‑price negotiations, and a communal feast that unite families and celebrate heritage."
+        },
+        {
+          "label": "C",
+          "text": "The bride price is the only important part of the ceremony."
+        },
+        {
+          "label": "D",
+          "text": "Weddings are private events without community involvement."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The correct answer lists the key stages described, while the incorrect options either omit or misrepresent the cultural elements.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "The recent reforms in Nigeria’s power sector aim to increase electricity generation by encouraging private investment and improving transmission efficiency. By unbundling the state electricity board, the government hopes to introduce competition, reduce losses, and attract foreign capital. Early results show modest improvements, but frequent load‑shedding persists due to ageing infrastructure and limited funding for maintenance.\nWhich statement best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The reforms have completely eliminated power outages across the country."
+        },
+        {
+          "label": "B",
+          "text": "Infrastructure upgrades have fully resolved transmission losses."
+        },
+        {
+          "label": "C",
+          "text": "Power sector reforms seek private investment and efficiency gains, yet challenges like outdated infrastructure still cause load‑shedding."
+        },
+        {
+          "label": "D",
+          "text": "Private investment has been rejected in favour of state‑run projects."
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The summary accurately reflects both the goals of the reforms and the ongoing difficulties, whereas the wrong answers present unrealistic outcomes.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "The recent spillage of crude oil from a ruptured pipeline in the Niger Delta has devastated local fishing communities. Contaminated water has led to a sharp decline in fish catches, depriving families of their main source of income. Moreover, the pollutants have caused skin irritations and respiratory problems among residents, prompting health officials to issue warnings. The government has promised to repair the pipeline and provide compensation, but many locals remain skeptical about the speed of remedial actions.",
+      "options": [
+        {
+          "label": "A",
+          "text": "The government has successfully eliminated oil spills in the Niger Delta."
+        },
+        {
+          "label": "B",
+          "text": "Local residents are satisfied with the compensation offered."
+        },
+        {
+          "label": "C",
+          "text": "Fish populations have increased despite the pipeline rupture."
+        },
+        {
+          "label": "D",
+          "text": "Oil spills in the Niger Delta have harmed fish stocks and community health, prompting calls for swift government intervention."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The passage describes how oil contamination reduced fish catches and caused health issues, leading to demands for prompt action.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "Participating in school sports offers several advantages beyond physical fitness. Regular training improves teamwork, discipline and time‑management skills, which translate into better academic performance. Students involved in athletics also report higher self‑esteem and lower stress levels, as exercise releases endorphins that boost mood. Additionally, representing the school in competitions fosters a sense of pride and community spirit among pupils and staff alike.",
+      "options": [
+        {
+          "label": "A",
+          "text": "School sports enhance teamwork, discipline, self‑esteem and academic performance while fostering community pride."
+        },
+        {
+          "label": "B",
+          "text": "Involvement in athletics leads to increased stress among students."
+        },
+        {
+          "label": "C",
+          "text": "Teamwork and discipline are unrelated to sports activities."
+        },
+        {
+          "label": "D",
+          "text": "Sports participation only benefits physical health, not academic outcomes."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The passage links sports participation to multiple personal and academic benefits and to community pride.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "In many rural areas of Nigeria, schools still rely on unstable electricity and limited broadband, making online learning a challenge. Teachers often have to download lessons onto a single computer, which then has to be shared among dozens of students. As a result, classroom time is frequently interrupted, and pupils miss out on interactive digital resources. Efforts by NGOs to provide solar panels and satellite internet are helping, but the rollout remains slow and uneven.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Teachers in rural areas have abundant digital resources for every class."
+        },
+        {
+          "label": "B",
+          "text": "Unreliable power and internet hinder digital learning in rural schools, though NGOs are slowly improving the situation."
+        },
+        {
+          "label": "C",
+          "text": "All rural schools now have high‑speed internet thanks to government projects."
+        },
+        {
+          "label": "D",
+          "text": "The main issue in rural education is the lack of textbooks, not electricity."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The passage highlights power and internet problems affecting digital learning, with NGOs attempting to help.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "In the sentence \"The teacher's reprimand was *severe* and left the students trembling,\" which word best replaces the underlined word?",
+      "options": [
+        {
+          "label": "A",
+          "text": "lenient"
+        },
+        {
+          "label": "B",
+          "text": "gentle"
+        },
+        {
+          "label": "C",
+          "text": "harsh"
+        },
+        {
+          "label": "D",
+          "text": "brief"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "'Harsh' conveys the same meaning as 'severe' in this context, indicating a strict or severe reprimand.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "Convert the direct speech into reported speech: \"She said, ‘I will finish the report by tomorrow.’\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "She said that I will finish the report tomorrow."
+        },
+        {
+          "label": "B",
+          "text": "She said that she had finished the report yesterday."
+        },
+        {
+          "label": "C",
+          "text": "She said that she will finish the report by tomorrow."
+        },
+        {
+          "label": "D",
+          "text": "She said that she would finish the report by tomorrow."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "When reporting a future intention, the modal 'will' changes to 'would' and the pronoun shifts from 'I' to 'she'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "Which sentence correctly uses a correlative conjunction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Not only did he study, but he also passed the exam."
+        },
+        {
+          "label": "B",
+          "text": "Not only he studied and also passed the exam."
+        },
+        {
+          "label": "C",
+          "text": "Not only he studied but also he passed the exam."
+        },
+        {
+          "label": "D",
+          "text": "Not only he studied, but also passed the exam."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The correlative pair 'not only... but also' requires the auxiliary 'did' before the verb in the first clause and a parallel structure.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "What is the correct comparative form of the adjective \"good\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "more good"
+        },
+        {
+          "label": "B",
+          "text": "better"
+        },
+        {
+          "label": "C",
+          "text": "gooder"
+        },
+        {
+          "label": "D",
+          "text": "best"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "'Better' is the irregular comparative of 'good'; 'best' is the superlative.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "Identify the sentence that contains a dangling modifier.",
+      "options": [
+        {
+          "label": "A",
+          "text": "While the rain fell, the children played inside."
+        },
+        {
+          "label": "B",
+          "text": "Walking through the market, I bought some spices."
+        },
+        {
+          "label": "C",
+          "text": "Walking through the market, the spices delighted the senses."
+        },
+        {
+          "label": "D",
+          "text": "After finishing his homework, the TV was turned on."
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The introductory phrase 'Walking through the market' incorrectly appears to modify 'the spices' instead of a person, creating a dangling modifier.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "Complete the sentence with the appropriate preposition: \"The conference will be held ___ Lagos next month.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "to"
+        },
+        {
+          "label": "B",
+          "text": "on"
+        },
+        {
+          "label": "C",
+          "text": "at"
+        },
+        {
+          "label": "D",
+          "text": "in"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The preposition 'in' is used with cities to indicate location.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "In the sentence \"The marathon was an *exhausting* experience for the runners,\" which word best replaces the underlined word?",
+      "options": [
+        {
+          "label": "A",
+          "text": "tiring"
+        },
+        {
+          "label": "B",
+          "text": "exhilarating"
+        },
+        {
+          "label": "C",
+          "text": "brief"
+        },
+        {
+          "label": "D",
+          "text": "effortless"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "‘Exhausting’ means causing great fatigue; ‘tiring’ conveys the same meaning, while the other options give opposite or unrelated senses.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "Convert the direct speech into reported speech: \"The manager asked, ‘Did you submit the application yesterday?’\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "The manager asked whether you will submit the application tomorrow."
+        },
+        {
+          "label": "B",
+          "text": "The manager asked if I had submitted the application the previous day."
+        },
+        {
+          "label": "C",
+          "text": "The manager asked that I submit the application yesterday."
+        },
+        {
+          "label": "D",
+          "text": "The manager asked if you submitted the application yesterday."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "When reporting a past‑tense yes/no question, we use ‘if/whether’ and back‑shift the verb; ‘had submitted’ correctly reflects the past perfect.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "What is the correct comparative form of the adjective \"far\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "farest"
+        },
+        {
+          "label": "B",
+          "text": "more far"
+        },
+        {
+          "label": "C",
+          "text": "farther"
+        },
+        {
+          "label": "D",
+          "text": "fartherest"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The standard comparative of ‘far’ is ‘farther’ (or ‘further’); the other forms are not grammatical.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "In the sentence “The teacher's explanation was lucid, making it easy for the students to understand”, which word is a synonym of ‘lucid’?",
+      "options": [
+        {
+          "label": "A",
+          "text": "confusing"
+        },
+        {
+          "label": "B",
+          "text": "obscure"
+        },
+        {
+          "label": "C",
+          "text": "ambiguous"
+        },
+        {
+          "label": "D",
+          "text": "clear"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Lucid means expressed clearly and easy to understand, so ‘clear’ is the synonym.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "The villagers were exultant after the harvest festival. Which word best replaces ‘exultant’?",
+      "options": [
+        {
+          "label": "A",
+          "text": "overjoyed"
+        },
+        {
+          "label": "B",
+          "text": "indifferent"
+        },
+        {
+          "label": "C",
+          "text": "sad"
+        },
+        {
+          "label": "D",
+          "text": "nervous"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Exultant describes great happiness; ‘overjoyed’ conveys the same meaning.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "His remarks were candid, revealing his true feelings. Which of the following is a synonym for ‘candid’?",
+      "options": [
+        {
+          "label": "A",
+          "text": "vague"
+        },
+        {
+          "label": "B",
+          "text": "frank"
+        },
+        {
+          "label": "C",
+          "text": "evasive"
+        },
+        {
+          "label": "D",
+          "text": "deceptive"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Candid means honest and straightforward; ‘frank’ is a direct synonym.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "The politician's speech was bombastic, full of grandiose language. Which word is a synonym of ‘bombastic’?",
+      "options": [
+        {
+          "label": "A",
+          "text": "concise"
+        },
+        {
+          "label": "B",
+          "text": "modest"
+        },
+        {
+          "label": "C",
+          "text": "pompous"
+        },
+        {
+          "label": "D",
+          "text": "simple"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Bombastic refers to an overly lofty or pompous style of speaking.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "The ancient manuscript was fragile, requiring careful handling. Which word can replace ‘fragile’?",
+      "options": [
+        {
+          "label": "A",
+          "text": "resilient"
+        },
+        {
+          "label": "B",
+          "text": "sturdy"
+        },
+        {
+          "label": "C",
+          "text": "robust"
+        },
+        {
+          "label": "D",
+          "text": "delicate"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Fragile means easily broken or delicate, so ‘delicate’ is the appropriate synonym.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "The Lagos market was bustling with shoppers early in the morning. Which word is a synonym of ‘bustling’?",
+      "options": [
+        {
+          "label": "A",
+          "text": "lively"
+        },
+        {
+          "label": "B",
+          "text": "quiet"
+        },
+        {
+          "label": "C",
+          "text": "sluggish"
+        },
+        {
+          "label": "D",
+          "text": "deserted"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Bustling describes a place full of activity and energy; ‘lively’ matches that meaning.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "In the sentence “The researcher’s methodology was meticulous, leaving no detail unchecked”, which word is a synonym of ‘meticulous’?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sloppy"
+        },
+        {
+          "label": "B",
+          "text": "careful"
+        },
+        {
+          "label": "C",
+          "text": "hasty"
+        },
+        {
+          "label": "D",
+          "text": "careless"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "‘Meticulous’ means showing great attention to detail, which is synonymous with ‘careful’.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "The journey across the Sahara was arduous, testing the travellers’ endurance. Which word best replaces ‘arduous’?",
+      "options": [
+        {
+          "label": "A",
+          "text": "pleasant"
+        },
+        {
+          "label": "B",
+          "text": "easy"
+        },
+        {
+          "label": "C",
+          "text": "tough"
+        },
+        {
+          "label": "D",
+          "text": "brief"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "‘Arduous’ describes something very difficult or strenuous; ‘tough’ conveys the same meaning.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "After the rain stopped, the lake became serene, reflecting the sky like a mirror. Which word is a synonym of ‘serene’?",
+      "options": [
+        {
+          "label": "A",
+          "text": "noisy"
+        },
+        {
+          "label": "B",
+          "text": "stormy"
+        },
+        {
+          "label": "C",
+          "text": "chaotic"
+        },
+        {
+          "label": "D",
+          "text": "peaceful"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "‘Serene’ means calm and tranquil, which is synonymous with ‘peaceful’.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Which of the following is the best antonym for the word \"benevolent\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "malevolent"
+        },
+        {
+          "label": "B",
+          "text": "benevolent"
+        },
+        {
+          "label": "C",
+          "text": "generous"
+        },
+        {
+          "label": "D",
+          "text": "indifferent"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "\"Malevolent\" means wishing evil, the opposite of \"benevolent\" which means kindly.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Select the word that most nearly means the opposite of \"diminish\".",
+      "options": [
+        {
+          "label": "A",
+          "text": "shrink"
+        },
+        {
+          "label": "B",
+          "text": "increase"
+        },
+        {
+          "label": "C",
+          "text": "lessen"
+        },
+        {
+          "label": "D",
+          "text": "reduce"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "To \"increase\" is to make larger, while \"diminish\" means to make smaller.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Identify the antonym of \"vivid\" from the choices below.",
+      "options": [
+        {
+          "label": "A",
+          "text": "clear"
+        },
+        {
+          "label": "B",
+          "text": "bright"
+        },
+        {
+          "label": "C",
+          "text": "dull"
+        },
+        {
+          "label": "D",
+          "text": "sharp"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "\"Dull\" describes lack of brightness or intensity, opposite of \"vivid\" which is strikingly clear or bright.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "What is the most appropriate opposite of the adjective \"sparse\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "thin"
+        },
+        {
+          "label": "B",
+          "text": "scant"
+        },
+        {
+          "label": "C",
+          "text": "bare"
+        },
+        {
+          "label": "D",
+          "text": "dense"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "\"Dense\" indicates tightly packed, whereas \"sparse\" means thinly scattered.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Choose the word that is the opposite in meaning to \"optimistic\".",
+      "options": [
+        {
+          "label": "A",
+          "text": "pessimistic"
+        },
+        {
+          "label": "B",
+          "text": "cynical"
+        },
+        {
+          "label": "C",
+          "text": "positive"
+        },
+        {
+          "label": "D",
+          "text": "hopeful"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "A \"pessimistic\" person expects the worst, the reverse of an \"optimistic\" outlook.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Which word is the opposite of \"prosperous\" as used to describe the city of Abuja?",
+      "options": [
+        {
+          "label": "A",
+          "text": "affluent"
+        },
+        {
+          "label": "B",
+          "text": "destitute"
+        },
+        {
+          "label": "C",
+          "text": "thriving"
+        },
+        {
+          "label": "D",
+          "text": "flourishing"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "\"Destitute\" denotes extreme poverty, the contrary of \"prosperous\" which implies wealth and success.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Which word is the best antonym for the adjective \"exuberant\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "joyful"
+        },
+        {
+          "label": "B",
+          "text": "vivacious"
+        },
+        {
+          "label": "C",
+          "text": "morose"
+        },
+        {
+          "label": "D",
+          "text": "cheerful"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Exuberant means lively and full of energy, while morose means gloomy and down‑hearted, making it the opposite.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Select the word that most nearly means the opposite of \"fragment\".",
+      "options": [
+        {
+          "label": "A",
+          "text": "piece"
+        },
+        {
+          "label": "B",
+          "text": "section"
+        },
+        {
+          "label": "C",
+          "text": "segment"
+        },
+        {
+          "label": "D",
+          "text": "whole"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "A fragment is a part of something; the opposite concept is the whole, meaning complete and undivided.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "If the government wishes to reduce unemployment, it must ______ the skills of its youth.",
+      "options": [
+        {
+          "label": "A",
+          "text": "enhance"
+        },
+        {
+          "label": "B",
+          "text": "diminish"
+        },
+        {
+          "label": "C",
+          "text": "ignore"
+        },
+        {
+          "label": "D",
+          "text": "enrich"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "\"Enhance\" means to improve or develop, which is appropriate when aiming to reduce unemployment.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "The novelist's latest work, though lengthy, fails to ______ the reader's interest.",
+      "options": [
+        {
+          "label": "A",
+          "text": "waste"
+        },
+        {
+          "label": "B",
+          "text": "capture"
+        },
+        {
+          "label": "C",
+          "text": "deter"
+        },
+        {
+          "label": "D",
+          "text": "retain"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "\"Capture\" is the idiomatic verb used with \"interest\" to mean attract or hold it.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "When the heavy rains ceased, the river, which had been ______ for days, finally began to recede.",
+      "options": [
+        {
+          "label": "A",
+          "text": "stagnant"
+        },
+        {
+          "label": "B",
+          "text": "dried up"
+        },
+        {
+          "label": "C",
+          "text": "flooded"
+        },
+        {
+          "label": "D",
+          "text": "overflowing"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The river had been \"flooded\" – meaning it was covered with excess water – before it started to go down.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "Obi, a diligent student from Enugu, was praised for his ability to ______ complex algebraic equations quickly.",
+      "options": [
+        {
+          "label": "A",
+          "text": "complicate"
+        },
+        {
+          "label": "B",
+          "text": "avoid"
+        },
+        {
+          "label": "C",
+          "text": "ignore"
+        },
+        {
+          "label": "D",
+          "text": "solve"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "One \"solves\" equations; the other options describe opposite or unrelated actions.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "Despite the team's best efforts, the final score was ______ by a narrow margin.",
+      "options": [
+        {
+          "label": "A",
+          "text": "decided"
+        },
+        {
+          "label": "B",
+          "text": "ignored"
+        },
+        {
+          "label": "C",
+          "text": "reversed"
+        },
+        {
+          "label": "D",
+          "text": "questioned"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "A result is \"decided\" by a margin; the other verbs do not fit the context.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "The poet's use of metaphor serves to ______ the underlying theme of loss.",
+      "options": [
+        {
+          "label": "A",
+          "text": "obscure"
+        },
+        {
+          "label": "B",
+          "text": "emphasise"
+        },
+        {
+          "label": "C",
+          "text": "confuse"
+        },
+        {
+          "label": "D",
+          "text": "eliminate"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Metaphor is employed to \"emphasise\" or highlight a theme, not to hide or remove it.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "To improve literacy rates, the Ministry of Education should ______ reading programmes in rural communities.",
+      "options": [
+        {
+          "label": "A",
+          "text": "restrict"
+        },
+        {
+          "label": "B",
+          "text": "postpone"
+        },
+        {
+          "label": "C",
+          "text": "expand"
+        },
+        {
+          "label": "D",
+          "text": "ignore"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The verb 'expand' means to increase the reach, which is appropriate for improving literacy. The other options suggest limiting or delaying the programmes, which would not help.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "The documentary, despite its compelling visuals, does not ______ the audience's attention.",
+      "options": [
+        {
+          "label": "A",
+          "text": "confuse"
+        },
+        {
+          "label": "B",
+          "text": "alienate"
+        },
+        {
+          "label": "C",
+          "text": "distract"
+        },
+        {
+          "label": "D",
+          "text": "captivate"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "'Captivate' means to hold attention strongly, fitting the intended meaning. The other verbs describe negative or unrelated effects on attention.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "Neither the teachers nor the principal ____ responsible for the delay.",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "are"
+        },
+        {
+          "label": "C",
+          "text": "were"
+        },
+        {
+          "label": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "With 'neither...nor' the verb agrees with the nearer subject, which is 'principal' (singular), so the singular verb 'is' is required.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "A bouquet of roses ____ on the table.",
+      "options": [
+        {
+          "label": "A",
+          "text": "were"
+        },
+        {
+          "label": "B",
+          "text": "lies"
+        },
+        {
+          "label": "C",
+          "text": "lie"
+        },
+        {
+          "label": "D",
+          "text": "was lying"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The head of the phrase is 'bouquet', a singular noun, therefore the singular verb 'lies' must be used.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "Either the students or the teacher ____ to submit the assignment tomorrow.",
+      "options": [
+        {
+          "label": "A",
+          "text": "having"
+        },
+        {
+          "label": "B",
+          "text": "have"
+        },
+        {
+          "label": "C",
+          "text": "has"
+        },
+        {
+          "label": "D",
+          "text": "had"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "When subjects are joined by 'either...or', the verb agrees with the subject closest to it; here 'teacher' is singular, so 'has' is correct.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "The committee ____ decided to postpone the meeting.",
+      "options": [
+        {
+          "label": "A",
+          "text": "have"
+        },
+        {
+          "label": "B",
+          "text": "having"
+        },
+        {
+          "label": "C",
+          "text": "had"
+        },
+        {
+          "label": "D",
+          "text": "has"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "A collective noun such as 'committee' is treated as a single entity, so it takes a singular verb 'has'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "Twenty-five percent of the candidates ____ absent from the exam centre.",
+      "options": [
+        {
+          "label": "A",
+          "text": "were"
+        },
+        {
+          "label": "B",
+          "text": "is"
+        },
+        {
+          "label": "C",
+          "text": "was"
+        },
+        {
+          "label": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The phrase refers to 'candidates', a plural noun; therefore the plural verb 'were' is appropriate.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "The news about the flood ____ spread quickly through the village.",
+      "options": [
+        {
+          "label": "A",
+          "text": "having"
+        },
+        {
+          "label": "B",
+          "text": "has"
+        },
+        {
+          "label": "C",
+          "text": "had"
+        },
+        {
+          "label": "D",
+          "text": "have"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "'News' is an uncountable singular noun, so it takes the singular verb 'has'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "Neither the mayor nor the council members ____ willing to accept the criticism.",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "were"
+        },
+        {
+          "label": "C",
+          "text": "are"
+        },
+        {
+          "label": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "With 'nor' the verb agrees with the nearest subject, 'council members', which is plural, so the correct verb is 'are'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "A collection of rare stamps ____ displayed in the museum's new wing.",
+      "options": [
+        {
+          "label": "A",
+          "text": "were"
+        },
+        {
+          "label": "B",
+          "text": "be"
+        },
+        {
+          "label": "C",
+          "text": "are"
+        },
+        {
+          "label": "D",
+          "text": "is"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The head noun 'collection' is singular; the prepositional phrase does not change the agreement, so 'is' is required.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "Choose the correct verb form to complete the sentence: \"By the time the train arrives, we ______ (wait) for over an hour.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "will have been waiting"
+        },
+        {
+          "label": "B",
+          "text": "had been waiting"
+        },
+        {
+          "label": "C",
+          "text": "will wait"
+        },
+        {
+          "label": "D",
+          "text": "have waited"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The future perfect continuous tense (will have been + present participle) expresses an action that will be ongoing up to a future point.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "Identify the tense of the underlined verb in the sentence: \"She had been reading the novel when the lights went out.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "Present perfect"
+        },
+        {
+          "label": "B",
+          "text": "Past perfect continuous"
+        },
+        {
+          "label": "C",
+          "text": "Past simple"
+        },
+        {
+          "label": "D",
+          "text": "Past continuous"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The structure had been + verb‑ing indicates the past perfect continuous tense, showing an ongoing action before another past event.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "Which sentence correctly uses the present perfect tense?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They has visited Lagos three times this year."
+        },
+        {
+          "label": "B",
+          "text": "They have been visiting Lagos three times this year."
+        },
+        {
+          "label": "C",
+          "text": "They have visited Lagos three times this year."
+        },
+        {
+          "label": "D",
+          "text": "They visited Lagos three times this year."
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The present perfect (have/has + past participle) is appropriate for actions that occurred at an unspecified time before now, often with time expressions like 'this year'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "Fill in the blank with the correct past tense form of the irregular verb: \"The storm ______ (blow) down many trees yesterday.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "blowing"
+        },
+        {
+          "label": "B",
+          "text": "blown"
+        },
+        {
+          "label": "C",
+          "text": "blowed"
+        },
+        {
+          "label": "D",
+          "text": "blew"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "'Blew' is the simple past form of the irregular verb 'blow'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "Choose the sentence that correctly uses the future continuous tense.",
+      "options": [
+        {
+          "label": "A",
+          "text": "At 9 pm tomorrow, I will be watching the football match."
+        },
+        {
+          "label": "B",
+          "text": "At 9 pm tomorrow, I will have watched the football match."
+        },
+        {
+          "label": "C",
+          "text": "At 9 pm tomorrow, I am watching the football match."
+        },
+        {
+          "label": "D",
+          "text": "At 9 pm tomorrow, I will watch the football match."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Future continuous is formed with will be + present participle and describes an action that will be in progress at a specific future time.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "Identify the error in tense consistency in the sentence: \"If he studies hard, he will pass the exam and will have gotten a scholarship.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "Replace \"will pass\" with \"passed\"."
+        },
+        {
+          "label": "B",
+          "text": "Replace \"will have gotten\" with \"will get\" to keep the future simple tense throughout."
+        },
+        {
+          "label": "C",
+          "text": "Replace \"studies\" with \"studied\"."
+        },
+        {
+          "label": "D",
+          "text": "No error; the tenses are correct."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The sentence mixes future simple with future perfect; using \"will get\" maintains consistent future simple tense after the conditional clause.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "By the time the conference starts, the organisers ______ (finalise) the schedule.",
+      "options": [
+        {
+          "label": "A",
+          "text": "have finalised"
+        },
+        {
+          "label": "B",
+          "text": "will be finalising"
+        },
+        {
+          "label": "C",
+          "text": "will have finalised"
+        },
+        {
+          "label": "D",
+          "text": "will finalise"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The action will be completed before a future point, which requires the future perfect tense: will have + past participle.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "Identify the tense of the underlined verb in the sentence: \"The committee had reviewed the applications before the deadline.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "Present perfect"
+        },
+        {
+          "label": "B",
+          "text": "Future perfect"
+        },
+        {
+          "label": "C",
+          "text": "Past simple"
+        },
+        {
+          "label": "D",
+          "text": "Past perfect"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "\"Had reviewed\" shows an action completed before another past action, which is the definition of the past perfect tense.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "What does the idiom “to beat around the bush” mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To avoid talking directly about the main issue"
+        },
+        {
+          "label": "B",
+          "text": "To fight with shrubs"
+        },
+        {
+          "label": "C",
+          "text": "To walk in a garden"
+        },
+        {
+          "label": "D",
+          "text": "To decorate a bush"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The phrase means evading the central point and speaking indirectly.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "If someone says “She is as cool as a cucumber”, what are they describing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "She is extremely cold"
+        },
+        {
+          "label": "B",
+          "text": "She is very calm and composed"
+        },
+        {
+          "label": "C",
+          "text": "She is very hot"
+        },
+        {
+          "label": "D",
+          "text": "She is very hungry"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The idiom compares a person's composure to the coolness of a cucumber, implying calmness.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "Which of the following sentences contains a metaphor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "He ran like the flash of lightning."
+        },
+        {
+          "label": "B",
+          "text": "The clouds were as white as milk"
+        },
+        {
+          "label": "C",
+          "text": "Time is a thief that steals our moments."
+        },
+        {
+          "label": "D",
+          "text": "The wind whispered through the trees."
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "A metaphor directly equates one thing with another; “Time is a thief” does that without using ‘like’ or ‘as’.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "The expression “He has a heart of stone” means that he is:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Very wealthy"
+        },
+        {
+          "label": "B",
+          "text": "Very brave"
+        },
+        {
+          "label": "C",
+          "text": "Physically made of stone"
+        },
+        {
+          "label": "D",
+          "text": "Emotionally unfeeling"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "A ‘heart of stone’ describes someone who shows no empathy or feeling.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "When I told her the news, she turned a deaf‑ear. What does this idiom imply?",
+      "options": [
+        {
+          "label": "A",
+          "text": "She ignored what was said"
+        },
+        {
+          "label": "B",
+          "text": "She listened carefully"
+        },
+        {
+          "label": "C",
+          "text": "She covered her ears"
+        },
+        {
+          "label": "D",
+          "text": "She became deaf"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "‘Turn a deaf‑ear’ means to refuse to listen or pay attention to something.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "Complete the sentence with the correct idiom: “Despite the heavy rain, the match continued ___.”",
+      "options": [
+        {
+          "label": "A",
+          "text": "rain and shine"
+        },
+        {
+          "label": "B",
+          "text": "rain or shine"
+        },
+        {
+          "label": "C",
+          "text": "rain and snow"
+        },
+        {
+          "label": "D",
+          "text": "shine or rain"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "‘Rain or shine’ is the idiom meaning regardless of weather conditions.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "What does the idiom “to bite the bullet” mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To eat food without using hands"
+        },
+        {
+          "label": "B",
+          "text": "To chew gum quickly"
+        },
+        {
+          "label": "C",
+          "text": "To face a painful or difficult situation bravely"
+        },
+        {
+          "label": "D",
+          "text": "To avoid taking responsibility"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The phrase originates from soldiers biting a bullet during surgery, so it denotes confronting hardship with courage.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "Which of the following sentences contains personification?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The river flowed swiftly downstream."
+        },
+        {
+          "label": "B",
+          "text": "The mountain stood tall against the sky."
+        },
+        {
+          "label": "C",
+          "text": "The sun rose early this morning."
+        },
+        {
+          "label": "D",
+          "text": "The wind whispered secrets through the trees."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Personification gives human qualities to non‑human things; here the wind is said to ‘whisper’.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same vowel sound as the letters in capitals: bEEn",
+      "options": [
+        {
+          "label": "A",
+          "text": "see"
+        },
+        {
+          "label": "B",
+          "text": "cot"
+        },
+        {
+          "label": "C",
+          "text": "bat"
+        },
+        {
+          "label": "D",
+          "text": "pin"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The capital letters EE give the /iː/ sound, which is also heard in ‘see’. The other options use different vowel sounds.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same consonant sound as the letters in capitals: shiP",
+      "options": [
+        {
+          "label": "A",
+          "text": "cab"
+        },
+        {
+          "label": "B",
+          "text": "cap"
+        },
+        {
+          "label": "C",
+          "text": "cob"
+        },
+        {
+          "label": "D",
+          "text": "cat"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The capital P represents the /p/ sound, which is also heard at the end of cap.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the spoken sentence “The manager will reSUME his duties tomorrow,” which word receives the primary stress?",
+      "options": [
+        {
+          "label": "A",
+          "text": "tomorrow"
+        },
+        {
+          "label": "B",
+          "text": "duties"
+        },
+        {
+          "label": "C",
+          "text": "reSUME"
+        },
+        {
+          "label": "D",
+          "text": "manager"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The stress is placed on the verb reSUME to highlight the action of resuming.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the spoken sentence “I DIDN’T say she stole the money,” what effect does the stress on “DIDN’T” have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It shows the speaker is accusing someone else."
+        },
+        {
+          "label": "B",
+          "text": "It shows the speaker is uncertain about the statement."
+        },
+        {
+          "label": "C",
+          "text": "It shows the speaker is surprised by the claim."
+        },
+        {
+          "label": "D",
+          "text": "It shows the speaker is denying having said it."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Stressing DIDN’T signals a denial of the previous statement.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the spoken sentence “Are you COMING tonight?” which intonation pattern is used?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rising intonation"
+        },
+        {
+          "label": "B",
+          "text": "No intonation"
+        },
+        {
+          "label": "C",
+          "text": "Level intonation"
+        },
+        {
+          "label": "D",
+          "text": "Falling intonation"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Yes‑no questions in English typically end with a rising pitch.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the spoken sentence “She ONLY ate the cake,” which meaning is conveyed by the stress on “ONLY”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "She ate only a small portion of the cake."
+        },
+        {
+          "label": "B",
+          "text": "She ate the cake and did nothing else."
+        },
+        {
+          "label": "C",
+          "text": "She ate the cake at only one time."
+        },
+        {
+          "label": "D",
+          "text": "She ate the cake because it was the only food available."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Stress on ONLY contrasts the action with any other possible actions, indicating exclusivity.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the spoken phrase “We visited the GREENhouse yesterday,” which stress pattern indicates that “greenhouse” is a single noun?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No stress on either syllable"
+        },
+        {
+          "label": "B",
+          "text": "Equal stress on both syllables"
+        },
+        {
+          "label": "C",
+          "text": "Primary stress on the first syllable"
+        },
+        {
+          "label": "D",
+          "text": "Primary stress on the second syllable"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Compound nouns have the main stress on the first component, e.g., GREENhouse.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the spoken sentence “The chef will SERVE the soup hot,” which word receives the primary stress?",
+      "options": [
+        {
+          "label": "A",
+          "text": "soup"
+        },
+        {
+          "label": "B",
+          "text": "chef"
+        },
+        {
+          "label": "C",
+          "text": "hot"
+        },
+        {
+          "label": "D",
+          "text": "SERVE"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The capitalised word SERVE indicates the syllable that is pronounced with the greatest emphasis.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the spoken sentence “She WASN’T listening to the lecture,” what effect does the stress on “WASN’T” have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It emphasizes that she did not listen, contrary to what might be expected"
+        },
+        {
+          "label": "B",
+          "text": "It indicates that she was listening earlier"
+        },
+        {
+          "label": "C",
+          "text": "It adds a polite tone to the statement"
+        },
+        {
+          "label": "D",
+          "text": "It shows surprise about the lecture"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Stressing WASN’T signals a contrast or denial, highlighting that she was not listening.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the spoken sentence “Do you want SOME tea?” which intonation pattern is used?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fall‑rise (low‑high) intonation"
+        },
+        {
+          "label": "B",
+          "text": "Rising intonation at the end of the sentence"
+        },
+        {
+          "label": "C",
+          "text": "Rise‑fall (high‑low) intonation"
+        },
+        {
+          "label": "D",
+          "text": "Falling intonation at the end"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Yes‑no questions in English typically end with a rising pitch, especially when the word SOME is stressed.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which word rhymes with \"night\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "loud"
+        },
+        {
+          "label": "B",
+          "text": "rain"
+        },
+        {
+          "label": "C",
+          "text": "light"
+        },
+        {
+          "label": "D",
+          "text": "cold"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Light ends with the same -ight sound as night, making them perfect rhymes. The other options have different vowel sounds.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which word rhymes with \"river\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "silver"
+        },
+        {
+          "label": "B",
+          "text": "giver"
+        },
+        {
+          "label": "C",
+          "text": "rival"
+        },
+        {
+          "label": "D",
+          "text": "cooker"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Giver ends with the same -iver sound as river, so they rhyme. Rival, silver and cooker do not share that ending.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which word rhymes with \"money\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "bunch"
+        },
+        {
+          "label": "B",
+          "text": "sun"
+        },
+        {
+          "label": "C",
+          "text": "honey"
+        },
+        {
+          "label": "D",
+          "text": "rain"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Honey shares the same vowel and final -ny sound as money, making them rhyme. The other options end with different sounds.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which word rhymes with \"bus\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "busk"
+        },
+        {
+          "label": "B",
+          "text": "bush"
+        },
+        {
+          "label": "C",
+          "text": "buzz"
+        },
+        {
+          "label": "D",
+          "text": "plus"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The ending sound \"-us\" in \"bus\" matches \"plus\"; the other options have different vowel or final sounds.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which word rhymes with \"fire\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "wire"
+        },
+        {
+          "label": "B",
+          "text": "fear"
+        },
+        {
+          "label": "C",
+          "text": "fir"
+        },
+        {
+          "label": "D",
+          "text": "far"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "\"Fire\" and \"wire\" share the same \"-ire\" sound, while the other choices end differently.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "In a poem about Lagos, which word rhymes with \"sea\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "see"
+        },
+        {
+          "label": "B",
+          "text": "sun"
+        },
+        {
+          "label": "C",
+          "text": "song"
+        },
+        {
+          "label": "D",
+          "text": "sand"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "\"Sea\" and \"see\" are homophones, giving an exact rhyme; the other words do not share the \"-ee\" sound.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which word rhymes with \"dream\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "dawn"
+        },
+        {
+          "label": "B",
+          "text": "cream"
+        },
+        {
+          "label": "C",
+          "text": "drum"
+        },
+        {
+          "label": "D",
+          "text": "drip"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "\"Dream\" and \"cream\" end with the same \"-eam\" sound, unlike the other options.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which word rhymes with \"light\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "large"
+        },
+        {
+          "label": "B",
+          "text": "lead"
+        },
+        {
+          "label": "C",
+          "text": "kite"
+        },
+        {
+          "label": "D",
+          "text": "laugh"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The words \"light\" and \"kite\" share the \"-ight\" ending; the distractors have different vowel or consonant endings.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same consonant sound as the letters in capitals: th (as in thin)",
+      "options": [
+        {
+          "label": "A",
+          "text": "though"
+        },
+        {
+          "label": "B",
+          "text": "that"
+        },
+        {
+          "label": "C",
+          "text": "this"
+        },
+        {
+          "label": "D",
+          "text": "think"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The TH in thin is the voiceless /θ/ sound, which is the same at the start of think.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same vowel sound as the letters in capitals: fOOd",
+      "options": [
+        {
+          "label": "A",
+          "text": "foot"
+        },
+        {
+          "label": "B",
+          "text": "flood"
+        },
+        {
+          "label": "C",
+          "text": "good"
+        },
+        {
+          "label": "D",
+          "text": "rude"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The letters OO in food stand for the long vowel /uː/, which is also the vowel in rude. Good and foot have the short /ʊ/, and flood has /ʌ/.",
+      "written_by": "claude",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same vowel sound as the letter in capitals: cUp",
+      "options": [
+        {
+          "label": "A",
+          "text": "love"
+        },
+        {
+          "label": "B",
+          "text": "cart"
+        },
+        {
+          "label": "C",
+          "text": "cube"
+        },
+        {
+          "label": "D",
+          "text": "put"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The U in cup is the short vowel /ʌ/. The O in love is pronounced the same way. Cube has /juː/, put has /ʊ/ and cart has /ɑː/.",
+      "written_by": "claude",
+      "verified": true,
+      "checked_by": "openai/gpt-oss-120b"
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same vowel sound as the letters in capitals: bIRd",
+      "options": [
+        {
+          "label": "A",
+          "text": "bead"
+        },
+        {
+          "label": "B",
+          "text": "word"
+        },
+        {
+          "label": "C",
+          "text": "bed"
+        },
+        {
+          "label": "D",
+          "text": "beard"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "IR in bird is the long vowel /ɜː/, the same sound as OR in word. Beard has the diphthong /ɪə/, bead has /iː/ and bed has /e/.",
+      "written_by": "claude",
+      "verified": true,
+      "checked_by": "openai/gpt-oss-120b"
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that contains the same consonant sound as the letters in capitals: PHone",
+      "options": [
+        {
+          "label": "A",
+          "text": "hop"
+        },
+        {
+          "label": "B",
+          "text": "pin"
+        },
+        {
+          "label": "C",
+          "text": "laugh"
+        },
+        {
+          "label": "D",
+          "text": "shop"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "PH in phone is pronounced /f/. The GH at the end of laugh is also pronounced /f/. Pin has /p/, shop has /ʃ/ and hop has /h/.",
+      "written_by": "claude",
+      "verified": true,
+      "checked_by": "openai/gpt-oss-120b"
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same vowel sound as the letters in capitals: bOAt",
+      "options": [
+        {
+          "label": "A",
+          "text": "but"
+        },
+        {
+          "label": "B",
+          "text": "bought"
+        },
+        {
+          "label": "C",
+          "text": "bat"
+        },
+        {
+          "label": "D",
+          "text": "show"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "OA in boat is the diphthong /əʊ/, the same sound as OW in show. Bought has /ɔː/, but has /ʌ/ and bat has /æ/.",
+      "written_by": "claude",
+      "verified": true,
+      "checked_by": "openai/gpt-oss-120b"
+    }
+  ]
+}

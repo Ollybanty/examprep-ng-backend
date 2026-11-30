@@ -1,0 +1,2607 @@
+{
+  "exam": "JAMB",
+  "subject": "chemistry",
+  "checked_by": "openai/gpt-oss-20b",
+  "questions": [
+    {
+      "topic": "Separation of Mixtures",
+      "stem_text": "Which laboratory technique is most suitable for separating a mixture of sand and common table salt?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Filtration"
+        },
+        {
+          "label": "B",
+          "text": "Sublimation"
+        },
+        {
+          "label": "C",
+          "text": "Distillation"
+        },
+        {
+          "label": "D",
+          "text": "Chromatography"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Filtration retains the sand on filter paper while the salt dissolved in water passes through; evaporation of the filtrate then yields the salt.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Separation of Mixtures",
+      "stem_text": "To separate a mixture of oil and water in a beaker, which method should be used?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Centrifugation"
+        },
+        {
+          "label": "B",
+          "text": "Decantation"
+        },
+        {
+          "label": "C",
+          "text": "Filtration"
+        },
+        {
+          "label": "D",
+          "text": "Sublimation"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Oil and water are immiscible and have different densities; the denser water can be poured off leaving the oil, which is decantation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Separation of Mixtures",
+      "stem_text": "A mixture contains ethanol (bp 78 °C) and water (bp 100 °C). Which technique will give the best separation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Simple distillation"
+        },
+        {
+          "label": "B",
+          "text": "Crystallisation"
+        },
+        {
+          "label": "C",
+          "text": "Fractional distillation"
+        },
+        {
+          "label": "D",
+          "text": "Filtration"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The close boiling points require a column that provides repeated vapour‑condensation cycles, i.e., fractional distillation, to obtain good separation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Separation of Mixtures",
+      "stem_text": "A sample of iron filings mixed with powdered sulfur needs to be purified. Which separation method is appropriate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Centrifugation"
+        },
+        {
+          "label": "B",
+          "text": "Sublimation"
+        },
+        {
+          "label": "C",
+          "text": "Chromatography"
+        },
+        {
+          "label": "D",
+          "text": "Magnetic separation"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Iron is ferromagnetic and can be attracted by a magnet, leaving the non‑magnetic sulfur behind.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Separation of Mixtures",
+      "stem_text": "A pharmacist in Lagos has a mixture of powdered aspirin and glucose. The particles of aspirin are larger than those of glucose. Which method will most effectively separate them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sieving"
+        },
+        {
+          "label": "B",
+          "text": "Chromatography"
+        },
+        {
+          "label": "C",
+          "text": "Sublimation"
+        },
+        {
+          "label": "D",
+          "text": "Distillation"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Sieving uses a mesh that allows the finer glucose particles to pass while retaining the larger aspirin particles.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Separation of Mixtures",
+      "stem_text": "Which technique is used to separate the different coloured pigments in ink?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Filtration"
+        },
+        {
+          "label": "B",
+          "text": "Paper chromatography"
+        },
+        {
+          "label": "C",
+          "text": "Decantation"
+        },
+        {
+          "label": "D",
+          "text": "Simple distillation"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Paper chromatography relies on different solubilities and capillary action, causing pigments to travel at different rates and thus separate.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Separation of Mixtures",
+      "stem_text": "A mixture of blue copper(II) sulphate pentahydrate crystals and colourless sand is to be purified. Which laboratory technique will most effectively separate the two components?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Direct filtration of the mixture"
+        },
+        {
+          "label": "B",
+          "text": "Distillation"
+        },
+        {
+          "label": "C",
+          "text": "Dissolve the mixture in water and filter the solution"
+        },
+        {
+          "label": "D",
+          "text": "Magnetic separation"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Copper sulphate is soluble in water while sand is not; dissolving and then filtering removes the sand, and evaporation of the filtrate gives back the crystals.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Atomic Structure",
+      "stem_text": "When an electron in a hydrogen atom drops from n = 4 to n = 2, the wavelength of the emitted radiation is closest to",
+      "options": [
+        {
+          "label": "A",
+          "text": "410 nm"
+        },
+        {
+          "label": "B",
+          "text": "656 nm"
+        },
+        {
+          "label": "C",
+          "text": "434 nm"
+        },
+        {
+          "label": "D",
+          "text": "486 nm"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Using the Rydberg formula λ = 1/R_H (1/2² – 1/4²) gives λ ≈ 4.86×10⁻⁷ m, i.e. 486 nm.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Atomic Structure",
+      "stem_text": "The relative atomic mass of chlorine is 35.45. If 75% of natural chlorine is ^35Cl and the rest is ^37Cl, what is the atomic mass of ^37Cl?",
+      "options": [
+        {
+          "label": "A",
+          "text": "36.8 u"
+        },
+        {
+          "label": "B",
+          "text": "38.0 u"
+        },
+        {
+          "label": "C",
+          "text": "37.5 u"
+        },
+        {
+          "label": "D",
+          "text": "34.9 u"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "0.75·35 + 0.25·x = 35.45 → x = (35.45‑26.25)/0.25 = 36.8 u.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Atomic Structure",
+      "stem_text": "Which electron configuration corresponds to the element with atomic number 26?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[Ar] 3d⁵ 4s³"
+        },
+        {
+          "label": "B",
+          "text": "[Ar] 3d⁶ 4s²"
+        },
+        {
+          "label": "C",
+          "text": "[Ar] 3d⁸ 4s⁰"
+        },
+        {
+          "label": "D",
+          "text": "[Ar] 3d⁴ 4s⁴"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Atomic number 26 gives 26 electrons; after the noble gas Ar (18 e⁻) the remaining 8 fill 4s² then 3d⁶.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Atomic Structure",
+      "stem_text": "How many orbitals are possible for an electron with principal quantum number n = 3 and azimuthal quantum number l = 2?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "5"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "For a given l, the magnetic quantum number m_l can take values –l to +l, giving 2l+1 = 5 orbitals.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Atomic Structure",
+      "stem_text": "Relative masses: electron = 0.00055 u, proton = 1.0073 u, neutron = 1.0087 u. Which statement is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The mass of an electron is equal to that of a proton."
+        },
+        {
+          "label": "B",
+          "text": "The mass of a proton is greater than that of a neutron."
+        },
+        {
+          "label": "C",
+          "text": "The mass of an electron is greater than that of a neutron."
+        },
+        {
+          "label": "D",
+          "text": "The mass of a neutron is greater than that of a proton."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The neutron mass (1.0087 u) is slightly larger than the proton mass (1.0073 u).",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Atomic Structure",
+      "stem_text": "A chemist in Abuja analyses a sample of sodium chloride and finds that the mass ratio of ^23Na to ^35Cl is 0.657. If the atomic mass of ^23Na is 22.99 u, what atomic mass of ^35Cl was used?",
+      "options": [
+        {
+          "label": "A",
+          "text": "35.0 u"
+        },
+        {
+          "label": "B",
+          "text": "36.1 u"
+        },
+        {
+          "label": "C",
+          "text": "34.5 u"
+        },
+        {
+          "label": "D",
+          "text": "33.8 u"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "mass Cl = mass Na /0.657 = 22.99/0.657 ≈ 35.0 u.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Atomic Structure",
+      "stem_text": "The relative atomic mass of bromine is 79.904 u. Natural bromine consists of 50.69 % ^79Br (atomic mass 78.918 u) and the remainder ^81Br. What is the atomic mass of ^81Br (to two decimal places)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "80.05 u"
+        },
+        {
+          "label": "B",
+          "text": "80.94 u"
+        },
+        {
+          "label": "C",
+          "text": "82.00 u"
+        },
+        {
+          "label": "D",
+          "text": "81.00 u"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "79.904 = 0.5069×78.918 + 0.4931×x → x = (79.904‑0.5069×78.918)/0.4931 ≈ 80.94 u.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Periodic Table",
+      "stem_text": "Which element has the electron configuration [Ar] 4s² 3d¹⁰ 4p⁶?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Strontium (Sr)"
+        },
+        {
+          "label": "B",
+          "text": "Xenon (Xe)"
+        },
+        {
+          "label": "C",
+          "text": "Krypton (Kr)"
+        },
+        {
+          "label": "D",
+          "text": "Rubidium (Rb)"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The configuration given corresponds to the noble gas krypton, which follows argon in the periodic table.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Periodic Table",
+      "stem_text": "The mineral galena is the most important ore of which element?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zinc (Zn)"
+        },
+        {
+          "label": "B",
+          "text": "Copper (Cu)"
+        },
+        {
+          "label": "C",
+          "text": "Iron (Fe)"
+        },
+        {
+          "label": "D",
+          "text": "Lead (Pb)"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Galena is lead sulfide (PbS) and is the chief source of lead.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Periodic Table",
+      "stem_text": "In which period does the first transition series begin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Period 4"
+        },
+        {
+          "label": "B",
+          "text": "Period 6"
+        },
+        {
+          "label": "C",
+          "text": "Period 5"
+        },
+        {
+          "label": "D",
+          "text": "Period 3"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The first transition series starts with scandium (Sc) in period 4.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Periodic Table",
+      "stem_text": "Which statement about the lanthanide series is false?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Their atomic numbers run from 57 to 71"
+        },
+        {
+          "label": "B",
+          "text": "They are placed in group 3 of the periodic table"
+        },
+        {
+          "label": "C",
+          "text": "They are all metals"
+        },
+        {
+          "label": "D",
+          "text": "Their electrons fill the 5f subshell"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Lanthanides are usually shown in a separate block, not in group 3.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Periodic Table",
+      "stem_text": "A pure sample of sodium costs ₦2500 per gram. What is the total cost of 0.5 mol of Na? (Molar mass of Na = 23 g mol⁻¹)",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦5 750"
+        },
+        {
+          "label": "B",
+          "text": "₦11 500"
+        },
+        {
+          "label": "C",
+          "text": "₦28 750"
+        },
+        {
+          "label": "D",
+          "text": "₦23 000"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "0.5 mol × 23 g mol⁻¹ = 11.5 g; 11.5 g × ₦2500 g⁻¹ = ₦28 750.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Periodic Table",
+      "stem_text": "Which element has the highest first ionisation energy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fluorine (F)"
+        },
+        {
+          "label": "B",
+          "text": "Neon (Ne)"
+        },
+        {
+          "label": "C",
+          "text": "Oxygen (O)"
+        },
+        {
+          "label": "D",
+          "text": "Helium (He)"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Helium, being the smallest noble gas, requires the most energy to remove its first electron.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Periodic Table",
+      "stem_text": "Which element is located in group 2 and period 4 of the periodic table?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Calcium (Ca)"
+        },
+        {
+          "label": "B",
+          "text": "Strontium (Sr)"
+        },
+        {
+          "label": "C",
+          "text": "Magnesium (Mg)"
+        },
+        {
+          "label": "D",
+          "text": "Potassium (K)"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Group 2 contains the alkaline‑earth metals; in period 4 the only such element is calcium.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Bonding",
+      "stem_text": "What type of chemical bond is formed between Na⁺ and Cl⁻ ions in common table salt?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrogen"
+        },
+        {
+          "label": "B",
+          "text": "Ionic"
+        },
+        {
+          "label": "C",
+          "text": "Covalent"
+        },
+        {
+          "label": "D",
+          "text": "Metallic"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Sodium loses an electron to become Na⁺ and chlorine gains one to become Cl⁻; the electrostatic attraction between these oppositely charged ions constitutes an ionic bond.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Bonding",
+      "stem_text": "The bond angle in an ammonia (NH₃) molecule is closest to which value?",
+      "options": [
+        {
+          "label": "A",
+          "text": "180°"
+        },
+        {
+          "label": "B",
+          "text": "109.5°"
+        },
+        {
+          "label": "C",
+          "text": "107°"
+        },
+        {
+          "label": "D",
+          "text": "120°"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Ammonia has a trigonal pyramidal shape due to one lone pair on nitrogen, giving a bond angle of about 107°, slightly less than the tetrahedral 109.5°.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Bonding",
+      "stem_text": "A water sample taken from the River Niger shows a dipole moment of 1.85 D. Which statement best explains this observation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water molecules have polar covalent O‑H bonds and a bent shape, giving a net dipole."
+        },
+        {
+          "label": "B",
+          "text": "Water molecules are non‑polar because O and H have similar electronegativity"
+        },
+        {
+          "label": "C",
+          "text": "The dipole moment arises from hydrogen‑bonding between molecules"
+        },
+        {
+          "label": "D",
+          "text": "It is due to ionic dissociation of H⁺ and OH⁻ in the water"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The O‑H bonds are polar and the molecule is bent (≈104.5°), so the bond dipoles do not cancel, resulting in a measurable molecular dipole moment.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Bonding",
+      "stem_text": "Which hybridisation of the central atom leads to a trigonal planar molecular geometry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "dsp³"
+        },
+        {
+          "label": "B",
+          "text": "sp²"
+        },
+        {
+          "label": "C",
+          "text": "sp³"
+        },
+        {
+          "label": "D",
+          "text": "sp"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "sp² hybridisation uses one s and two p orbitals, giving three equivalent sp² orbitals arranged 120° apart, which produces a trigonal planar shape.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Bonding",
+      "stem_text": "What type of chemical bond predominates in potassium iodide (KI) solid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Covalent bond"
+        },
+        {
+          "label": "B",
+          "text": "Metallic bond"
+        },
+        {
+          "label": "C",
+          "text": "Hydrogen bond"
+        },
+        {
+          "label": "D",
+          "text": "Ionic bond"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Potassium donates an electron to iodine, forming K⁺ and I⁻ ions that are held together by electrostatic attraction, characteristic of an ionic bond.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Bonding",
+      "stem_text": "The bond angle between the H‑C‑H bonds in a methane (CH₄) molecule is closest to:",
+      "options": [
+        {
+          "label": "A",
+          "text": "180°"
+        },
+        {
+          "label": "B",
+          "text": "90°"
+        },
+        {
+          "label": "C",
+          "text": "109.5°"
+        },
+        {
+          "label": "D",
+          "text": "120°"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Carbon in CH₄ is sp³ hybridised, giving a tetrahedral geometry with bond angles of approximately 109.5°.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Bonding",
+      "stem_text": "Which hybridisation of a central atom results in a trigonal planar molecular geometry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sp"
+        },
+        {
+          "label": "B",
+          "text": "dsp³"
+        },
+        {
+          "label": "C",
+          "text": "sp³"
+        },
+        {
+          "label": "D",
+          "text": "sp²"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "sp² hybridisation uses one s and two p orbitals, giving three equivalent orbitals arranged in a plane 120° apart, characteristic of trigonal planar geometry.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stoichiometry and the Mole Concept",
+      "stem_text": "How many molecules are there in 2.5 mol of CO₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.5×10²⁴ molecules"
+        },
+        {
+          "label": "B",
+          "text": "2.5×10²³ molecules"
+        },
+        {
+          "label": "C",
+          "text": "1.2×10²⁴ molecules"
+        },
+        {
+          "label": "D",
+          "text": "6.0×10²³ molecules"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Number of molecules = moles × Avogadro's number = 2.5 × 6.022×10²³ ≈ 1.5×10²⁴.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stoichiometry and the Mole Concept",
+      "stem_text": "When 10.0 g of CaCO₃ decomposes on heating, how many grams of CO₂ are produced? (Molar masses: CaCO₃=100 g·mol⁻¹, CO₂=44 g·mol⁻¹)",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.2 g"
+        },
+        {
+          "label": "B",
+          "text": "4.4 g"
+        },
+        {
+          "label": "C",
+          "text": "8.8 g"
+        },
+        {
+          "label": "D",
+          "text": "5.5 g"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Moles of CaCO₃ = 10.0/100 = 0.10 mol; CO₂ is produced 1:1, so mass = 0.10 × 44 = 4.4 g.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stoichiometry and the Mole Concept",
+      "stem_text": "A chemical shop in Lagos sells sodium hydroxide at ₦250 per 0.5 mol. How much will 2.0 mol cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦750"
+        },
+        {
+          "label": "B",
+          "text": "₦250"
+        },
+        {
+          "label": "C",
+          "text": "₦1000"
+        },
+        {
+          "label": "D",
+          "text": "₦500"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "0.5 mol costs ₦250, therefore 1 mol costs ₦500 and 2.0 mol costs 2 × ₦500 = ₦1000.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stoichiometry and the Mole Concept",
+      "stem_text": "In the reaction 2 Al + 3 Cl₂ → 2 AlCl₃, if 5.0 g of Al reacts with excess Cl₂, how many grams of AlCl₃ are formed? (Al=27 g·mol⁻¹, AlCl₃=133.5 g·mol⁻¹)",
+      "options": [
+        {
+          "label": "A",
+          "text": "31.0 g"
+        },
+        {
+          "label": "B",
+          "text": "12.4 g"
+        },
+        {
+          "label": "C",
+          "text": "37.5 g"
+        },
+        {
+          "label": "D",
+          "text": "24.7 g"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Moles Al = 5.0/27 = 0.185 mol; stoichiometry gives the same moles of AlCl₃, so mass = 0.185 × 133.5 ≈ 24.7 g.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stoichiometry and the Mole Concept",
+      "stem_text": "A compound contains 40% C, 6.7% H and 53.3% O by mass. What is its empirical formula?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₂O"
+        },
+        {
+          "label": "B",
+          "text": "CHO"
+        },
+        {
+          "label": "C",
+          "text": "C₂H₅O"
+        },
+        {
+          "label": "D",
+          "text": "C₂H₄O₂"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Assuming 100 g sample: moles C =40/12=3.33, H=6.7/1=6.7, O=53.3/16=3.33; divide by 3.33 gives ratio C₁H₂O₁, i.e., CH₂O.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stoichiometry and the Mole Concept",
+      "stem_text": "If the theoretical yield of a reaction is 25.0 g of product and the actual yield obtained is 19.0 g, what is the percent yield?",
+      "options": [
+        {
+          "label": "A",
+          "text": "64%"
+        },
+        {
+          "label": "B",
+          "text": "76%"
+        },
+        {
+          "label": "C",
+          "text": "80%"
+        },
+        {
+          "label": "D",
+          "text": "95%"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Percent yield = (actual ÷ theoretical) ×100 = (19.0/25.0)×100 = 76%.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "According to Boyle’s law, if the pressure of a fixed amount of gas is increased from 1.0 atm to 2.0 atm at constant temperature, the volume will",
+      "options": [
+        {
+          "label": "A",
+          "text": "double"
+        },
+        {
+          "label": "B",
+          "text": "increase by 50 %"
+        },
+        {
+          "label": "C",
+          "text": "be halved"
+        },
+        {
+          "label": "D",
+          "text": "remain the same"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Boyle’s law states P₁V₁=P₂V₂, so V₂=V₁×P₁/P₂=V₁×1/2, i.e. the volume becomes one‑half of the original.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "A gas occupies 3.0 L at 27 °C. What volume will it occupy at 127 °C if the pressure is kept constant?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.0 L"
+        },
+        {
+          "label": "B",
+          "text": "2.0 L"
+        },
+        {
+          "label": "C",
+          "text": "3.5 L"
+        },
+        {
+          "label": "D",
+          "text": "4.0 L"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Convert to Kelvin: T₁=300 K, T₂=400 K. Using Charles’s law V₁/T₁=V₂/T₂ gives V₂=3.0×400/300=4.0 L.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "A sample of gas at 1 atm and 298 K occupies 2.5 L. What pressure will it exert at 350 K if the volume remains 2.5 L?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.17 atm"
+        },
+        {
+          "label": "B",
+          "text": "1.00 atm"
+        },
+        {
+          "label": "C",
+          "text": "0.85 atm"
+        },
+        {
+          "label": "D",
+          "text": "1.25 atm"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "From P₁/T₁=P₂/T₂, P₂=1 atm×350/298≈1.17 atm.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "According to Graham’s law of effusion, which statement is correct for hydrogen (M=2) and oxygen (M=32) at the same temperature and pressure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen effuses four times faster than hydrogen"
+        },
+        {
+          "label": "B",
+          "text": "Hydrogen effuses four times faster than oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Hydrogen effuses twice as fast as oxygen"
+        },
+        {
+          "label": "D",
+          "text": "Both gases effuse at the same rate"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Rate ∝1/√M, so rate_H/rate_O=√(M_O/M_H)=√(32/2)=4.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "A mixture of nitrogen and carbon dioxide gases exerts a total pressure of 750 mmHg at 298 K. The partial pressure of nitrogen is 300 mmHg. What is the mole fraction of carbon dioxide in the mixture?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.75"
+        },
+        {
+          "label": "B",
+          "text": "0.30"
+        },
+        {
+          "label": "C",
+          "text": "0.60"
+        },
+        {
+          "label": "D",
+          "text": "0.40"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "p_CO₂=750‑300=450 mmHg; mole fraction χ_CO₂=p_CO₂/P_total=450/750=0.60.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "A 5.0 L sample of gas is at 298 K and 1.0 atm. It is heated to 350 K while the pressure is increased to 1.5 atm. What is the final volume of the gas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.9 L"
+        },
+        {
+          "label": "B",
+          "text": "4.2 L"
+        },
+        {
+          "label": "C",
+          "text": "2.8 L"
+        },
+        {
+          "label": "D",
+          "text": "3.9 L"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Using the combined gas law, V₂ = P₁V₁T₂/(P₂T₁) = (1.0 atm × 5.0 L × 350 K)/(1.5 atm × 298 K) ≈ 3.9 L.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Acids, Bases and Salts",
+      "stem_text": "What is the conjugate base formed when hydrochloric acid (HCl) donates a proton?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cl⁻"
+        },
+        {
+          "label": "B",
+          "text": "HCl⁻"
+        },
+        {
+          "label": "C",
+          "text": "Cl₂"
+        },
+        {
+          "label": "D",
+          "text": "H₂O"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "When HCl loses H⁺ it becomes Cl⁻, the conjugate base of the strong acid HCl.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Acids, Bases and Salts",
+      "stem_text": "A solution has [H⁺] = 1.0 × 10⁻⁴ M. What is its pH?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "pH = –log[H⁺] = –log(1.0 × 10⁻⁴) = 4.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Acids, Bases and Salts",
+      "stem_text": "When 25.0 cm³ of 0.20 M NaOH is mixed with excess H₂SO₄, how many moles of Na₂SO₄ are formed? (2 NaOH + H₂SO₄ → Na₂SO₄ + 2 H₂O)",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.005 mol"
+        },
+        {
+          "label": "B",
+          "text": "0.01 mol"
+        },
+        {
+          "label": "C",
+          "text": "0.0025 mol"
+        },
+        {
+          "label": "D",
+          "text": "0.0005 mol"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Moles of NaOH = 0.025 L × 0.20 M = 0.005 mol; the stoichiometry requires 2 mol NaOH per 1 mol Na₂SO₄, giving 0.005/2 = 0.0025 mol Na₂SO₄.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Acids, Bases and Salts",
+      "stem_text": "A buffer solution prepared in Lagos contains 0.10 M acetic acid (CH₃COOH) and 0.15 M sodium acetate (CH₃COONa). What is its pH? (pKa of acetic acid = 4.76)",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.12"
+        },
+        {
+          "label": "B",
+          "text": "4.00"
+        },
+        {
+          "label": "C",
+          "text": "4.60"
+        },
+        {
+          "label": "D",
+          "text": "4.94"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Using Henderson‑Hasselbalch: pH = pKa + log([A⁻]/[HA]) = 4.76 + log(0.15/0.10) ≈ 4.76 + 0.176 = 4.94.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Acids, Bases and Salts",
+      "stem_text": "Which of the following salts will produce a basic solution when dissolved in water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na₂CO₃"
+        },
+        {
+          "label": "B",
+          "text": "FeCl₃"
+        },
+        {
+          "label": "C",
+          "text": "CH₃COONH₄"
+        },
+        {
+          "label": "D",
+          "text": "NH₄Cl"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Na₂CO₃ is the salt of a strong base (NaOH) and a weak acid (H₂CO₃), so its aqueous solution is basic.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Acids, Bases and Salts",
+      "stem_text": "Which of the following is a strong acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "HF"
+        },
+        {
+          "label": "B",
+          "text": "HClO₄"
+        },
+        {
+          "label": "C",
+          "text": "H₂CO₃"
+        },
+        {
+          "label": "D",
+          "text": "CH₃COOH"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Perchloric acid (HClO₄) ionises completely in water, whereas the other listed acids are weak or only moderately strong.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Oxidation and Reduction",
+      "stem_text": "In the reaction 2Fe²⁺ + H₂O₂ + 2H⁺ → 2Fe³⁺ + 2H₂O, which species acts as the oxidising agent?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H⁺"
+        },
+        {
+          "label": "B",
+          "text": "Fe³⁺"
+        },
+        {
+          "label": "C",
+          "text": "H₂O₂"
+        },
+        {
+          "label": "D",
+          "text": "Fe²⁺"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The oxidising agent is the substance that gains electrons; H₂O₂ is reduced to H₂O, so it is the oxidiser.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Oxidation and Reduction",
+      "stem_text": "In the galvanic cell Zn(s) | Zn²⁺ (0.10 M) || Cu²⁺ (0.010 M) | Cu(s), which electrode functions as the cathode?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both electrodes are anodes"
+        },
+        {
+          "label": "B",
+          "text": "No cathode forms"
+        },
+        {
+          "label": "C",
+          "text": "Zn electrode"
+        },
+        {
+          "label": "D",
+          "text": "Cu electrode"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Cu²⁺ is reduced to Cu at the right-hand electrode, making it the cathode.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Oxidation and Reduction",
+      "stem_text": "When copper(II) nitrate is heated it yields copper(II) oxide and nitrogen dioxide. What is the change in oxidation number of nitrogen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+5 to +4"
+        },
+        {
+          "label": "B",
+          "text": "+5 to +3"
+        },
+        {
+          "label": "C",
+          "text": "+4 to +5"
+        },
+        {
+          "label": "D",
+          "text": "0 to +4"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "In nitrate ion nitrogen is +5; in NO₂ it is +4, so the oxidation number decreases from +5 to +4.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Oxidation and Reduction",
+      "stem_text": "How many moles of electrons are transferred when 0.0250 mol of KMnO₄ reacts in acidic medium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.0500 mol e⁻"
+        },
+        {
+          "label": "B",
+          "text": "0.125 mol e⁻"
+        },
+        {
+          "label": "C",
+          "text": "0.0050 mol e⁻"
+        },
+        {
+          "label": "D",
+          "text": "0.0250 mol e⁻"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "In acid, each mole of KMnO₄ gains 5 electrons; 0.0250 × 5 = 0.125 mol e⁻.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Oxidation and Reduction",
+      "stem_text": "In Lagos coastal water the dissolved oxygen is 5.0 mg L⁻¹ and the water contains 2.0×10⁻⁶ mol Fe²⁺ per litre. What mass of KMnO₄ (M=158 g mol⁻¹) is required to oxidise all Fe²⁺ to Fe³⁺?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.58 mg"
+        },
+        {
+          "label": "B",
+          "text": "3.16 mg"
+        },
+        {
+          "label": "C",
+          "text": "0.063 mg"
+        },
+        {
+          "label": "D",
+          "text": "0.32 mg"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Fe²⁺ → Fe³⁺ needs one electron per Fe; KMnO₄ accepts 5 e⁻ per mole, so moles KMnO₄ = 2.0×10⁻⁶ ÷ 5 = 4.0×10⁻⁷ mol; mass = 4.0×10⁻⁷ ×158 = 6.32×10⁻⁵ g = 0.063 mg.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Oxidation and Reduction",
+      "stem_text": "Which of the following statements about oxidation numbers is false?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The oxidation number of oxygen is usually –2"
+        },
+        {
+          "label": "B",
+          "text": "The sum of oxidation numbers in a neutral compound is zero"
+        },
+        {
+          "label": "C",
+          "text": "In peroxides, oxygen has oxidation number –1"
+        },
+        {
+          "label": "D",
+          "text": "The oxidation number of fluorine can be positive"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Fluorine is the most electronegative element and always has an oxidation number of –1 in its compounds; it never appears positive.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrolysis",
+      "stem_text": "When aqueous NaCl is electrolysed, which gas is produced at the cathode?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrogen gas (H₂)"
+        },
+        {
+          "label": "B",
+          "text": "Sodium metal (Na)"
+        },
+        {
+          "label": "C",
+          "text": "Chlorine gas (Cl₂)"
+        },
+        {
+          "label": "D",
+          "text": "Oxygen gas (O₂)"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "In aqueous solution water is reduced at the cathode before Na⁺ because its reduction potential is more favourable, giving H₂.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrolysis",
+      "stem_text": "What metal is deposited at the cathode during the electrolysis of molten calcium chloride (CaCl₂)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Calcium oxide (CaO)"
+        },
+        {
+          "label": "B",
+          "text": "Calcium metal (Ca)"
+        },
+        {
+          "label": "C",
+          "text": "Hydrogen gas (H₂)"
+        },
+        {
+          "label": "D",
+          "text": "Chlorine gas (Cl₂)"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Molten CaCl₂ provides Ca²⁺ ions; at the cathode they gain two electrons to form calcium metal.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrolysis",
+      "stem_text": "If 2 faradays of charge pass through molten aluminium oxide (Al₂O₃) during electrolysis, how many moles of aluminium are deposited?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3/2 mol"
+        },
+        {
+          "label": "B",
+          "text": "1 mol"
+        },
+        {
+          "label": "C",
+          "text": "2/3 mol"
+        },
+        {
+          "label": "D",
+          "text": "1/2 mol"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Al³⁺ + 3e⁻ → Al requires 3 faradays per mole Al, so 2 faradays give 2/3 mole.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrolysis",
+      "stem_text": "In a Lagos school laboratory, 965 C of charge passes through aqueous CuSO₄ solution. How many grams of copper are deposited at the cathode?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.16 g"
+        },
+        {
+          "label": "B",
+          "text": "0.64 g"
+        },
+        {
+          "label": "C",
+          "text": "1.28 g"
+        },
+        {
+          "label": "D",
+          "text": "0.32 g"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "965 C = 0.01 faraday; Cu²⁺ + 2e⁻ → Cu needs 2 faradays per mole, so moles Cu = 0.01/2 = 0.005 mol. Mass = 0.005 × 63.55 ≈ 0.32 g.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrolysis",
+      "stem_text": "In the electrolysis of aqueous sulphuric acid using inert platinum electrodes, which gas is liberated at the anode?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxygen (O₂)"
+        },
+        {
+          "label": "B",
+          "text": "Nitrogen (N₂)"
+        },
+        {
+          "label": "C",
+          "text": "Chlorine (Cl₂)"
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen (H₂)"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "At the anode water is oxidised: 2H₂O → O₂ + 4H⁺ + 4e⁻, giving oxygen gas.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrolysis",
+      "stem_text": "When molten potassium chloride (KCl) is electrolysed, which substance is obtained at the cathode?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Potassium chloride (KCl)"
+        },
+        {
+          "label": "B",
+          "text": "Potassium metal (K)"
+        },
+        {
+          "label": "C",
+          "text": "Chlorine gas (Cl₂)"
+        },
+        {
+          "label": "D",
+          "text": "Potassium hydroxide (KOH)"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "At the cathode K⁺ gains an electron to form potassium metal: K⁺ + e⁻ → K.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Equilibrium",
+      "stem_text": "For the gas‑phase reaction N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g) at equilibrium, [NH₃]=0.40 M, [N₂]=0.20 M and [H₂]=0.30 M. What is the value of the equilibrium constant Kc (to two significant figures)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "15"
+        },
+        {
+          "label": "B",
+          "text": "45"
+        },
+        {
+          "label": "C",
+          "text": "30"
+        },
+        {
+          "label": "D",
+          "text": "0.33"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Kc = [NH₃]²/([N₂][H₂]³)=0.40²/(0.20×0.30³)=0.16/0.0054≈29.6≈30.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Equilibrium",
+      "stem_text": "Adding a catalyst to a system at equilibrium will:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Decrease the equilibrium constant"
+        },
+        {
+          "label": "B",
+          "text": "Shift the equilibrium to the reactants"
+        },
+        {
+          "label": "C",
+          "text": "Shift the equilibrium to the products"
+        },
+        {
+          "label": "D",
+          "text": "Increase the rate at which equilibrium is reached but not change the position of equilibrium"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "A catalyst speeds up both forward and reverse reactions equally, so the equilibrium composition is unchanged.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Equilibrium",
+      "stem_text": "The reaction Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺ is used as a colour indicator. Which of the following changes will shift the equilibrium to the right, intensifying the colour?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Increasing the concentration of SCN⁻"
+        },
+        {
+          "label": "B",
+          "text": "Adding a common ion Fe³⁺"
+        },
+        {
+          "label": "C",
+          "text": "Decreasing temperature if the reaction is exothermic"
+        },
+        {
+          "label": "D",
+          "text": "Removing H⁺ ions from the solution"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "According to Le Chatelier, increasing a reactant (SCN⁻) drives the reaction toward product formation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Equilibrium",
+      "stem_text": "For the exothermic reaction 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g) ΔH = –198 kJ mol⁻¹, what happens to the equilibrium constant Kc when the temperature is raised?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The effect cannot be predicted without the value of ΔS"
+        },
+        {
+          "label": "B",
+          "text": "Kc decreases"
+        },
+        {
+          "label": "C",
+          "text": "Kc remains unchanged"
+        },
+        {
+          "label": "D",
+          "text": "Kc increases"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Increasing temperature adds heat to an exothermic system, shifting equilibrium toward reactants, thus Kc falls.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Equilibrium",
+      "stem_text": "A reaction A(g) ⇌ B(g) + C(g) has Kp = 4.0 × 10⁻³ at 25 °C. If the total pressure of the system is doubled, the equilibrium will shift",
+      "options": [
+        {
+          "label": "A",
+          "text": "no shift; only the rate changes"
+        },
+        {
+          "label": "B",
+          "text": "toward the side with more moles of gas (to the right)"
+        },
+        {
+          "label": "C",
+          "text": "toward the side with fewer moles of gas (to the left)"
+        },
+        {
+          "label": "D",
+          "text": "to produce more B and C without changing the ratio"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Doubling pressure favours the side with fewer gas molecules; here the left side has 1 mole versus 2 on the right, so equilibrium shifts left.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Chemical Equilibrium",
+      "stem_text": "In a Lagos water‑treatment plant the equilibrium H₂CO₃ ⇌ H⁺ + HCO₃⁻ has Ka = 4.3 × 10⁻⁷. If the water pH is 6.5 and [H₂CO₃] = 1.0 × 10⁻⁴ M, what is the concentration of HCO₃⁻?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8.6 × 10⁻⁵ M"
+        },
+        {
+          "label": "B",
+          "text": "3.2 × 10⁻⁴ M"
+        },
+        {
+          "label": "C",
+          "text": "2.1 × 10⁻⁴ M"
+        },
+        {
+          "label": "D",
+          "text": "1.4 × 10⁻⁴ M"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "[H⁺]=10⁻⁶.⁵=3.16 × 10⁻⁷ M; [HCO₃⁻]=Ka·[H₂CO₃]/[H⁺]=(4.3 × 10⁻⁷ × 1.0 × 10⁻⁴)/3.16 × 10⁻⁷≈1.36 × 10⁻⁴ M ≈1.4 × 10⁻⁴ M.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rates of Reaction",
+      "stem_text": "For the reaction 2A → products, the initial rate varies as the square of the concentration of A. If the concentration of A is doubled, the initial rate will:",
+      "options": [
+        {
+          "label": "A",
+          "text": "increase by a factor of 4"
+        },
+        {
+          "label": "B",
+          "text": "remain unchanged"
+        },
+        {
+          "label": "C",
+          "text": "increase by a factor of 2"
+        },
+        {
+          "label": "D",
+          "text": "decrease by a factor of 2"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Rate ∝[A]², so doubling [A] gives (2)² = 4 times the original rate.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rates of Reaction",
+      "stem_text": "When the temperature of a reaction is raised from 300 K to 310 K, the rate constant doubles. Using the Arrhenius equation, the activation energy is closest to:",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 × 10³ J mol⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "5.4 × 10⁴ J mol⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "2.7 × 10⁴ J mol⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "1.1 × 10⁵ J mol⁻¹"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "ln(k2/k1)=Ea/R(1/T1‑1/T2); 0.693 = Ea/8.314 ×(1/300‑1/310) gives Ea ≈5.36×10⁴ J mol⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rates of Reaction",
+      "stem_text": "Dr. Adeola adds a substance that speeds up the reaction without being consumed. Which statement about this substance is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It increases the equilibrium constant of the reaction"
+        },
+        {
+          "label": "B",
+          "text": "It only works at very high temperatures"
+        },
+        {
+          "label": "C",
+          "text": "It provides an alternative pathway with lower activation energy but is regenerated at the end of the reaction"
+        },
+        {
+          "label": "D",
+          "text": "It appears in the reaction products"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "A catalyst lowers the activation energy and is not consumed, so it reappears unchanged after the reaction.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rates of Reaction",
+      "stem_text": "The rate law for a reaction is rate = k[A][B]². What is the overall order of this reaction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The order with respect to A is 1 and with respect to B is 2; overall order = 1+2 = 3.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rates of Reaction",
+      "stem_text": "A Lagos factory carries out a gas‑phase reaction that is second order overall, rate = k[A][B]. If the total pressure is increased from 1 atm to 5 atm (temperature constant), by what factor does the rate increase?",
+      "options": [
+        {
+          "label": "A",
+          "text": "25"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "At constant temperature, concentration ∝ pressure; each reactant concentration becomes 5 times larger, so rate ∝5×5 =25.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rates of Reaction",
+      "stem_text": "A first‑order reaction has a half‑life of 20 min. What fraction of the reactant remains after 60 min?",
+      "options": [
+        {
+          "label": "A",
+          "text": "33.3 %"
+        },
+        {
+          "label": "B",
+          "text": "12.5 %"
+        },
+        {
+          "label": "C",
+          "text": "50 %"
+        },
+        {
+          "label": "D",
+          "text": "25 %"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Three half‑lives have passed (60/20); remaining fraction = (½)³ = 1/8 = 12.5 %.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Energy Changes",
+      "stem_text": "When a substance dissolves in water and the temperature of the solution rises, the process is",
+      "options": [
+        {
+          "label": "A",
+          "text": "spontaneous"
+        },
+        {
+          "label": "B",
+          "text": "neutral"
+        },
+        {
+          "label": "C",
+          "text": "exothermic"
+        },
+        {
+          "label": "D",
+          "text": "endothermic"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Heat is released to the surroundings, raising the temperature, which defines an exothermic process.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Energy Changes",
+      "stem_text": "The average bond enthalpies are: H–H 436 kJ·mol⁻¹, O=O 498 kJ·mol⁻¹, H–O 467 kJ·mol⁻¹. What is the enthalpy change for the reaction H₂(g) + ½ O₂(g) → H₂O(l)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "‑286 kJ·mol⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "‑210 kJ·mol⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "‑242 kJ·mol⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "‑249 kJ·mol⁻¹"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "ΔH = bonds broken – bonds formed = (436 + 0.5×498) – (2×467) = 685 – 934 = –249 kJ·mol⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Energy Changes",
+      "stem_text": "A 50.0 g metal at 120 °C is placed in 200 g water at 25 °C in an insulated calorimeter. The final temperature is 30.2 °C. What is the specific heat capacity of the metal? (c_water = 4.18 J·g⁻¹·°C⁻¹)",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.97 J·g⁻¹·°C⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "0.45 J·g⁻¹·°C⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "0.84 J·g⁻¹·°C⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "1.23 J·g⁻¹·°C⁻¹"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Heat gained by water = 200×4.18×5.2 = 4347 J. This equals heat lost by metal: 50×c×89.8, giving c = 4347/(50×89.8) ≈ 0.97 J·g⁻¹·°C⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Energy Changes",
+      "stem_text": "A 2.0 mol sample of methane is burnt in excess O₂. ΔH°_c for CH₄ = –890 kJ·mol⁻¹. How much money is saved if a Lagos household spends ₦0.25 per kJ of heat released?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦225"
+        },
+        {
+          "label": "B",
+          "text": "₦445"
+        },
+        {
+          "label": "C",
+          "text": "₦355"
+        },
+        {
+          "label": "D",
+          "text": "₦560"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Total heat released = 2.0×890 = 1780 kJ. Money saved = 1780×0.25 = ₦445.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Energy Changes",
+      "stem_text": "According to the Arrhenius equation, the rate constant doubles when temperature rises from 300 K to 310 K. Estimate the activation energy Ea (R = 8.314 J·mol⁻¹·K⁻¹).",
+      "options": [
+        {
+          "label": "A",
+          "text": "30 kJ·mol⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "80 kJ·mol⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "54 kJ·mol⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "120 kJ·mol⁻¹"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "ln2 = Ea/R (1/300 – 1/310); Ea = 0.693×8.314 /0.0001075 ≈ 5.76×10⁴ J ≈ 54 kJ·mol⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Energy Changes",
+      "stem_text": "Using Hess’s law, calculate ΔH for C(s) + 2 H₂(g) → CH₄(g) given: ΔH_f°[CH₄(g)] = –75 kJ·mol⁻¹, ΔH_f°[C(s)] = 0, ΔH_f°[H₂(g)] = 0, combustion data: CH₄ + 2 O₂ → CO₂ + 2 H₂O ΔH = –890 kJ·mol⁻¹; C + O₂ → CO₂ ΔH = –393 kJ·mol⁻¹; H₂ + ½ O₂ → H₂O ΔH = –286 kJ·mol⁻¹.",
+      "options": [
+        {
+          "label": "A",
+          "text": "‑393 kJ·mol⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "‑572 kJ·mol⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "‑890 kJ·mol⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "‑75 kJ·mol⁻¹"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The formation enthalpy of methane is given directly as –75 kJ·mol⁻¹; Hess’s law confirms this value.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Metals and their Compounds",
+      "stem_text": "The principal metal obtained from the ore bauxite is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zinc"
+        },
+        {
+          "label": "B",
+          "text": "Aluminium"
+        },
+        {
+          "label": "C",
+          "text": "Iron"
+        },
+        {
+          "label": "D",
+          "text": "Copper"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Bauxite is the main source of aluminium; it is processed by the Bayer and Hall‑Héroult processes to give metallic Al.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Metals and their Compounds",
+      "stem_text": "Which method is most commonly used to protect iron from corrosion in the construction of bridges?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anodising"
+        },
+        {
+          "label": "B",
+          "text": "Painting"
+        },
+        {
+          "label": "C",
+          "text": "Galvanisation"
+        },
+        {
+          "label": "D",
+          "text": "Passivation"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Galvanisation coats iron with a protective layer of zinc, which acts as a sacrificial anode and prevents rusting of the underlying iron.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Metals and their Compounds",
+      "stem_text": "What is the correct formula for copper(II) nitrate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CuNO₃"
+        },
+        {
+          "label": "B",
+          "text": "Cu₂(NO₃)₃"
+        },
+        {
+          "label": "C",
+          "text": "Cu₂NO₅"
+        },
+        {
+          "label": "D",
+          "text": "Cu(NO₃)₂"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Copper has a +2 charge and nitrate a –1 charge, so two nitrate ions are needed to balance one Cu²⁺, giving Cu(NO₃)₂.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Metals and their Compounds",
+      "stem_text": "If 1 mol of iron is heated in excess air, what mass of Fe₂O₃ is formed? (Molar mass Fe = 55.85 g mol⁻¹, O = 16.00 g mol⁻¹)",
+      "options": [
+        {
+          "label": "A",
+          "text": "79.9 g"
+        },
+        {
+          "label": "B",
+          "text": "112.0 g"
+        },
+        {
+          "label": "C",
+          "text": "71.5 g"
+        },
+        {
+          "label": "D",
+          "text": "159.7 g"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "2 Fe atoms give one Fe₂O₃ molecule; thus 1 mol Fe yields 0.5 mol Fe₂O₃. Molar mass of Fe₂O₃ = 2×55.85+3×16.00 = 159.7 g mol⁻¹. 0.5×159.7 ≈ 79.9 g.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Metals and their Compounds",
+      "stem_text": "Which metal oxide is amphoteric?",
+      "options": [
+        {
+          "label": "A",
+          "text": "MgO"
+        },
+        {
+          "label": "B",
+          "text": "ZnO"
+        },
+        {
+          "label": "C",
+          "text": "Na₂O"
+        },
+        {
+          "label": "D",
+          "text": "CaO"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Zinc oxide reacts both with acids and with strong bases, showing amphoteric behaviour, unlike the basic oxides CaO, Na₂O and MgO.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Metals and their Compounds",
+      "stem_text": "In the Hall‑Héroult process, aluminium is produced by electrolysing molten Al₂O₃ mixed with which compound to lower its melting point?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cryolite"
+        },
+        {
+          "label": "B",
+          "text": "Magnesium chloride"
+        },
+        {
+          "label": "C",
+          "text": "Sodium carbonate"
+        },
+        {
+          "label": "D",
+          "text": "Calcium fluoride"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Cryolite (Na₃AlF₆) dissolves Al₂O₃ and reduces the melting point, allowing efficient electrolysis.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Non-metals and their Compounds",
+      "stem_text": "Which non‑metal oxide reacts with water to give a strong acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "SO₂"
+        },
+        {
+          "label": "B",
+          "text": "SiO₂"
+        },
+        {
+          "label": "C",
+          "text": "N₂O₅"
+        },
+        {
+          "label": "D",
+          "text": "CO₂"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "N₂O₅ + H₂O → 2 HNO₃, a strong acid, while the other oxides form weak acids or no acid.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Non-metals and their Compounds",
+      "stem_text": "What is the oxidation state of sulphur in sulphuric acid (H₂SO₄)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+2"
+        },
+        {
+          "label": "B",
+          "text": "+4"
+        },
+        {
+          "label": "C",
+          "text": "+5"
+        },
+        {
+          "label": "D",
+          "text": "+6"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Each hydrogen is +1, each oxygen is –2; total charge 0 gives sulphur oxidation state +6.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Non-metals and their Compounds",
+      "stem_text": "When chlorine gas is passed into aqueous potassium bromide, the overall reaction is Cl₂ + 2 Br⁻ → 2 Cl⁻ + Br₂. Given E°(Cl₂/Cl⁻)=+1.36 V and E°(Br₂/Br⁻)=+1.07 V, what is the standard cell potential?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+0.29 V"
+        },
+        {
+          "label": "B",
+          "text": "0 V"
+        },
+        {
+          "label": "C",
+          "text": "-0.29 V"
+        },
+        {
+          "label": "D",
+          "text": "+2.43 V"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "E°cell = E°cathode – E°anode = 1.36 V – 1.07 V = +0.29 V.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Non-metals and their Compounds",
+      "stem_text": "A student in Enugu prepared 250 mL of a 0.20 M solution of ammonium nitrate (NH₄NO₃). How many grams of NH₄NO₃ were dissolved?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.0 g"
+        },
+        {
+          "label": "B",
+          "text": "4.0 g"
+        },
+        {
+          "label": "C",
+          "text": "2.5 g"
+        },
+        {
+          "label": "D",
+          "text": "8.0 g"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Moles = 0.20 mol L⁻¹ × 0.250 L = 0.05 mol; mass = 0.05 mol × 80 g mol⁻¹ ≈ 4.0 g.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Non-metals and their Compounds",
+      "stem_text": "What is the IUPAC name of the compound with formula P₄O₁₀?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tetraphosphorus decaoxide"
+        },
+        {
+          "label": "B",
+          "text": "Phosphorus pentoxide"
+        },
+        {
+          "label": "C",
+          "text": "Diphosphorus pentoxide"
+        },
+        {
+          "label": "D",
+          "text": "Tetraphosphorus decoxide"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The systematic name reflects four phosphorus atoms and ten oxygen atoms: tetraphosphorus decoxide.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Non-metals and their Compounds",
+      "stem_text": "Which non‑metal oxide is a colourless gas that dissolves in water to give a weak acid known as carbonic acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P₄O₁₀"
+        },
+        {
+          "label": "B",
+          "text": "NO"
+        },
+        {
+          "label": "C",
+          "text": "CO₂"
+        },
+        {
+          "label": "D",
+          "text": "SO₃"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "CO₂ reacts with water forming H₂CO₃ (carbonic acid), which is a weak acid. The other oxides produce strong acids or are not gases at room temperature.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Organic Chemistry",
+      "stem_text": "What functional group is present in acetophenone (C₆H₅COCH₃)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ketone"
+        },
+        {
+          "label": "B",
+          "text": "Alcohol"
+        },
+        {
+          "label": "C",
+          "text": "Carboxylic acid"
+        },
+        {
+          "label": "D",
+          "text": "Aldehyde"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Acetophenone contains the –CO– group attached to two carbon atoms, which defines a ketone.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Organic Chemistry",
+      "stem_text": "In an SN1 reaction, the rate of reaction depends primarily on the concentration of:",
+      "options": [
+        {
+          "label": "A",
+          "text": "The nucleophile"
+        },
+        {
+          "label": "B",
+          "text": "The solvent"
+        },
+        {
+          "label": "C",
+          "text": "The substrate (alkyl halide)"
+        },
+        {
+          "label": "D",
+          "text": "Both substrate and nucleophile equally"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "SN1 is a unimolecular nucleophilic substitution; the slow step involves only the substrate forming a carbocation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Organic Chemistry",
+      "stem_text": "If 1 mol of benzene costs ₦4 500, how much will 0.5 mol cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦2 250"
+        },
+        {
+          "label": "B",
+          "text": "₦9 000"
+        },
+        {
+          "label": "C",
+          "text": "₦3 000"
+        },
+        {
+          "label": "D",
+          "text": "₦4 500"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Cost is proportional to amount; 0.5 mol × ₦4 500 / mol = ₦2 250.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Organic Chemistry",
+      "stem_text": "Which compound is an example of a saturated hydrocarbon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hexene"
+        },
+        {
+          "label": "B",
+          "text": "Hexane"
+        },
+        {
+          "label": "C",
+          "text": "Hexanone"
+        },
+        {
+          "label": "D",
+          "text": "Hexanol"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Saturated hydrocarbons contain only single C‑C bonds; hexane (C₆H₁₄) fits this definition.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Organic Chemistry",
+      "stem_text": "What type of isomerism exists between 1‑butanol and 2‑butanol?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Functional isomerism"
+        },
+        {
+          "label": "B",
+          "text": "Metamerism"
+        },
+        {
+          "label": "C",
+          "text": "Chain isomerism"
+        },
+        {
+          "label": "D",
+          "text": "Position isomerism"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Both compounds have the same carbon skeleton but the –OH group is attached to different carbon atoms, which defines position isomerism.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Organic Chemistry",
+      "stem_text": "Which reagent will oxidise a primary alcohol to an aldehyde without further oxidation to a carboxylic acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sodium borohydride (NaBH₄)"
+        },
+        {
+          "label": "B",
+          "text": "Pyridinium chlorochromate (PCC)"
+        },
+        {
+          "label": "C",
+          "text": "Hydrogen over palladium (H₂/Pd)"
+        },
+        {
+          "label": "D",
+          "text": "Potassium permanganate (KMnO₄)"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "PCC is a mild oxidising agent that stops at the aldehyde stage, unlike stronger oxidisers that give carboxylic acids.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Water and Solutions",
+      "stem_text": "What is the pH of a neutral aqueous solution at 25 °C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "6"
+        },
+        {
+          "label": "C",
+          "text": "7"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "At 25 °C, the concentration of H⁺ ions in pure water is 1.0 × 10⁻⁷ mol L⁻¹, giving pH = –log(1.0 × 10⁻⁷) = 7.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Water and Solutions",
+      "stem_text": "A solution is prepared by dissolving 58.5 g of NaCl in 500 mL of water at 25 °C. What is its molarity?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.0 M"
+        },
+        {
+          "label": "B",
+          "text": "0.5 M"
+        },
+        {
+          "label": "C",
+          "text": "1.0 M"
+        },
+        {
+          "label": "D",
+          "text": "2.0 M"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Moles of NaCl = 58.5 g ÷ 58.44 g mol⁻¹ ≈ 1.00 mol. Volume = 0.500 L, so M = 1.00 mol ÷ 0.500 L = 2.0 M.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Water and Solutions",
+      "stem_text": "Hard water contains 0.5 g of CaCO₃ per litre. Express its hardness in mg CaCO₃ L⁻¹.",
+      "options": [
+        {
+          "label": "A",
+          "text": "500 mg L⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "0.05 mg L⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "5 mg L⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "50 mg L⁻¹"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "0.5 g = 500 mg, therefore the hardness is 500 mg of CaCO₃ per litre.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Water and Solutions",
+      "stem_text": "Adding 1 mol of a non‑volatile solute to 1 kg of water lowers the freezing point by 1.86 °C. What is the freezing point of the resulting solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 °C"
+        },
+        {
+          "label": "B",
+          "text": "‑1.86 °C"
+        },
+        {
+          "label": "C",
+          "text": "‑0.93 °C"
+        },
+        {
+          "label": "D",
+          "text": "‑3.72 °C"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Pure water freezes at 0 °C; a depression of 1.86 °C gives a freezing point of –1.86 °C.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Water and Solutions",
+      "stem_text": "At 298 K, a 0.2 mol L⁻¹ glucose solution is separated from pure water by a semipermeable membrane. What is the osmotic pressure of the solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9.8 atm"
+        },
+        {
+          "label": "B",
+          "text": "1.2 atm"
+        },
+        {
+          "label": "C",
+          "text": "4.9 atm"
+        },
+        {
+          "label": "D",
+          "text": "2.4 atm"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "π = iMRT = 1 × 0.2 mol L⁻¹ × 0.0821 L·atm K⁻¹ mol⁻¹ × 298 K ≈ 4.9 atm.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Water and Solutions",
+      "stem_text": "A resident of Enugu buys 2 L of bottled water priced at ₦150 per litre. If the water contains 150 mg of dissolved CaCO₃ per litre, what is the total mass of calcium carbonate ingested?",
+      "options": [
+        {
+          "label": "A",
+          "text": "600 mg"
+        },
+        {
+          "label": "B",
+          "text": "150 mg"
+        },
+        {
+          "label": "C",
+          "text": "450 mg"
+        },
+        {
+          "label": "D",
+          "text": "300 mg"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Mass of CaCO₃ = 150 mg L⁻¹ × 2 L = 300 mg.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    }
+  ]
+}

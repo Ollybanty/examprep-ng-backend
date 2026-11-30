@@ -1,0 +1,2607 @@
+{
+  "exam": "WAEC",
+  "subject": "biology",
+  "checked_by": "openai/gpt-oss-20b",
+  "questions": [
+    {
+      "topic": "Living Things and Classification",
+      "stem_text": "Arrange the following taxonomic ranks in the correct order from the broadest to the most specific: Kingdom, Phylum, Species, Class, Order, Family, Genus, Domain.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species"
+        },
+        {
+          "label": "B",
+          "text": "Kingdom, Domain, Phylum, Class, Order, Family, Genus, Species"
+        },
+        {
+          "label": "C",
+          "text": "Domain, Kingdom, Class, Phylum, Order, Family, Genus, Species"
+        },
+        {
+          "label": "D",
+          "text": "Kingdom, Phylum, Class, Order, Family, Genus, Species, Domain"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The hierarchy starts with Domain, then Kingdom, followed by Phylum, Class, Order, Family, Genus and finally Species.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Living Things and Classification",
+      "stem_text": "Which of the following is NOT a characteristic of living organisms?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ability to respond to stimuli"
+        },
+        {
+          "label": "B",
+          "text": "Ability to conduct electricity"
+        },
+        {
+          "label": "C",
+          "text": "Ability to grow and develop"
+        },
+        {
+          "label": "D",
+          "text": "Ability to reproduce"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Living things exhibit growth, response to stimuli and reproduction, but conducting electricity is not a biological characteristic.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Living Things and Classification",
+      "stem_text": "In the scientific name Homo sapiens, how should the specific epithet be written?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Underlined and capitalised"
+        },
+        {
+          "label": "B",
+          "text": "In capital letters and bold"
+        },
+        {
+          "label": "C",
+          "text": "In lower case italics"
+        },
+        {
+          "label": "D",
+          "text": "In upper case italics"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The species part of a binomial name is always written in lower case and italicised (or underlined when handwritten).",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Living Things and Classification",
+      "stem_text": "A farmer in Kaduna finds a plant with opposite leaves, square stems and aromatic oil glands. To which family does this plant most likely belong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fabaceae"
+        },
+        {
+          "label": "B",
+          "text": "Solanaceae"
+        },
+        {
+          "label": "C",
+          "text": "Asteraceae"
+        },
+        {
+          "label": "D",
+          "text": "Lamiaceae"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Square stems, opposite leaves and aromatic oils are typical features of the mint family, Lamiaceae.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Living Things and Classification",
+      "stem_text": "Which kingdom comprises organisms whose cell walls contain chitin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fungi"
+        },
+        {
+          "label": "B",
+          "text": "Animalia"
+        },
+        {
+          "label": "C",
+          "text": "Plantae"
+        },
+        {
+          "label": "D",
+          "text": "Protista"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Fungal cell walls are primarily composed of chitin, unlike plants (cellulose) or animals (no cell wall).",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Living Things and Classification",
+      "stem_text": "Which statement about the five‑kingdom classification is false?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fungi are heterotrophic organisms with cell walls"
+        },
+        {
+          "label": "B",
+          "text": "Viruses are classified as living organisms in the kingdom Monera"
+        },
+        {
+          "label": "C",
+          "text": "Protista contains mostly unicellular eukaryotes"
+        },
+        {
+          "label": "D",
+          "text": "Monera includes all prokaryotic organisms"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Viruses are not considered living organisms and are not placed in any of the five kingdoms; the other statements are correct.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Living Things and Classification",
+      "stem_text": "In the hierarchical system of classification, which taxonomic rank comes immediately after the rank of Class?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Genus"
+        },
+        {
+          "label": "B",
+          "text": "Family"
+        },
+        {
+          "label": "C",
+          "text": "Order"
+        },
+        {
+          "label": "D",
+          "text": "Phylum"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The sequence is Kingdom, Phylum, Class, Order, Family, Genus, Species, so Order follows Class directly.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Living Things and Classification",
+      "stem_text": "A biologist in Enugu isolates a microscopic organism that lacks a membrane‑bound nucleus and reproduces by binary fission. To which kingdom does this organism belong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fungi"
+        },
+        {
+          "label": "B",
+          "text": "Protista"
+        },
+        {
+          "label": "C",
+          "text": "Plantae"
+        },
+        {
+          "label": "D",
+          "text": "Monera"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Organisms without a true nucleus that reproduce by binary fission are prokaryotes, placed in the kingdom Monera.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cell Structure and Function",
+      "stem_text": "Which organelle is the site where ribosomal subunits are assembled?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nucleolus"
+        },
+        {
+          "label": "B",
+          "text": "Golgi apparatus"
+        },
+        {
+          "label": "C",
+          "text": "Mitochondrion"
+        },
+        {
+          "label": "D",
+          "text": "Lysosome"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The nucleolus within the nucleus is where rRNA is transcribed and ribosomal subunits are put together.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cell Structure and Function",
+      "stem_text": "The plasma membrane is a phospholipid bilayer. Which statement about its structure is FALSE?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrophilic heads face outward"
+        },
+        {
+          "label": "B",
+          "text": "Integral proteins span the membrane only once"
+        },
+        {
+          "label": "C",
+          "text": "Hydrophobic tails face inward"
+        },
+        {
+          "label": "D",
+          "text": "Cholesterol stabilises fluidity at low temperatures"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Integral proteins can cross the membrane multiple times; they are not limited to a single span.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cell Structure and Function",
+      "stem_text": "In a plant cell, which organelle converts light energy into chemical energy during photosynthesis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mitochondrion"
+        },
+        {
+          "label": "B",
+          "text": "Vacuole"
+        },
+        {
+          "label": "C",
+          "text": "Chloroplast"
+        },
+        {
+          "label": "D",
+          "text": "Ribosome"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Chloroplasts contain thylakoids where light‑dependent reactions of photosynthesis occur.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cell Structure and Function",
+      "stem_text": "Obi, a student from Lagos, observed a cell under the microscope that had a large central vacuole, a rigid cell wall and chloroplasts. What type of cell is this?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fungal cell"
+        },
+        {
+          "label": "B",
+          "text": "Bacterial cell"
+        },
+        {
+          "label": "C",
+          "text": "Animal cell"
+        },
+        {
+          "label": "D",
+          "text": "Plant cell"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Only plant cells possess a large central vacuole, cell wall and chloroplasts together.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cell Structure and Function",
+      "stem_text": "Which organelle is primarily responsible for intracellular digestion of macromolecules?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lysosome"
+        },
+        {
+          "label": "B",
+          "text": "Ribosome"
+        },
+        {
+          "label": "C",
+          "text": "Nucleus"
+        },
+        {
+          "label": "D",
+          "text": "Peroxisome"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Lysosomes contain hydrolytic enzymes that break down proteins, lipids and carbohydrates inside the cell.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cell Structure and Function",
+      "stem_text": "A science teacher in Abuja purchases a pack of 10 prepared slides of cheek epithelial cells for ₦2500. If each slide is used for one class, what is the cost per student?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦300"
+        },
+        {
+          "label": "B",
+          "text": "₦250"
+        },
+        {
+          "label": "C",
+          "text": "₦2500"
+        },
+        {
+          "label": "D",
+          "text": "₦200"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Cost per slide = ₦2500 ÷ 10 = ₦250, which is the cost per student.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cell Structure and Function",
+      "stem_text": "What is the primary function of the nucleolus in a eukaryotic cell?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Synthesis of lipids for the endoplasmic reticulum"
+        },
+        {
+          "label": "B",
+          "text": "Regulation of cell division"
+        },
+        {
+          "label": "C",
+          "text": "Assembly of ribosomal RNA and formation of ribosomal subunits"
+        },
+        {
+          "label": "D",
+          "text": "Site of DNA replication"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The nucleolus is the region where rRNA is transcribed and ribosomal subunits are assembled before they are transported to the cytoplasm.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cell Structure and Function",
+      "stem_text": "According to the fluid‑mosaic model, which statement about the plasma membrane is FALSE?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cholesterol modulates membrane fluidity"
+        },
+        {
+          "label": "B",
+          "text": "Carbohydrate chains are often attached to lipids forming glycolipids"
+        },
+        {
+          "label": "C",
+          "text": "Proteins can move laterally within the lipid bilayer"
+        },
+        {
+          "label": "D",
+          "text": "Phospholipids are arranged in a single layer with the heads facing outward."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The plasma membrane consists of a bilayer of phospholipids; a single‑layer arrangement is incorrect.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Nutrition",
+      "stem_text": "Pepsin, the gastric enzyme that digests proteins, works best at which pH?",
+      "options": [
+        {
+          "label": "A",
+          "text": "pH 2"
+        },
+        {
+          "label": "B",
+          "text": "pH 7"
+        },
+        {
+          "label": "C",
+          "text": "pH 5"
+        },
+        {
+          "label": "D",
+          "text": "pH 8"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Pepsin is secreted as pepsinogen and activated in the highly acidic stomach environment, with optimal activity around pH 2.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Nutrition",
+      "stem_text": "A deficiency of which vitamin is primarily responsible for night blindness?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Vitamin B12"
+        },
+        {
+          "label": "B",
+          "text": "Vitamin A"
+        },
+        {
+          "label": "C",
+          "text": "Vitamin D"
+        },
+        {
+          "label": "D",
+          "text": "Vitamin C"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Vitamin A is essential for the formation of rhodopsin in the retina; its lack impairs vision in low light.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Nutrition",
+      "stem_text": "A typical Nigerian breakfast of akara (bean fritters) and pap (maize porridge) provides a high amount of which nutrient from the akara?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbohydrate"
+        },
+        {
+          "label": "B",
+          "text": "Fat"
+        },
+        {
+          "label": "C",
+          "text": "Protein"
+        },
+        {
+          "label": "D",
+          "text": "Fibre"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Akara is made from ground beans, which are rich in protein, making it a good source of this nutrient.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Nutrition",
+      "stem_text": "The principal role of the large intestine in the human digestive system is to:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Produce insulin"
+        },
+        {
+          "label": "B",
+          "text": "Digest proteins"
+        },
+        {
+          "label": "C",
+          "text": "Absorb lipids"
+        },
+        {
+          "label": "D",
+          "text": "Absorb water and electrolytes"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The large intestine mainly reclaims water and salts from the remaining indigestible material, forming solid faeces.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Nutrition",
+      "stem_text": "Which of the following is a disaccharide?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sucrose"
+        },
+        {
+          "label": "B",
+          "text": "Triglyceride"
+        },
+        {
+          "label": "C",
+          "text": "Starch"
+        },
+        {
+          "label": "D",
+          "text": "Glucose"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Sucrose consists of glucose and fructose linked together, classifying it as a disaccharide, whereas glucose is a monosaccharide, starch a polysaccharide, and triglyceride a lipid.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Nutrition",
+      "stem_text": "Approximately how many kilocalories are released when 1 gram of fat is oxidised?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 kcal"
+        },
+        {
+          "label": "B",
+          "text": "9 kcal"
+        },
+        {
+          "label": "C",
+          "text": "7 kcal"
+        },
+        {
+          "label": "D",
+          "text": "2 kcal"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Fats contain about 9 kilocalories per gram, which is more than carbohydrates or proteins (both ~4 kcal/g).",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Nutrition",
+      "stem_text": "Which hormone released by the pancreas acts to lower the concentration of glucose in the blood?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gastrin"
+        },
+        {
+          "label": "B",
+          "text": "Somatostatin"
+        },
+        {
+          "label": "C",
+          "text": "Insulin"
+        },
+        {
+          "label": "D",
+          "text": "Glucagon"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Insulin is secreted by the beta cells of the pancreas and promotes uptake of glucose by cells, thereby reducing blood glucose levels.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Transport in Plants and Animals",
+      "stem_text": "What is the primary function of xylem in higher plants?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To transport sugars from leaves to roots"
+        },
+        {
+          "label": "B",
+          "text": "To provide structural support only"
+        },
+        {
+          "label": "C",
+          "text": "To store excess food reserves"
+        },
+        {
+          "label": "D",
+          "text": "To transport water and dissolved minerals from roots to shoots"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Xylem vessels conduct water and mineral ions absorbed by roots upward to the aerial parts of the plant.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Transport in Plants and Animals",
+      "stem_text": "Which process best describes phloem loading in the leaves?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Active transport of sucrose into sieve‑tube elements"
+        },
+        {
+          "label": "B",
+          "text": "Movement of water by capillary action"
+        },
+        {
+          "label": "C",
+          "text": "Passive diffusion of sucrose into the phloem"
+        },
+        {
+          "label": "D",
+          "text": "Transport driven solely by pressure potential"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Phloem loading requires energy to move sucrose against its concentration gradient into the sieve tubes.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Transport in Plants and Animals",
+      "stem_text": "A plant is placed in a hypertonic solution. What happens to the turgor pressure in its guard cells?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Turgor pressure increases, opening the stomata"
+        },
+        {
+          "label": "B",
+          "text": "Turgor pressure decreases, causing the stomata to close"
+        },
+        {
+          "label": "C",
+          "text": "Turgor pressure remains unchanged"
+        },
+        {
+          "label": "D",
+          "text": "Turgor pressure increases, causing the stomata to close"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Water leaves the guard cells in a hypertonic environment, reducing their turgor and leading to stomatal closure.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Transport in Plants and Animals",
+      "stem_text": "Which protein is chiefly responsible for oxygen transport in human blood?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Myoglobin"
+        },
+        {
+          "label": "B",
+          "text": "Fibrinogen"
+        },
+        {
+          "label": "C",
+          "text": "Haemoglobin"
+        },
+        {
+          "label": "D",
+          "text": "Albumin"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Haemoglobin, present in red blood cells, binds and carries the majority of oxygen from the lungs to tissues.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Transport in Plants and Animals",
+      "stem_text": "In the hepatic portal system, blood flows directly from the gastrointestinal tract to which organ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kidney"
+        },
+        {
+          "label": "B",
+          "text": "Heart"
+        },
+        {
+          "label": "C",
+          "text": "Spleen"
+        },
+        {
+          "label": "D",
+          "text": "Liver"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The hepatic portal vein collects nutrient‑rich blood from the GI tract and delivers it to the liver for processing.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Transport in Plants and Animals",
+      "stem_text": "A farmer in Kano notices that his millet plants wilt after a prolonged dry spell. Which transport mechanism most directly moves water from the soil into the plant roots?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Root pressure generated by osmotic uptake"
+        },
+        {
+          "label": "B",
+          "text": "Capillary action in the xylem"
+        },
+        {
+          "label": "C",
+          "text": "Phloem loading of sugars"
+        },
+        {
+          "label": "D",
+          "text": "Transpiration pull from the leaves"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Root pressure arises when solutes are actively taken up by root cells, drawing water in osmotically and pushing it upward.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Transport in Plants and Animals",
+      "stem_text": "In tall trees, which mechanism is chiefly responsible for the upward movement of water from the roots to the leaves during a sunny day?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Root pressure"
+        },
+        {
+          "label": "B",
+          "text": "Transpiration pull"
+        },
+        {
+          "label": "C",
+          "text": "Capillary action"
+        },
+        {
+          "label": "D",
+          "text": "Diffusion"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Transpiration creates a negative pressure in the leaf xylem, pulling water upward through cohesion and tension.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Respiration",
+      "stem_text": "What is the main site of cellular respiration in eukaryotic cells?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ribosome"
+        },
+        {
+          "label": "B",
+          "text": "Nucleus"
+        },
+        {
+          "label": "C",
+          "text": "Mitochondria"
+        },
+        {
+          "label": "D",
+          "text": "Chloroplast"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Mitochondria generate ATP by oxidative phosphorylation and are the primary location of cellular respiration.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Respiration",
+      "stem_text": "During glycolysis, one molecule of glucose is converted into two molecules of which of the following?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethanol"
+        },
+        {
+          "label": "B",
+          "text": "Acetyl‑CoA"
+        },
+        {
+          "label": "C",
+          "text": "Lactate"
+        },
+        {
+          "label": "D",
+          "text": "Pyruvate"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Glycolysis splits glucose into two triose‑phosphate molecules that are further processed to pyruvate.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Respiration",
+      "stem_text": "Approximately how many molecules of ATP are produced from the complete aerobic oxidation of one molecule of glucose in prokaryotic cells?",
+      "options": [
+        {
+          "label": "A",
+          "text": "38"
+        },
+        {
+          "label": "B",
+          "text": "30"
+        },
+        {
+          "label": "C",
+          "text": "32"
+        },
+        {
+          "label": "D",
+          "text": "24"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Prokaryotes lack mitochondria, so the full aerobic pathway yields about 38 ATP per glucose.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Respiration",
+      "stem_text": "Chinedu notices his calf muscles cramp after a short sprint and feels a burning sensation. Which compound is produced in his muscle cells to regenerate NAD⁺ under these anaerobic conditions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oxaloacetate"
+        },
+        {
+          "label": "B",
+          "text": "Lactate"
+        },
+        {
+          "label": "C",
+          "text": "Acetyl‑CoA"
+        },
+        {
+          "label": "D",
+          "text": "Ethanol"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "In anaerobic glycolysis, pyruvate is reduced to lactate, regenerating NAD⁺ for continued ATP production.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Respiration",
+      "stem_text": "Which part of the mitochondrion contains the enzymes of the citric acid (Krebs) cycle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "intermembrane space"
+        },
+        {
+          "label": "B",
+          "text": "cristae"
+        },
+        {
+          "label": "C",
+          "text": "matrix"
+        },
+        {
+          "label": "D",
+          "text": "outer membrane"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The enzymes of the Krebs cycle are located in the mitochondrial matrix where substrates are oxidised.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Respiration",
+      "stem_text": "During anaerobic fermentation in yeast, glucose is ultimately converted into which of the following products?",
+      "options": [
+        {
+          "label": "A",
+          "text": "lactic acid"
+        },
+        {
+          "label": "B",
+          "text": "acetone"
+        },
+        {
+          "label": "C",
+          "text": "oxygen"
+        },
+        {
+          "label": "D",
+          "text": "ethanol and carbon dioxide"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Yeast ferments glucose to ethanol and CO₂, releasing energy without using oxygen.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Respiration",
+      "stem_text": "The respiratory pigment that transports oxygen in the blood of humans is mainly found in which cell type?",
+      "options": [
+        {
+          "label": "A",
+          "text": "red blood cells"
+        },
+        {
+          "label": "B",
+          "text": "nerve cells"
+        },
+        {
+          "label": "C",
+          "text": "white blood cells"
+        },
+        {
+          "label": "D",
+          "text": "kidney cells"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Haemoglobin is contained within erythrocytes, enabling efficient O₂ transport.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Excretion",
+      "stem_text": "What is the main nitrogenous waste product excreted by humans?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Creatinine"
+        },
+        {
+          "label": "B",
+          "text": "Urea"
+        },
+        {
+          "label": "C",
+          "text": "Ammonia"
+        },
+        {
+          "label": "D",
+          "text": "Uric acid"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "In humans, excess nitrogen is primarily removed as urea, which is less toxic than ammonia and more water‑soluble than uric acid.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Excretion",
+      "stem_text": "Which part of the nephron is chiefly responsible for reabsorbing glucose, amino acids and most ions from the filtrate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Collecting duct"
+        },
+        {
+          "label": "B",
+          "text": "Distal convoluted tubule"
+        },
+        {
+          "label": "C",
+          "text": "Proximal convoluted tubule"
+        },
+        {
+          "label": "D",
+          "text": "Loop of Henle"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The proximal convoluted tubule has a high capacity for active transport, allowing reabsorption of nutrients and ions back into the bloodstream.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Excretion",
+      "stem_text": "The counter‑current multiplier system that concentrates urine involves which two structures?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bowman's capsule and renal pelvis"
+        },
+        {
+          "label": "B",
+          "text": "Distal tubule and collecting duct"
+        },
+        {
+          "label": "C",
+          "text": "Proximal tubule and glomerulus"
+        },
+        {
+          "label": "D",
+          "text": "Loop of Henle and vasa recta"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The descending and ascending limbs of the Loop of Henle, together with the vasa recta, create a osmotic gradient that enables water reabsorption and urine concentration.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Excretion",
+      "stem_text": "In insects, which organ functions like a kidney by excreting a watery, protein‑free fluid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Malpighian tubules"
+        },
+        {
+          "label": "B",
+          "text": "Hindgut"
+        },
+        {
+          "label": "C",
+          "text": "Salivary glands"
+        },
+        {
+          "label": "D",
+          "text": "Proventriculus"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Malpighian tubules collect waste from the haemolymph and secrete it into the gut as a dilute urine, similar to renal excretion.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Excretion",
+      "stem_text": "In Lagos, a patient with chronic kidney disease may need dialysis costing about ₦150,000 per session; which organ's failure requires dialysis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Liver"
+        },
+        {
+          "label": "B",
+          "text": "Kidneys"
+        },
+        {
+          "label": "C",
+          "text": "Pancreas"
+        },
+        {
+          "label": "D",
+          "text": "Lungs"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Dialysis replaces the filtering function of the kidneys when they can no longer remove waste and excess fluid from the blood.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Excretion",
+      "stem_text": "Amphibians primarily excrete which nitrogenous waste to conserve water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Uric acid"
+        },
+        {
+          "label": "B",
+          "text": "Ammonia"
+        },
+        {
+          "label": "C",
+          "text": "Urea"
+        },
+        {
+          "label": "D",
+          "text": "Creatinine"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Amphibians convert toxic ammonia to urea, which is less toxic and requires less water for excretion than ammonia.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Excretion",
+      "stem_text": "Which hormone released by the posterior pituitary increases water re‑absorption in the collecting ducts of the mammalian kidney?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Parathyroid hormone"
+        },
+        {
+          "label": "B",
+          "text": "Aldosterone"
+        },
+        {
+          "label": "C",
+          "text": "Insulin"
+        },
+        {
+          "label": "D",
+          "text": "Antidiuretic hormone (ADH)"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "ADH acts on the walls of the collecting ducts making them more permeable to water, allowing water to be re‑absorbed back into the bloodstream.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Support and Movement",
+      "stem_text": "What is the main function of sclerenchyma cells in plants?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Providing mechanical support"
+        },
+        {
+          "label": "B",
+          "text": "Conducting water"
+        },
+        {
+          "label": "C",
+          "text": "Storing food reserves"
+        },
+        {
+          "label": "D",
+          "text": "Carrying out photosynthesis"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Sclerenchyma cells have thick, lignified walls that give rigidity and support to plant parts.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Support and Movement",
+      "stem_text": "Which plant hormone primarily promotes cell elongation in stems?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gibberellin"
+        },
+        {
+          "label": "B",
+          "text": "Auxin"
+        },
+        {
+          "label": "C",
+          "text": "Ethylene"
+        },
+        {
+          "label": "D",
+          "text": "Cytokinin"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Auxin, especially indole‑3‑acetic acid, stimulates the elongation of cells, causing stems to grow longer.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Support and Movement",
+      "stem_text": "In the human skeleton, which bone is classified as a sesamoid bone?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Femur"
+        },
+        {
+          "label": "B",
+          "text": "Scapula"
+        },
+        {
+          "label": "C",
+          "text": "Patella"
+        },
+        {
+          "label": "D",
+          "text": "Humerus"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The patella is embedded within the tendon of the quadriceps and is the largest sesamoid bone in the body.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Support and Movement",
+      "stem_text": "A farmer in Kaduna notices his millet stalks become brittle after the dry season. Which plant tissue is most likely responsible for this brittleness?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Collenchyme"
+        },
+        {
+          "label": "B",
+          "text": "Parenchyme"
+        },
+        {
+          "label": "C",
+          "text": "Xylem"
+        },
+        {
+          "label": "D",
+          "text": "Sclerenchyma"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Sclerenchyma provides hard, rigid support; loss of water makes it more brittle, leading to the observed stiffness.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Support and Movement",
+      "stem_text": "What type of joint is the elbow?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hinge joint"
+        },
+        {
+          "label": "B",
+          "text": "Saddle joint"
+        },
+        {
+          "label": "C",
+          "text": "Ball‑and‑socket joint"
+        },
+        {
+          "label": "D",
+          "text": "Pivot joint"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The elbow allows movement primarily in one plane, characteristic of a hinge joint.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Support and Movement",
+      "stem_text": "The hormone that maintains apical dominance suppresses the growth of which buds?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Root buds"
+        },
+        {
+          "label": "B",
+          "text": "Lateral buds"
+        },
+        {
+          "label": "C",
+          "text": "Cotyledon buds"
+        },
+        {
+          "label": "D",
+          "text": "Adventitious buds"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Auxin produced at the shoot tip inhibits the outgrowth of lateral (axillary) buds, maintaining apical dominance.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Support and Movement",
+      "stem_text": "What is the primary function of collenchyma cells in the young stems of dicotyledonous plants?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They store carbohydrates for later use"
+        },
+        {
+          "label": "B",
+          "text": "They conduct water and minerals from roots to leaves"
+        },
+        {
+          "label": "C",
+          "text": "They provide flexible support to growing parts of the plant"
+        },
+        {
+          "label": "D",
+          "text": "They produce lignin to make the stem rigid"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Collenchyma cells have thickened, uneven walls that allow them to support elongating tissues without restricting growth.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Reproduction",
+      "stem_text": "What is the function of the acrosome in a sperm cell?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It provides the energy needed for sperm motility"
+        },
+        {
+          "label": "B",
+          "text": "It stores the male genetic material"
+        },
+        {
+          "label": "C",
+          "text": "It protects the sperm from the acidic environment of the vagina"
+        },
+        {
+          "label": "D",
+          "text": "It contains enzymes that help the sperm penetrate the zona pellucida of the ovum."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The acrosome is a cap-like organelle that holds hydrolytic enzymes required to digest the zona pellucida during fertilisation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Reproduction",
+      "stem_text": "In humans, which hormone is primarily responsible for the surge that triggers ovulation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Luteinising hormone (LH)"
+        },
+        {
+          "label": "B",
+          "text": "Progesterone"
+        },
+        {
+          "label": "C",
+          "text": "Estrogen"
+        },
+        {
+          "label": "D",
+          "text": "Follicle‑stimulating hormone (FSH)"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "A rapid rise in LH levels during the mid‑cycle causes the dominant follicle to rupture and release the oocyte.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Reproduction",
+      "stem_text": "At the University of Ibadan, a researcher notes that a woman's menstrual cycle lasts 28 days. On which day does ovulation most likely occur?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Day 21"
+        },
+        {
+          "label": "B",
+          "text": "Day 7"
+        },
+        {
+          "label": "C",
+          "text": "Day 14"
+        },
+        {
+          "label": "D",
+          "text": "Day 28"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Ovulation typically occurs midway through a 28‑day cycle, around day 14, when the mature follicle releases the oocyte.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Reproduction",
+      "stem_text": "The fusion of the male and female pronuclei after fertilisation is termed what?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Karyogamy"
+        },
+        {
+          "label": "B",
+          "text": "Cytokinesis"
+        },
+        {
+          "label": "C",
+          "text": "Cleavage"
+        },
+        {
+          "label": "D",
+          "text": "Syngamy"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Syngamy refers specifically to the joining of the two pronuclei to form a single diploid nucleus in the zygote.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Reproduction",
+      "stem_text": "Which of the following is an example of external fertilisation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Spawning of many fish species in water"
+        },
+        {
+          "label": "B",
+          "text": "Fertilisation of a human egg inside the fallopian tube"
+        },
+        {
+          "label": "C",
+          "text": "Pollination in flowering plants"
+        },
+        {
+          "label": "D",
+          "text": "Seed formation in conifers"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "External fertilisation occurs when gametes are released into the environment, as seen in fish that release eggs and sperm into water.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Reproduction",
+      "stem_text": "What role does the zona pellucida play immediately after a sperm penetrates an egg?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It facilitates implantation of the blastocyst into the uterine wall"
+        },
+        {
+          "label": "B",
+          "text": "It prevents entry of additional sperm (polyspermy)"
+        },
+        {
+          "label": "C",
+          "text": "It supplies nutrients to the zygote"
+        },
+        {
+          "label": "D",
+          "text": "It initiates the first mitotic division"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The zona pellucida undergoes a cortical reaction that hardens it, blocking any further sperm from entering the egg.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Reproduction",
+      "stem_text": "Which hormone is chiefly responsible for maintaining the endometrium during the luteal phase of the menstrual cycle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Estrogen"
+        },
+        {
+          "label": "B",
+          "text": "Progesterone"
+        },
+        {
+          "label": "C",
+          "text": "Luteinising hormone (LH)"
+        },
+        {
+          "label": "D",
+          "text": "Follicle‑stimulating hormone (FSH)"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "After ovulation the corpus luteum secretes progesterone, which stabilises and thickens the endometrial lining for possible implantation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Growth and Development",
+      "stem_text": "Which hormone is primarily responsible for the longitudinal growth of long bones in children?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Insulin"
+        },
+        {
+          "label": "B",
+          "text": "Thyroxine"
+        },
+        {
+          "label": "C",
+          "text": "Growth hormone (somatotropin)"
+        },
+        {
+          "label": "D",
+          "text": "Cortisol"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Growth hormone stimulates the proliferation of cartilage cells at the epiphyseal plates, leading to lengthening of long bones.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Growth and Development",
+      "stem_text": "In the root tip of a plant, the zone where cells are actively dividing is called the:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Xylem"
+        },
+        {
+          "label": "B",
+          "text": "Phloem"
+        },
+        {
+          "label": "C",
+          "text": "Cambium"
+        },
+        {
+          "label": "D",
+          "text": "Apical meristem"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The apical meristem is the region of continuous cell division that contributes to root elongation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Growth and Development",
+      "stem_text": "The first series of rapid cell divisions that a fertilised egg undergoes to become a blastocyst is known as:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cleavage"
+        },
+        {
+          "label": "B",
+          "text": "Organogenesis"
+        },
+        {
+          "label": "C",
+          "text": "Neurulation"
+        },
+        {
+          "label": "D",
+          "text": "Gastrulation"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Cleavage partitions the zygote into many smaller cells without increasing overall mass, leading to a morula and then a blastocyst.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Growth and Development",
+      "stem_text": "The rapid increase in height during puberty is mainly triggered by increased secretion of which group of hormones?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Parathyroid hormone"
+        },
+        {
+          "label": "B",
+          "text": "Sex steroids (estrogen and testosterone)"
+        },
+        {
+          "label": "C",
+          "text": "Prolactin"
+        },
+        {
+          "label": "D",
+          "text": "Calcitonin"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Estrogen in girls and testosterone in boys stimulate growth hormone release and directly affect bone growth, causing the pubertal growth spurt.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Growth and Development",
+      "stem_text": "According to the National School Health Programme, how often should school children be dewormed to support optimal growth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Once a year"
+        },
+        {
+          "label": "B",
+          "text": "Every three months"
+        },
+        {
+          "label": "C",
+          "text": "Once every six months"
+        },
+        {
+          "label": "D",
+          "text": "Only when symptomatic"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Regular deworming at six‑month intervals reduces intestinal parasite load, improving nutrient absorption and growth in school‑age children.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Growth and Development",
+      "stem_text": "In mammals, the formation of the neural tube normally occurs during which weeks of embryonic development?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1st week"
+        },
+        {
+          "label": "B",
+          "text": "5th to 6th week"
+        },
+        {
+          "label": "C",
+          "text": "7th to 8th week"
+        },
+        {
+          "label": "D",
+          "text": "3rd to 4th week"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Neurulation, the process that creates the neural tube, takes place around the third to fourth week after fertilisation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Growth and Development",
+      "stem_text": "Which growth factor, produced mainly in the liver in response to growth hormone, mediates most of the growth‑promoting effects of growth hormone on bones and other tissues?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Insulin‑like growth factor‑I (IGF‑1)"
+        },
+        {
+          "label": "B",
+          "text": "Thyroxine (T4)"
+        },
+        {
+          "label": "C",
+          "text": "Cortisol"
+        },
+        {
+          "label": "D",
+          "text": "Prolactin"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Growth hormone stimulates the liver to secrete IGF‑1, which then acts on target cells to promote longitudinal bone growth and protein synthesis.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordination and the Nervous System",
+      "stem_text": "What is the main role of the myelin sheath that surrounds many axons in the peripheral nervous system?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To produce action potentials"
+        },
+        {
+          "label": "B",
+          "text": "To increase the speed of nerve impulse conduction by insulating the axon"
+        },
+        {
+          "label": "C",
+          "text": "To provide nutrients to the neuron"
+        },
+        {
+          "label": "D",
+          "text": "To store neurotransmitters for later release"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Myelin acts as an electrical insulator, allowing the impulse to jump between nodes of Ranvier, which speeds up conduction.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordination and the Nervous System",
+      "stem_text": "In a simple monosynaptic stretch reflex, which sequence correctly represents the order of events?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Motor neuron → sensory neuron → spinal cord → effector → receptor"
+        },
+        {
+          "label": "B",
+          "text": "Effector muscle → sensory neuron → spinal cord → motor neuron → receptor"
+        },
+        {
+          "label": "C",
+          "text": "Sensory receptor → sensory neuron → spinal cord integration → motor neuron → effector muscle"
+        },
+        {
+          "label": "D",
+          "text": "Sensory neuron → brain → motor neuron → effector → receptor"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The stretch receptor sends a signal via a sensory neuron to the spinal cord, where it directly synapses with a motor neuron that activates the muscle.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordination and the Nervous System",
+      "stem_text": "Which neurotransmitter is released at the neuromuscular junction to cause contraction of skeletal muscle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Norepinephrine"
+        },
+        {
+          "label": "B",
+          "text": "Dopamine"
+        },
+        {
+          "label": "C",
+          "text": "Serotonin"
+        },
+        {
+          "label": "D",
+          "text": "Acetylcholine"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Acetylcholine binds to receptors on the muscle fibre membrane, triggering depolarisation and contraction.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordination and the Nervous System",
+      "stem_text": "The autonomic nervous system controls involuntary activities. Which of the following is a characteristic of the sympathetic division?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It prepares the body for ‘fight or flight’ responses, increasing heart rate and dilating bronchioles"
+        },
+        {
+          "label": "B",
+          "text": "It conserves energy by slowing heart rate and stimulating digestion"
+        },
+        {
+          "label": "C",
+          "text": "It mainly regulates voluntary skeletal muscle movement"
+        },
+        {
+          "label": "D",
+          "text": "It releases acetylcholine at all its post‑ganglionic synapses"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Sympathetic activation raises heart rate, widens airways, and diverts blood to muscles, typical of a fight‑or‑flight response.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordination and the Nervous System",
+      "stem_text": "A 15‑year‑old student from Enugu suffers a transection of the spinal cord at the level of the T12 vertebra. Which of the following functions is most likely to be lost below the level of injury?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sensation from the face"
+        },
+        {
+          "label": "B",
+          "text": "Voluntary movement of the lower limbs resulting in paralysis of the legs"
+        },
+        {
+          "label": "C",
+          "text": "Ability to flex the forearm"
+        },
+        {
+          "label": "D",
+          "text": "Control of breathing by the diaphragm"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The T12 spinal segment supplies nerves to the lower limbs; injury there disrupts motor control of those muscles.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordination and the Nervous System",
+      "stem_text": "Which part of the brain contains the primary motor cortex, and what is its function?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The cerebellum; it sends motor commands directly to muscles"
+        },
+        {
+          "label": "B",
+          "text": "The occipital lobe; it coordinates balance"
+        },
+        {
+          "label": "C",
+          "text": "The precentral gyrus of the frontal lobe; it initiates voluntary movements of skeletal muscles"
+        },
+        {
+          "label": "D",
+          "text": "The postcentral gyrus of the parietal lobe; it initiates voluntary movements"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The primary motor cortex lies in the precentral gyrus and generates the neural impulses that cause skeletal muscle contraction.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordination and the Nervous System",
+      "stem_text": "What is the primary function of the node of Ranvier in a myelinated nerve fibre?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It synthesises neurotransmitters for the axon"
+        },
+        {
+          "label": "B",
+          "text": "It initiates regeneration of damaged axons"
+        },
+        {
+          "label": "C",
+          "text": "It stores calcium ions for release during synaptic transmission"
+        },
+        {
+          "label": "D",
+          "text": "It allows rapid saltatory conduction of the impulse between myelinated segments"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The nodes contain voltage‑gated Na⁺ channels and permit the impulse to jump from node to node, greatly increasing conduction speed.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Ecology",
+      "stem_text": "An ecosystem is best described as:",
+      "options": [
+        {
+          "label": "A",
+          "text": "A biological community interacting with its physical environment"
+        },
+        {
+          "label": "B",
+          "text": "A collection of abiotic factors without living organisms"
+        },
+        {
+          "label": "C",
+          "text": "A group of organisms of the same species living together"
+        },
+        {
+          "label": "D",
+          "text": "A population of predators only"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "An ecosystem includes both biotic (living) and abiotic (non‑living) components that interact.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Ecology",
+      "stem_text": "During photosynthesis, which of the following is released into the atmosphere?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Glucose (C₆H₁₂O₆)"
+        },
+        {
+          "label": "B",
+          "text": "Oxygen (O₂)"
+        },
+        {
+          "label": "C",
+          "text": "Water vapour (H₂O)"
+        },
+        {
+          "label": "D",
+          "text": "Carbon dioxide (CO₂)"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Photosynthesis uses CO₂ and water to produce glucose and releases O₂ as a by‑product.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Ecology",
+      "stem_text": "In the food chain: grass → rabbit → snake → eagle, which organism is the primary consumer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Snake"
+        },
+        {
+          "label": "B",
+          "text": "Grass"
+        },
+        {
+          "label": "C",
+          "text": "Rabbit"
+        },
+        {
+          "label": "D",
+          "text": "Eagle"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The primary consumer feeds directly on producers; the rabbit eats grass.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Ecology",
+      "stem_text": "Which scenario best illustrates primary succession?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Grasses establishing after a forest fire"
+        },
+        {
+          "label": "B",
+          "text": "Mosses growing on a decaying log in a forest"
+        },
+        {
+          "label": "C",
+          "text": "Shrubs invading an abandoned farmland"
+        },
+        {
+          "label": "D",
+          "text": "Lichens colonising bare rock on a newly formed volcanic island"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Primary succession starts on a substrate lacking soil, such as fresh volcanic rock, where lichens are pioneer species.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Ecology",
+      "stem_text": "A farmer in Ogun State rotates yam, maize and soybean each year. What is the main ecological advantage of this practice?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It reduces soil nutrient depletion and breaks pest cycles"
+        },
+        {
+          "label": "B",
+          "text": "It increases the total yield of each crop per year"
+        },
+        {
+          "label": "C",
+          "text": "It eliminates the need for any fertiliser"
+        },
+        {
+          "label": "D",
+          "text": "It ensures that only one species of weed dominates the field"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Crop rotation diversifies nutrient use and disrupts pests and diseases that specialise on a single crop.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Ecology",
+      "stem_text": "Which of the following statements about nitrogen fixation is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Plants fix nitrogen directly without any microbial assistance"
+        },
+        {
+          "label": "B",
+          "text": "Nitrogen‑fixing bacteria convert atmospheric N₂ into ammonia that plants can use"
+        },
+        {
+          "label": "C",
+          "text": "Only lightning can fix nitrogen in natural ecosystems"
+        },
+        {
+          "label": "D",
+          "text": "Nitrogen fixation releases large amounts of nitrogen gas into the atmosphere"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Biological nitrogen fixation is performed by certain bacteria that transform N₂ into ammonia (NH₃), making nitrogen available to plants.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Ecology",
+      "stem_text": "Which term refers to the maximum number of individuals of a species that an environment can sustain over the long term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ecological niche"
+        },
+        {
+          "label": "B",
+          "text": "Biotic potential"
+        },
+        {
+          "label": "C",
+          "text": "Carrying capacity"
+        },
+        {
+          "label": "D",
+          "text": "Population density"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Carrying capacity is the limit imposed by resources and environmental conditions, whereas biotic potential is the reproductive capacity, niche is the role of a species, and population density is the number of individuals per unit area.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Genetics and Heredity",
+      "stem_text": "In a monohybrid cross between two heterozygous pea plants (Tt) for tallness, what proportion of the offspring are expected to be short?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/8"
+        },
+        {
+          "label": "B",
+          "text": "3/4"
+        },
+        {
+          "label": "C",
+          "text": "1/2"
+        },
+        {
+          "label": "D",
+          "text": "1/4"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "A heterozygous cross (Tt × Tt) gives genotypes TT, Tt, Tt, tt in a 1:2:1 ratio; only the tt genotype is short, which is 1 out of 4.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Genetics and Heredity",
+      "stem_text": "A pedigree shows that the trait for colour blindness is X-linked recessive. If a carrier mother (XᴺXc) marries a normal vision father (XY), what is the probability that their son will be colour blind?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/2"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "0"
+        },
+        {
+          "label": "D",
+          "text": "1/4"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Sons receive their X chromosome from the mother; half of the mother's X chromosomes are Xc, so each son has a 1/2 chance of being colour blind.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Genetics and Heredity",
+      "stem_text": "Which of the following statements about DNA replication is FALSE?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Okazaki fragments are formed on the lagging strand."
+        },
+        {
+          "label": "B",
+          "text": "DNA polymerase can synthesise DNA in the 3'→5' direction."
+        },
+        {
+          "label": "C",
+          "text": "DNA polymerase adds nucleotides to the 3'‑OH end of the growing strand."
+        },
+        {
+          "label": "D",
+          "text": "Helicase unwinds the double helix."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "DNA polymerase only adds nucleotides to the 3'‑OH end, synthesising DNA in the 5'→3' direction; it cannot work 3'→5'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Genetics and Heredity",
+      "stem_text": "In humans, the ABO blood group is determined by three alleles: Iᴬ, Iᴮ and i. What genotype corresponds to blood group AB?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iᴬi"
+        },
+        {
+          "label": "B",
+          "text": "Iᴮi"
+        },
+        {
+          "label": "C",
+          "text": "IᴬIᴮ"
+        },
+        {
+          "label": "D",
+          "text": "ii"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Blood group AB results from co‑dominance of the Iᴬ and Iᴮ alleles, giving the genotype IᴬIᴮ.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Genetics and Heredity",
+      "stem_text": "A farmer in Enugu cross‑breeds two tomato plants, one homozygous dominant for disease resistance (RR) and the other homozygous recessive (rr). What proportion of the F2 generation will be heterozygous (Rr) after self‑pollinating the F1?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/4"
+        },
+        {
+          "label": "B",
+          "text": "3/4"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "1/2"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The F1 are all Rr; selfing Rr × Rr gives genotypes RR, Rr, Rr, rr, so half of the F2 are heterozygous.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Genetics and Heredity",
+      "stem_text": "If a mutation changes a codon from AAA to AAG, what is the most likely effect on the protein?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No change in the amino acid sequence (silent mutation)."
+        },
+        {
+          "label": "B",
+          "text": "The mRNA becomes unstable and is degraded."
+        },
+        {
+          "label": "C",
+          "text": "A stop codon is created, truncating the protein."
+        },
+        {
+          "label": "D",
+          "text": "A different amino acid is inserted, possibly altering function."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Both AAA and AAG code for lysine, so the substitution does not alter the amino acid sequence.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Genetics and Heredity",
+      "stem_text": "A farmer in Kano grows a maize variety that is heterozygous for a gene controlling ear length (E e). He performs a test cross by pollinating this plant with a homozygous recessive (e e) plant. If 200 seeds are obtained, approximately how many will have short ears?",
+      "options": [
+        {
+          "label": "A",
+          "text": "50"
+        },
+        {
+          "label": "B",
+          "text": "100"
+        },
+        {
+          "label": "C",
+          "text": "150"
+        },
+        {
+          "label": "D",
+          "text": "200"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "A test cross of E e × e e yields genotypes E e (long ears) and e e (short ears) in a 1:1 ratio, so about half of 200 seeds, i.e., 100, will be short.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Evolution",
+      "stem_text": "Which of the following best describes natural selection?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Survival of the fittest without any genetic basis"
+        },
+        {
+          "label": "B",
+          "text": "Random changes in allele frequencies irrespective of fitness"
+        },
+        {
+          "label": "C",
+          "text": "Differential survival and reproduction of individuals due to variation in traits"
+        },
+        {
+          "label": "D",
+          "text": "Inheritance of acquired characteristics"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Natural selection acts on heritable variation, favouring individuals whose traits increase reproductive success.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Evolution",
+      "stem_text": "The presence of which type of fossil evidence most strongly supports the theory of evolution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fossils that are identical to modern species"
+        },
+        {
+          "label": "B",
+          "text": "Fossils of extinct species found in isolation"
+        },
+        {
+          "label": "C",
+          "text": "Abundant fossils of a single species in one stratum"
+        },
+        {
+          "label": "D",
+          "text": "Transitional fossils showing intermediate forms between major groups"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Transitional fossils illustrate gradual change and link between groups, providing direct evidence of evolutionary change.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Evolution",
+      "stem_text": "The forelimbs of a bat, a human and a dolphin are examples of:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Homologous structures"
+        },
+        {
+          "label": "B",
+          "text": "Convergent structures"
+        },
+        {
+          "label": "C",
+          "text": "Analogous structures"
+        },
+        {
+          "label": "D",
+          "text": "Vestigial structures"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "These limbs share a common skeletal pattern inherited from a common ancestor, despite different functions.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Evolution",
+      "stem_text": "In a small isolated village near Enugu, a rare allele for dark hair colour increased from 5% to 15% over three generations without any selection pressure. Which evolutionary mechanism most likely caused this change?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Natural selection due to UV radiation"
+        },
+        {
+          "label": "B",
+          "text": "Genetic drift"
+        },
+        {
+          "label": "C",
+          "text": "Gene flow from neighbouring towns"
+        },
+        {
+          "label": "D",
+          "text": "Mutation rate increase"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "In small populations, random sampling of alleles (genetic drift) can markedly change allele frequencies even without selection.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Evolution",
+      "stem_text": "Which of the following sets of conditions is required for a population to be in Hardy‑Weinberg equilibrium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Large population, random mating, mutation, migration, selection"
+        },
+        {
+          "label": "B",
+          "text": "Small population, random mating, no mutation, migration, selection"
+        },
+        {
+          "label": "C",
+          "text": "Large population, random mating, no mutation, no migration, no selection"
+        },
+        {
+          "label": "D",
+          "text": "Small population, non‑random mating, no mutation, no migration, no selection"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "All five conditions must be met simultaneously for allele frequencies to remain constant generation to generation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Evolution",
+      "stem_text": "When a river such as the Niger separates a population of fish into two groups that later become distinct species, this process is called:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Peripatric speciation"
+        },
+        {
+          "label": "B",
+          "text": "Sympatric speciation"
+        },
+        {
+          "label": "C",
+          "text": "Parapatric speciation"
+        },
+        {
+          "label": "D",
+          "text": "Allopatric speciation"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Geographic isolation by a physical barrier leads to allopatric speciation as the separated groups evolve independently.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Evolution",
+      "stem_text": "Which statement best describes the effect of genetic drift in a small, isolated population?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Random changes in allele frequencies that can lead to loss or fixation of alleles irrespective of their advantage"
+        },
+        {
+          "label": "B",
+          "text": "Gene flow introduces new alleles from neighbouring populations"
+        },
+        {
+          "label": "C",
+          "text": "Alleles that confer a survival advantage increase in frequency over generations"
+        },
+        {
+          "label": "D",
+          "text": "Mutations occur at a higher rate due to the small population size"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Genetic drift causes random fluctuations in allele frequencies, especially in small groups, and can fix or eliminate alleles without regard to their adaptive value.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Diseases and Health",
+      "stem_text": "Which organism causes malaria and is transmitted by the female Anopheles mosquito?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Plasmodium vivax transmitted by the male Anopheles mosquito"
+        },
+        {
+          "label": "B",
+          "text": "Plasmodium falciparum"
+        },
+        {
+          "label": "C",
+          "text": "Dengue virus transmitted by the Aedes mosquito"
+        },
+        {
+          "label": "D",
+          "text": "Bacteria transmitted by the tsetse fly"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Malaria is caused by Plasmodium parasites, the most lethal species in Africa being P. falciparum, spread by female Anopheles mosquitoes.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Diseases and Health",
+      "stem_text": "The most common mode of transmission of HIV is:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Inhalation of airborne droplets"
+        },
+        {
+          "label": "B",
+          "text": "Eating contaminated food"
+        },
+        {
+          "label": "C",
+          "text": "Unprotected sexual intercourse"
+        },
+        {
+          "label": "D",
+          "text": "Sharing a toothbrush"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "HIV is primarily spread through the exchange of bodily fluids, especially during unprotected sex.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Diseases and Health",
+      "stem_text": "Which vaccine is given to protect newborns against tuberculosis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "DPT vaccine"
+        },
+        {
+          "label": "B",
+          "text": "Hepatitis B vaccine"
+        },
+        {
+          "label": "C",
+          "text": "Polio vaccine"
+        },
+        {
+          "label": "D",
+          "text": "BCG vaccine"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The Bacillus Calmette‑Guérin (BCG) vaccine is administered at birth to confer immunity against TB.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Diseases and Health",
+      "stem_text": "A market trader in Lagos who frequently adds extra salt to his meals is at greatest risk of developing which condition?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hypertension"
+        },
+        {
+          "label": "B",
+          "text": "Osteoporosis"
+        },
+        {
+          "label": "C",
+          "text": "Hypoglycaemia"
+        },
+        {
+          "label": "D",
+          "text": "Anaemia"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "High dietary salt intake raises blood pressure and is a major risk factor for hypertension.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Diseases and Health",
+      "stem_text": "Which drug is recommended as chemoprophylaxis for a traveller visiting malaria‑endemic areas of Nigeria?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chloroquine"
+        },
+        {
+          "label": "B",
+          "text": "Doxycycline"
+        },
+        {
+          "label": "C",
+          "text": "Ivermectin"
+        },
+        {
+          "label": "D",
+          "text": "Amoxicillin"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Doxycycline is effective for malaria prophylaxis; chloroquine is no longer reliable due to resistance.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Diseases and Health",
+      "stem_text": "Type 2 diabetes mellitus primarily results from:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Autoimmune destruction of pancreatic β‑cells"
+        },
+        {
+          "label": "B",
+          "text": "Excessive insulin secretion"
+        },
+        {
+          "label": "C",
+          "text": "Insulin resistance in peripheral tissues"
+        },
+        {
+          "label": "D",
+          "text": "Deficiency of glucagon production"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "In type 2 diabetes, body cells become less responsive to insulin, leading to high blood glucose despite normal or high insulin levels.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Diseases and Health",
+      "stem_text": "The most common route of transmission of hepatitis B virus in Nigeria is:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sexual contact with an infected partner"
+        },
+        {
+          "label": "B",
+          "text": "Sharing personal items such as toothbrushes"
+        },
+        {
+          "label": "C",
+          "text": "Through contaminated water"
+        },
+        {
+          "label": "D",
+          "text": "From an infected mother to her newborn at birth"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "In Nigeria, vertical transmission from mother to child at delivery accounts for the highest proportion of hepatitis B infections.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    }
+  ]
+}

@@ -47,3 +47,6 @@ export const QUESTION_POPULATE = [
 
 export const notFound = () =>
   new AppError(404, 'QUESTION_NOT_FOUND', 'This question was not found');
+
+// What a student may see before answering. A whitelist, so new fields stay hidden by default
+export const STUDENT_QUESTION_FIELDS = 'exam subject topic year stem_text options';

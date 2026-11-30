@@ -13,7 +13,9 @@
     "seed:taxonomy": "node scripts/seedTaxonomy.js",
     "seed:dev-users": "node scripts/seedDevUsers.js",
     "seed:dev-questions": "node scripts/seedDevQuestions.js",
-    "preview:emails": "node scripts/previewEmails.js"
+    "preview:emails": "node scripts/previewEmails.js",
+    "questions:generate": "node scripts/generateQuestions.js",
+    "seed:questions": "node scripts/seedQuestions.js"
   },
   "keywords": [],
   "author": "",

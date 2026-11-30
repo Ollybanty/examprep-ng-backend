@@ -1,0 +1,2607 @@
+{
+  "exam": "JAMB",
+  "subject": "economics",
+  "checked_by": "openai/gpt-oss-20b",
+  "questions": [
+    {
+      "topic": "Basic Concepts of Economics",
+      "stem_text": "What does the term 'scarcity' refer to in economics?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Limited resources relative to unlimited wants"
+        },
+        {
+          "label": "B",
+          "text": "Equal distribution of wealth"
+        },
+        {
+          "label": "C",
+          "text": "Abundance of resources"
+        },
+        {
+          "label": "D",
+          "text": "High level of production"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Scarcity means resources are finite while human wants are infinite, creating the need for choice.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Basic Concepts of Economics",
+      "stem_text": "Opportunity cost is best defined as:",
+      "options": [
+        {
+          "label": "A",
+          "text": "The total cost of production"
+        },
+        {
+          "label": "B",
+          "text": "The value of the next best alternative foregone"
+        },
+        {
+          "label": "C",
+          "text": "The monetary cost only"
+        },
+        {
+          "label": "D",
+          "text": "The profit lost"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Opportunity cost measures the benefit of the best alternative that is not chosen.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Basic Concepts of Economics",
+      "stem_text": "According to the law of demand, if the price of a product rises, the quantity demanded will:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Increase the supply"
+        },
+        {
+          "label": "B",
+          "text": "Rise"
+        },
+        {
+          "label": "C",
+          "text": "Fall"
+        },
+        {
+          "label": "D",
+          "text": "Remain unchanged"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Higher prices discourage buyers, causing quantity demanded to decrease, ceteris paribus.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Basic Concepts of Economics",
+      "stem_text": "When the quantity supplied equals the quantity demanded, the market is said to be at:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Equilibrium"
+        },
+        {
+          "label": "B",
+          "text": "Shortage"
+        },
+        {
+          "label": "C",
+          "text": "Surplus"
+        },
+        {
+          "label": "D",
+          "text": "Stagnation"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Equilibrium occurs when there is no tendency for price to change because supply matches demand.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Basic Concepts of Economics",
+      "stem_text": "The law of diminishing marginal utility states that as a consumer consumes more of a good, the marginal utility:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Increases"
+        },
+        {
+          "label": "B",
+          "text": "Tends to fall"
+        },
+        {
+          "label": "C",
+          "text": "Remains constant"
+        },
+        {
+          "label": "D",
+          "text": "Becomes negative immediately"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Each additional unit provides less extra satisfaction than the previous one, assuming other factors stay constant.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Basic Concepts of Economics",
+      "stem_text": "In economics, what does the term 'utility' refer to?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The number of units produced per hour"
+        },
+        {
+          "label": "B",
+          "text": "The total cost of production"
+        },
+        {
+          "label": "C",
+          "text": "The amount of money spent on a product"
+        },
+        {
+          "label": "D",
+          "text": "The satisfaction or pleasure derived from consuming a good or service"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Utility measures the level of satisfaction a consumer obtains from consumption, not monetary or physical quantities.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Basic Concepts of Economics",
+      "stem_text": "Which of the following is NOT classified as a factor of production?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Labor"
+        },
+        {
+          "label": "B",
+          "text": "Land"
+        },
+        {
+          "label": "C",
+          "text": "Consumer preference"
+        },
+        {
+          "label": "D",
+          "text": "Capital"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Factors of production are land, labour, capital and entrepreneurship; consumer preference is a demand‑side concept, not a factor.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Systems",
+      "stem_text": "Which economic system is characterised by private ownership of the means of production and the profit motive?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Socialism"
+        },
+        {
+          "label": "B",
+          "text": "Communism"
+        },
+        {
+          "label": "C",
+          "text": "Mixed economy"
+        },
+        {
+          "label": "D",
+          "text": "Capitalism"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Capitalism relies on private ownership of resources and firms that seek profit.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Systems",
+      "stem_text": "In a command (planned) economy, who decides what goods are produced and in what quantities?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The central government"
+        },
+        {
+          "label": "B",
+          "text": "Private firms"
+        },
+        {
+          "label": "C",
+          "text": "Local authorities"
+        },
+        {
+          "label": "D",
+          "text": "Individual consumers"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "In a command economy the state plans production and allocates resources.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Systems",
+      "stem_text": "A mixed economy is distinguished by which of the following features?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All resources are owned by the state"
+        },
+        {
+          "label": "B",
+          "text": "Both private and public sectors operate side‑by‑side"
+        },
+        {
+          "label": "C",
+          "text": "Prices are set only by market forces"
+        },
+        {
+          "label": "D",
+          "text": "No government intervention in the economy"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Mixed economies combine elements of market and planned systems, allowing both private and state ownership.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Systems",
+      "stem_text": "In Nigeria’s mixed economic system, which sector is mainly owned and controlled by the government?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Retail trade"
+        },
+        {
+          "label": "B",
+          "text": "Agriculture"
+        },
+        {
+          "label": "C",
+          "text": "Oil and gas sector"
+        },
+        {
+          "label": "D",
+          "text": "Telecommunications"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The oil and gas sector is largely managed by the Nigerian National Petroleum Corporation, reflecting state control.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Systems",
+      "stem_text": "Which economic system relies primarily on supply and demand to determine prices, with little or no government price controls?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mixed economy"
+        },
+        {
+          "label": "B",
+          "text": "Traditional economy"
+        },
+        {
+          "label": "C",
+          "text": "Command economy"
+        },
+        {
+          "label": "D",
+          "text": "Market economy"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "A market economy lets prices be set by the interaction of supply and demand rather than by the state.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Systems",
+      "stem_text": "A traditional economic system is most likely to be found in which type of community?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rural, subsistence‑farm households"
+        },
+        {
+          "label": "B",
+          "text": "Urban industrial cities"
+        },
+        {
+          "label": "C",
+          "text": "Highly industrialised nations"
+        },
+        {
+          "label": "D",
+          "text": "Mixed economies"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Traditional economies persist where customs, barter and subsistence farming dominate, usually in rural areas.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Systems",
+      "stem_text": "Which of the following is NOT a characteristic of a command (planned) economy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Government owns the major means of production"
+        },
+        {
+          "label": "B",
+          "text": "Consumer sovereignty determines what is produced"
+        },
+        {
+          "label": "C",
+          "text": "Centralised authority decides output levels"
+        },
+        {
+          "label": "D",
+          "text": "Prices are fixed by the state"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "In a command economy, decisions are made by the government, not by consumer preferences.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Demand and Supply",
+      "stem_text": "If the price of wheat rises from ₦200 per kg to ₦250 per kg, the quantity demanded falls from 5 000 kg to 4 000 kg. What is the price elasticity of demand over this range?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-1.25"
+        },
+        {
+          "label": "B",
+          "text": "-0.5"
+        },
+        {
+          "label": "C",
+          "text": "-0.8"
+        },
+        {
+          "label": "D",
+          "text": "-2.0"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Elasticity = (%ΔQ ÷ %ΔP) = ((4 000‑5 000)/5 000) ÷ ((250‑200)/200) = (-0.20)/(0.25) = -0.8.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Demand and Supply",
+      "stem_text": "A consumer's income rises by 10 % and the quantity demanded of a normal good rises by 5 %. What is the income elasticity of demand?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-0.5"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "0.2"
+        },
+        {
+          "label": "D",
+          "text": "0.5"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Income elasticity = %ΔQ ÷ %ΔI = 5 % ÷ 10 % = 0.5, indicating a normal good.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Demand and Supply",
+      "stem_text": "Introduction of a new fertilizer reduces farmers' production cost. How does this affect the equilibrium price and quantity of the crop?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Price falls and quantity rises"
+        },
+        {
+          "label": "B",
+          "text": "Both price and quantity fall"
+        },
+        {
+          "label": "C",
+          "text": "Price rises and quantity falls"
+        },
+        {
+          "label": "D",
+          "text": "Both price and quantity rise"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Lower costs shift the supply curve right; at the original demand, the new equilibrium has a lower price and higher quantity.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Demand and Supply",
+      "stem_text": "According to the law of demand, if the price of gasoline falls today but consumers expect prices to rise next month, what is the likely effect on today's quantity demanded?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Supply of gasoline increases"
+        },
+        {
+          "label": "B",
+          "text": "Quantity demanded increases"
+        },
+        {
+          "label": "C",
+          "text": "Quantity demanded remains unchanged"
+        },
+        {
+          "label": "D",
+          "text": "Quantity demanded decreases"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "A lower price raises quantity demanded, and expectations of higher future prices reinforce current purchases.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Demand and Supply",
+      "stem_text": "The cross‑price elasticity of demand between tea and coffee is +0.8. What does this imply about the two goods?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are complements"
+        },
+        {
+          "label": "B",
+          "text": "They are unrelated"
+        },
+        {
+          "label": "C",
+          "text": "They are substitutes"
+        },
+        {
+          "label": "D",
+          "text": "They are inferior goods"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "A positive cross‑price elasticity indicates that an increase in the price of one leads to higher demand for the other, characteristic of substitutes.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Demand and Supply",
+      "stem_text": "If the price of maize rises from ₦150 to ₦180 per bag and the quantity demanded falls from 8,000 bags to 6,400 bags, what is the price elasticity of demand using the midpoint method?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-1.50"
+        },
+        {
+          "label": "B",
+          "text": "-2.00"
+        },
+        {
+          "label": "C",
+          "text": "-0.80"
+        },
+        {
+          "label": "D",
+          "text": "-1.22"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "%ΔQ = (6,400‑8,000)/((8,000+6,400)/2)=‑0.222; %ΔP = (180‑150)/((180+150)/2)=0.182; elasticity = -0.222/0.182 ≈ -1.22, indicating elastic demand.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Demand and Supply",
+      "stem_text": "A government-imposed price ceiling set below the market‑clearing price will most likely result in which of the following?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A shortage (excess demand)"
+        },
+        {
+          "label": "B",
+          "text": "No change in quantity exchanged"
+        },
+        {
+          "label": "C",
+          "text": "An increase in equilibrium price"
+        },
+        {
+          "label": "D",
+          "text": "A surplus (excess supply)"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "A ceiling below equilibrium prevents the price from reaching the level where quantity supplied equals quantity demanded, creating excess demand (shortage).",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Elasticity",
+      "stem_text": "If the price elasticity of demand for a product is -0.8, a 10% increase in its price will lead to approximately what percentage change in quantity demanded?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+8%"
+        },
+        {
+          "label": "B",
+          "text": "-8%"
+        },
+        {
+          "label": "C",
+          "text": "-0.8%"
+        },
+        {
+          "label": "D",
+          "text": "+0.8%"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Quantity change = elasticity × price change = -0.8 × 10% = -8%, so quantity demanded falls by about 8%.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Elasticity",
+      "stem_text": "A good has an income elasticity of demand equal to 1.5. This good is classified as a",
+      "options": [
+        {
+          "label": "A",
+          "text": "necessity good"
+        },
+        {
+          "label": "B",
+          "text": "Giffen good"
+        },
+        {
+          "label": "C",
+          "text": "luxury good"
+        },
+        {
+          "label": "D",
+          "text": "inferior good"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Positive income elasticity greater than one indicates the good is a luxury, as demand rises faster than income.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Elasticity",
+      "stem_text": "The cross‑price elasticity of demand between tea and coffee is measured at -0.4. This implies that the two goods are",
+      "options": [
+        {
+          "label": "A",
+          "text": "both are inferior"
+        },
+        {
+          "label": "B",
+          "text": "unrelated"
+        },
+        {
+          "label": "C",
+          "text": "substitutes"
+        },
+        {
+          "label": "D",
+          "text": "complements"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "A negative cross‑price elasticity shows that when the price of one rises, the demand for the other falls, characteristic of complementary goods.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Elasticity",
+      "stem_text": "A farmer in Kano sells a bag of maize for ₦200. After the price rises to ₦240, sales drop from 500 bags to 450 bags. What is the price elasticity of demand?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-0.5"
+        },
+        {
+          "label": "B",
+          "text": "-1.0"
+        },
+        {
+          "label": "C",
+          "text": "-0.8"
+        },
+        {
+          "label": "D",
+          "text": "-1.2"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "%ΔQ = (450‑500)/500 = -10%; %ΔP = (240‑200)/200 = 20%; elasticity = -10%/20% = -0.5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Elasticity",
+      "stem_text": "If the price elasticity of supply for a product is 2.0, what happens to total revenue when the market price rises?",
+      "options": [
+        {
+          "label": "A",
+          "text": "cannot determine"
+        },
+        {
+          "label": "B",
+          "text": "total revenue rises"
+        },
+        {
+          "label": "C",
+          "text": "total revenue falls"
+        },
+        {
+          "label": "D",
+          "text": "total revenue unchanged"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Elastic supply (>1) means quantity supplied increases proportionally more than price, so P×Q (total revenue) rises with a price increase.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Elasticity",
+      "stem_text": "When the price elasticity of demand for a good is unitary, a 5% fall in price will cause total revenue to",
+      "options": [
+        {
+          "label": "A",
+          "text": "decrease"
+        },
+        {
+          "label": "B",
+          "text": "increase"
+        },
+        {
+          "label": "C",
+          "text": "remain unchanged"
+        },
+        {
+          "label": "D",
+          "text": "cannot be determined"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Unitary elasticity implies % change in quantity equals % change in price, so the product of price and quantity (total revenue) stays the same.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Elasticity",
+      "stem_text": "The price of gasoline rises by 12% and, as a result, the quantity demanded for public‑transport rides increases by 3%. What is the cross‑price elasticity of demand between gasoline and public transport?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-0.25"
+        },
+        {
+          "label": "B",
+          "text": "0.25"
+        },
+        {
+          "label": "C",
+          "text": "-1.5"
+        },
+        {
+          "label": "D",
+          "text": "1.5"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Cross‑price elasticity = %ΔQd(public transport)/%ΔP(gasoline) = 3%/12% = 0.25, indicating the two are substitutes.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Theory of Production",
+      "stem_text": "In the theory of production, the short run is characterised by which of the following?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All factors of production are fixed"
+        },
+        {
+          "label": "B",
+          "text": "All factors of production can be varied"
+        },
+        {
+          "label": "C",
+          "text": "There are no fixed costs in the short run"
+        },
+        {
+          "label": "D",
+          "text": "At least one factor of production is fixed while others can be varied"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The short run allows variation of some inputs, but at least one input, such as plant size, remains fixed.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Theory of Production",
+      "stem_text": "The law of diminishing marginal product states that, after a certain point, each additional unit of a variable input will cause the marginal product to:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Decrease"
+        },
+        {
+          "label": "B",
+          "text": "Remain constant"
+        },
+        {
+          "label": "C",
+          "text": "Become zero"
+        },
+        {
+          "label": "D",
+          "text": "Increase"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Beyond the point of diminishing returns, the extra output from each added unit of input falls.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Theory of Production",
+      "stem_text": "If total product TP = 5L − 0.5L², what is the marginal product of labour when L = 4?",
+      "options": [
+        {
+          "label": "A",
+          "text": "‑1 unit"
+        },
+        {
+          "label": "B",
+          "text": "2 units"
+        },
+        {
+          "label": "C",
+          "text": "1 unit"
+        },
+        {
+          "label": "D",
+          "text": "0 units"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "MP = dTP/dL = 5 − L, so at L = 4, MP = 5 − 4 = 1.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Theory of Production",
+      "stem_text": "Which statement best describes the long‑run average cost (LRAC) curve?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It coincides with the short‑run marginal cost curve"
+        },
+        {
+          "label": "B",
+          "text": "It is downward sloping for all output levels"
+        },
+        {
+          "label": "C",
+          "text": "It lies above all short‑run average cost curves"
+        },
+        {
+          "label": "D",
+          "text": "It is tangent to each short‑run average cost curve at the output where that plant size is optimal"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "In the long run the firm can adjust all inputs, so the LRAC touches each SRAC at the point where that plant size yields the lowest cost.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Theory of Production",
+      "stem_text": "A farm in Kano uses 10 units of labour and 5 units of capital to produce 200 units of output. If labour is increased to 12 units while capital stays at 5 units and output rises to 240 units, what is the marginal product of labour for the additional two units?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20 units per labour unit"
+        },
+        {
+          "label": "B",
+          "text": "40 units per labour unit"
+        },
+        {
+          "label": "C",
+          "text": "10 units per labour unit"
+        },
+        {
+          "label": "D",
+          "text": "0 units"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "MP of labour = (ΔQ)/(ΔL) = (240‑200)/(12‑10) = 40/2 = 20 per unit of labour.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Theory of Production",
+      "stem_text": "A firm’s total cost function is TC = ₦200 + 20Q + 2Q². At what output level is average total cost (ATC) minimum?",
+      "options": [
+        {
+          "label": "A",
+          "text": "15 units"
+        },
+        {
+          "label": "B",
+          "text": "10 units"
+        },
+        {
+          "label": "C",
+          "text": "20 units"
+        },
+        {
+          "label": "D",
+          "text": "5 units"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "ATC = (200/Q) + 20 + 2Q; setting d(ATC)/dQ = –200/Q² + 2 = 0 gives Q² = 100, so Q = 10.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Theory of Production",
+      "stem_text": "Which statement correctly describes an isoquant in the theory of production?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is upward sloping, indicating higher input use raises output."
+        },
+        {
+          "label": "B",
+          "text": "It shows the minimum cost of producing each output level."
+        },
+        {
+          "label": "C",
+          "text": "It represents all combinations of two inputs that produce the same level of output and is convex to the origin."
+        },
+        {
+          "label": "D",
+          "text": "It illustrates the law of diminishing marginal returns directly."
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "An isoquant maps input combinations yielding identical output; its convex shape reflects the diminishing marginal rate of technical substitution.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cost and Revenue",
+      "stem_text": "A firm has fixed cost of ₦150,000 and variable cost of ₦80 per unit. If it produces 2,500 units, what is its total cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦250,000"
+        },
+        {
+          "label": "B",
+          "text": "₦400,000"
+        },
+        {
+          "label": "C",
+          "text": "₦300,000"
+        },
+        {
+          "label": "D",
+          "text": "₦350,000"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Total cost = fixed cost + (variable cost × quantity) = 150,000 + 80×2,500 = 350,000 naira.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cost and Revenue",
+      "stem_text": "The average total cost of producing 120 units is ₦45 per unit. What is the total cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦5,400"
+        },
+        {
+          "label": "B",
+          "text": "₦5,800"
+        },
+        {
+          "label": "C",
+          "text": "₦4,800"
+        },
+        {
+          "label": "D",
+          "text": "₦5,000"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Total cost = average total cost × quantity = 45 × 120 = 5,400.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cost and Revenue",
+      "stem_text": "A company's total cost for producing q units is TC = 50,000 + 30q. What is the marginal cost of producing the 101st unit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦31"
+        },
+        {
+          "label": "B",
+          "text": "₦30"
+        },
+        {
+          "label": "C",
+          "text": "₦29"
+        },
+        {
+          "label": "D",
+          "text": "₦30,000"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Marginal cost is the change in total cost for one extra unit, which equals the coefficient of q, i.e., ₦30 per unit.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cost and Revenue",
+      "stem_text": "If the market price of a product is ₦120 and a firm sells 800 units, what is its total revenue?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦108,000"
+        },
+        {
+          "label": "B",
+          "text": "₦86,400"
+        },
+        {
+          "label": "C",
+          "text": "₦96,000"
+        },
+        {
+          "label": "D",
+          "text": "₦12,000"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Total revenue = price × quantity = 120 × 800 = 96,000 naira.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cost and Revenue",
+      "stem_text": "A small bakery in Kano has fixed costs of ₦200,000 per month. The variable cost per loaf of bread is ₦150 and each loaf sells for ₦250. How many loaves must be sold to break even?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1,500 loaves"
+        },
+        {
+          "label": "B",
+          "text": "3,000 loaves"
+        },
+        {
+          "label": "C",
+          "text": "2,500 loaves"
+        },
+        {
+          "label": "D",
+          "text": "2,000 loaves"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Break‑even quantity = Fixed ÷ (Price – Variable cost) = 200,000 ÷ (250‑150) = 2,000 loaves.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cost and Revenue",
+      "stem_text": "A firm's marginal revenue is constant at ₦80 and its marginal cost is MC = 20 + 0.02Q, where Q is output level. At what output does the firm maximise profit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3,000 units"
+        },
+        {
+          "label": "B",
+          "text": "2,000 units"
+        },
+        {
+          "label": "C",
+          "text": "5,000 units"
+        },
+        {
+          "label": "D",
+          "text": "4,000 units"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Profit is maximised where MR = MC; 80 = 20 + 0.02Q gives Q = 3,000 units.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Cost and Revenue",
+      "stem_text": "If a firm sells 1,500 units of a product at ₦95 each, what is its total revenue?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦150,000"
+        },
+        {
+          "label": "B",
+          "text": "₦142,500"
+        },
+        {
+          "label": "C",
+          "text": "₦139,500"
+        },
+        {
+          "label": "D",
+          "text": "₦145,000"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Total revenue equals price multiplied by quantity: 1,500 × 95 = 142,500.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Market Structures",
+      "stem_text": "Which of the following best describes a characteristic of a perfectly competitive market?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Barriers to entry are high"
+        },
+        {
+          "label": "B",
+          "text": "A single firm controls the market price"
+        },
+        {
+          "label": "C",
+          "text": "Many small firms are price takers"
+        },
+        {
+          "label": "D",
+          "text": "Firms can set price above marginal cost"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "In perfect competition there are many sellers, each too small to influence price, so they accept the market price.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Market Structures",
+      "stem_text": "In monopolistic competition, product differentiation causes each firm to face what type of demand curve?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A horizontal demand curve at market price"
+        },
+        {
+          "label": "B",
+          "text": "A perfectly elastic demand curve"
+        },
+        {
+          "label": "C",
+          "text": "A vertical demand curve"
+        },
+        {
+          "label": "D",
+          "text": "A downward sloping demand curve"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Because products are differentiated, each firm has some market power, giving it a downward sloping demand.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Market Structures",
+      "stem_text": "A natural monopoly occurs when:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Average cost falls as output expands"
+        },
+        {
+          "label": "B",
+          "text": "Average cost rises as output expands"
+        },
+        {
+          "label": "C",
+          "text": "Fixed cost is zero"
+        },
+        {
+          "label": "D",
+          "text": "Marginal cost equals average cost at all output levels"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "When economies of scale are large, average cost keeps decreasing over the relevant output range, favouring a single supplier.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Market Structures",
+      "stem_text": "Calculate the Lerner index for a monopoly that charges ₦120 while its marginal cost is ₦90.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.20"
+        },
+        {
+          "label": "B",
+          "text": "0.25"
+        },
+        {
+          "label": "C",
+          "text": "0.30"
+        },
+        {
+          "label": "D",
+          "text": "0.15"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Lerner index = (P‑MC)/P = (120‑90)/120 = 30/120 = 0.25, indicating the degree of market power.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Market Structures",
+      "stem_text": "According to the kinked‑demand theory in an oligopoly, a firm is most likely to:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ignore competitors' actions when setting price"
+        },
+        {
+          "label": "B",
+          "text": "Set price equal to marginal cost"
+        },
+        {
+          "label": "C",
+          "text": "Be reluctant to change price because rivals will match a price cut but not a price rise"
+        },
+        {
+          "label": "D",
+          "text": "Always raise price when costs increase"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The kinked curve suggests price cuts are matched by rivals, while price hikes are not, making firms hesitant to adjust prices.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Market Structures",
+      "stem_text": "The Nigerian telecommunications sector, dominated by MTN, Airtel, Glo and 9mobile, is an example of which market structure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Monopolistic competition"
+        },
+        {
+          "label": "B",
+          "text": "Monopoly"
+        },
+        {
+          "label": "C",
+          "text": "Perfect competition"
+        },
+        {
+          "label": "D",
+          "text": "Oligopoly"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "A few large firms dominate the market, each offering slightly differentiated services, which defines an oligopoly.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Market Structures",
+      "stem_text": "Which statement best describes the price‑taking behaviour of a firm in a perfectly competitive market?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The firm can sell any quantity at the prevailing market price."
+        },
+        {
+          "label": "B",
+          "text": "The firm faces a downward‑sloping demand curve."
+        },
+        {
+          "label": "C",
+          "text": "The firm can set its own price above marginal cost."
+        },
+        {
+          "label": "D",
+          "text": "The firm must match the price of the dominant firm in the industry."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "In perfect competition each firm is a price taker, so it can sell as much as it wants at the market‑determined price.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "National Income",
+      "stem_text": "Which of the following best defines Gross Domestic Product (GDP)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The total market value of all intermediate goods produced by residents."
+        },
+        {
+          "label": "B",
+          "text": "The total market value of all final goods and services produced within a country’s borders in a given period."
+        },
+        {
+          "label": "C",
+          "text": "The total expenditure on imported goods and services."
+        },
+        {
+          "label": "D",
+          "text": "The total income earned by residents from abroad."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "GDP measures the value of final output produced domestically, excluding intermediate goods, foreign income and imports.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "National Income",
+      "stem_text": "Using the expenditure approach, if consumption is ₦150bn, investment is ₦45bn, government spending is ₦60bn, exports are ₦30bn and imports are ₦20bn, what is the GDP?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦225bn"
+        },
+        {
+          "label": "B",
+          "text": "₦295bn"
+        },
+        {
+          "label": "C",
+          "text": "₦265bn"
+        },
+        {
+          "label": "D",
+          "text": "₦310bn"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "GDP = C + I + G + (X‑M) = 150+45+60+(30‑20)=₦265bn.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "National Income",
+      "stem_text": "Which statement correctly describes the relationship between Gross National Product (GNP) and Gross Domestic Product (GDP)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "GNP equals GDP plus net taxes on production."
+        },
+        {
+          "label": "B",
+          "text": "GNP equals GDP minus net factor income earned by residents from abroad."
+        },
+        {
+          "label": "C",
+          "text": "GNP equals GDP plus depreciation."
+        },
+        {
+          "label": "D",
+          "text": "GNP equals GDP plus net factor income earned by residents from abroad."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "GNP adds the net factor income received from abroad to the domestic output measured by GDP.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "National Income",
+      "stem_text": "If nominal GDP in 2022 is ₦5 trillion and the GDP deflator is 125, what is the real GDP in base‑year prices?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦4 trillion"
+        },
+        {
+          "label": "B",
+          "text": "₦5.6 trillion"
+        },
+        {
+          "label": "C",
+          "text": "₦3.2 trillion"
+        },
+        {
+          "label": "D",
+          "text": "₦6.25 trillion"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Real GDP = nominal ÷ (deflator/100) = 5 ÷ 1.25 = ₦4 trillion.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "National Income",
+      "stem_text": "With a marginal propensity to consume (MPC) of 0.8, what is the size of the expenditure multiplier?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The multiplier = 1/(1‑MPC) = 1/0.2 = 5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "National Income",
+      "stem_text": "Nigeria’s gross national income (GNI) is ₦30 trillion and its population is 200 million. What is the per‑capita GNI?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦120,000"
+        },
+        {
+          "label": "B",
+          "text": "₦180,000"
+        },
+        {
+          "label": "C",
+          "text": "₦150,000"
+        },
+        {
+          "label": "D",
+          "text": "₦200,000"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Per‑capita GNI = total GNI ÷ population = 30 trillion ÷ 200 million = ₦150,000.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "National Income",
+      "stem_text": "If Nigeria's Gross Domestic Product (GDP) is ₦20 trillion and Net Factor Income from Abroad (NFIA) is ₦3 trillion, what is the Gross National Product (GNP)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦26 trillion"
+        },
+        {
+          "label": "B",
+          "text": "₦20 trillion"
+        },
+        {
+          "label": "C",
+          "text": "₦17 trillion"
+        },
+        {
+          "label": "D",
+          "text": "₦23 trillion"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "GNP = GDP + NFIA, so ₦20 trillion + ₦3 trillion = ₦23 trillion.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Money and Inflation",
+      "stem_text": "The consumer price index (CPI) was 120 last year and is 132 this year. What is the inflation rate for the year?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12%"
+        },
+        {
+          "label": "B",
+          "text": "10%"
+        },
+        {
+          "label": "C",
+          "text": "8%"
+        },
+        {
+          "label": "D",
+          "text": "15%"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Inflation rate = ((132‑120)/120)×100 = (12/120)×100 = 10%.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Money and Inflation",
+      "stem_text": "Which situation best illustrates demand‑pull inflation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A new tax on imports reduces supply of goods"
+        },
+        {
+          "label": "B",
+          "text": "A rise in oil prices increases production costs"
+        },
+        {
+          "label": "C",
+          "text": "A surge in consumer spending raises overall demand for goods and services"
+        },
+        {
+          "label": "D",
+          "text": "A fall in the exchange rate makes imports more expensive"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Demand‑pull inflation occurs when aggregate demand outpaces aggregate supply, often due to higher consumer spending.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Money and Inflation",
+      "stem_text": "The Central Bank of Nigeria wants to reduce the money supply. Which tool is it most likely to use?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Discount rate reduction"
+        },
+        {
+          "label": "B",
+          "text": "Lowering reserve requirements"
+        },
+        {
+          "label": "C",
+          "text": "Direct credit controls"
+        },
+        {
+          "label": "D",
+          "text": "Open market operations"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Open market operations, such as selling government securities, withdraw money from the banking system, reducing the money supply.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Money and Inflation",
+      "stem_text": "If the nominal interest rate is 12% and expected inflation is 5%, what is the approximate real interest rate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7%"
+        },
+        {
+          "label": "B",
+          "text": "6%"
+        },
+        {
+          "label": "C",
+          "text": "17%"
+        },
+        {
+          "label": "D",
+          "text": "5%"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Real interest rate ≈ nominal rate – expected inflation = 12% – 5% = 7%.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Money and Inflation",
+      "stem_text": "A basket of goods cost ₦2 500 last month and ₦2 675 this month. Assuming the velocity of money and real output are unchanged, what is the approximate percentage change in the money supply?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10%"
+        },
+        {
+          "label": "B",
+          "text": "7%"
+        },
+        {
+          "label": "C",
+          "text": "5%"
+        },
+        {
+          "label": "D",
+          "text": "12%"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Inflation = ((2675‑2500)/2500)×100 = 7%. With constant velocity and output, the percentage change in money supply ≈ inflation rate, i.e., about 7%.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Money and Inflation",
+      "stem_text": "If the Central Bank of Nigeria sets the required reserve ratio at 5 %, what is the maximum theoretical money multiplier?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "5"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The money multiplier is the reciprocal of the reserve ratio: 1 ÷ 0.05 = 20.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Money and Inflation",
+      "stem_text": "Which of the following situations most clearly demonstrates cost‑push inflation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A surge in consumer spending after a tax rebate"
+        },
+        {
+          "label": "B",
+          "text": "A new technology that lowers production costs"
+        },
+        {
+          "label": "C",
+          "text": "A sharp rise in the price of imported wheat that raises the cost of bread production"
+        },
+        {
+          "label": "D",
+          "text": "A fall in the exchange rate that makes imports cheaper"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Cost‑push inflation originates from higher production costs, such as an increase in the price of a key input like wheat.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Financial Institutions",
+      "stem_text": "What is the primary function of a commercial bank?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Regulating the money supply"
+        },
+        {
+          "label": "B",
+          "text": "Issuing legal tender"
+        },
+        {
+          "label": "C",
+          "text": "Mobilising national savings"
+        },
+        {
+          "label": "D",
+          "text": "Providing credit to individuals and businesses"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Commercial banks mainly extend loans and advances, which is the core credit function.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Financial Institutions",
+      "stem_text": "Which activity best characterises micro‑finance institutions in Nigeria?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Extending small loans to low‑income households and micro‑enterprises"
+        },
+        {
+          "label": "B",
+          "text": "Mobilising foreign exchange reserves"
+        },
+        {
+          "label": "C",
+          "text": "Providing large corporate loans"
+        },
+        {
+          "label": "D",
+          "text": "Issuing shares on the stock exchange"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Micro‑finance institutions focus on micro‑credit for the poor and small businesses.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Financial Institutions",
+      "stem_text": "The main purpose of the Central Bank of Nigeria's monetary policy is to:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Set the federal government’s fiscal budget"
+        },
+        {
+          "label": "B",
+          "text": "Control inflation and stabilise the purchasing power of the naira"
+        },
+        {
+          "label": "C",
+          "text": "Manage Nigeria’s foreign trade balance"
+        },
+        {
+          "label": "D",
+          "text": "Supervise the operations of private banks"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Monetary policy is used to influence price stability, chiefly by controlling inflation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Financial Institutions",
+      "stem_text": "Nigerian cooperative societies are classified as which type of financial institution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Development finance institution"
+        },
+        {
+          "label": "B",
+          "text": "Deposit‑taking bank"
+        },
+        {
+          "label": "C",
+          "text": "Non‑deposit‑taking financial institution"
+        },
+        {
+          "label": "D",
+          "text": "Investment bank"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Cooperatives usually do not accept deposits from the public; they are non‑deposit‑taking entities.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Financial Institutions",
+      "stem_text": "Which of the following best describes the role of a development finance institution (DFI)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Providing short‑term consumer credit"
+        },
+        {
+          "label": "B",
+          "text": "Regulating foreign exchange rates"
+        },
+        {
+          "label": "C",
+          "text": "Offering checking account services"
+        },
+        {
+          "label": "D",
+          "text": "Financing long‑term projects in priority sectors of the economy"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "DFIs are set up to fund infrastructure and other long‑term investments in key sectors.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Financial Institutions",
+      "stem_text": "A customer deposits ₦200,000 in a savings account that earns 6% per annum simple interest. What will be the amount after 3 years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦236,000"
+        },
+        {
+          "label": "B",
+          "text": "₦260,000"
+        },
+        {
+          "label": "C",
+          "text": "₦212,000"
+        },
+        {
+          "label": "D",
+          "text": "₦248,000"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Simple interest = P×r×t = 200,000×0.06×3 = 36,000; total amount = 200,000+36,000 = ₦236,000.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Financial Institutions",
+      "stem_text": "What is the primary purpose of the Deposit Insurance Scheme administered by the Central Bank of Nigeria?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To regulate the foreign exchange market"
+        },
+        {
+          "label": "B",
+          "text": "To safeguard depositors’ funds in the event of bank failure"
+        },
+        {
+          "label": "C",
+          "text": "To provide low‑interest loans to small businesses"
+        },
+        {
+          "label": "D",
+          "text": "To set the prime lending rate for all banks"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The scheme guarantees a minimum amount to depositors if a bank collapses, thereby protecting public confidence.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Public Finance",
+      "stem_text": "Public finance is primarily concerned with which of the following?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Regulation of private businesses"
+        },
+        {
+          "label": "B",
+          "text": "Determination of market prices"
+        },
+        {
+          "label": "C",
+          "text": "Collection of taxes and allocation of government expenditure"
+        },
+        {
+          "label": "D",
+          "text": "Management of foreign exchange reserves"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Public finance studies how government raises revenue through taxation and how it spends that revenue on public services.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Public Finance",
+      "stem_text": "A tax on gasoline is introduced. Which group is likely to bear the greater burden and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Consumers, because supply is perfectly inelastic"
+        },
+        {
+          "label": "B",
+          "text": "Producers, because demand is perfectly elastic"
+        },
+        {
+          "label": "C",
+          "text": "Producers, because supply is highly elastic"
+        },
+        {
+          "label": "D",
+          "text": "Consumers, because demand for gasoline is relatively inelastic"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "When demand is inelastic, consumers cannot easily reduce quantity demanded, so they bear most of the tax incidence.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Public Finance",
+      "stem_text": "Which of the following is an example of a direct tax?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pay‑as‑you‑earn (PAYE) income tax"
+        },
+        {
+          "label": "B",
+          "text": "Excise duty on cigarettes"
+        },
+        {
+          "label": "C",
+          "text": "Stamp duty on property transfer"
+        },
+        {
+          "label": "D",
+          "text": "Value added tax (VAT)"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Direct taxes are levied directly on individuals or organisations, such as income tax, whereas VAT, excise and stamp duties are indirect taxes.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Public Finance",
+      "stem_text": "The government of Lagos State expects total revenue of ₦150 billion and total expenditure of ₦180 billion for the coming year. What is the budget balance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Balanced budget"
+        },
+        {
+          "label": "B",
+          "text": "Budget deficit of ₦30 billion"
+        },
+        {
+          "label": "C",
+          "text": "Budget surplus of ₦30 billion"
+        },
+        {
+          "label": "D",
+          "text": "Budget deficit of ₦330 billion"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Budget balance = Revenue – Expenditure = ₦150 billion – ₦180 billion = –₦30 billion, indicating a deficit of ₦30 billion.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Public Finance",
+      "stem_text": "An expansionary fiscal policy is most likely to cause which of the following in the short run?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Decrease in government spending"
+        },
+        {
+          "label": "B",
+          "text": "Increase in interest rates that crowds out private investment"
+        },
+        {
+          "label": "C",
+          "text": "Increase in aggregate demand"
+        },
+        {
+          "label": "D",
+          "text": "Decrease in aggregate demand"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Expansionary fiscal policy raises government spending or cuts taxes, boosting aggregate demand in the short run.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Public Finance",
+      "stem_text": "Which characteristic best describes a pure public good?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Excludable and rivalrous"
+        },
+        {
+          "label": "B",
+          "text": "Excludable but non‑rivalrous"
+        },
+        {
+          "label": "C",
+          "text": "Non‑excludable but rivalrous"
+        },
+        {
+          "label": "D",
+          "text": "Non‑excludable and non‑rivalrous"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Pure public goods can be consumed by anyone without reducing availability to others and cannot be excluded from use.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "International Trade",
+      "stem_text": "Which of the following best describes comparative advantage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ability to produce a good at a lower opportunity cost than another country"
+        },
+        {
+          "label": "B",
+          "text": "Ability to produce a good at a lower absolute cost than another country"
+        },
+        {
+          "label": "C",
+          "text": "Ability to produce more of a good than any other country"
+        },
+        {
+          "label": "D",
+          "text": "Ability to export more goods than it imports"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Comparative advantage refers to lower opportunity cost, not absolute cost or quantity produced.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "International Trade",
+      "stem_text": "If Nigeria's export price index rises from 120 to 135 while its import price index rises from 110 to 115, what happens to its terms of trade?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Deteriorates"
+        },
+        {
+          "label": "B",
+          "text": "Improves"
+        },
+        {
+          "label": "C",
+          "text": "Remains unchanged"
+        },
+        {
+          "label": "D",
+          "text": "Cannot be determined"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Terms of trade = export price index ÷ import price index. It changes from 120/110≈1.09 to 135/115≈1.17, an increase, so it improves.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "International Trade",
+      "stem_text": "Which component of the balance of payments records the purchase of foreign goods and services?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Financial account"
+        },
+        {
+          "label": "B",
+          "text": "Capital account"
+        },
+        {
+          "label": "C",
+          "text": "Current account"
+        },
+        {
+          "label": "D",
+          "text": "Official reserves"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The current account captures trade in goods and services, while the other accounts record capital flows and reserve changes.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "International Trade",
+      "stem_text": "A tariff of 20% is imposed on imported wheat that costs ₦500 per kg before the tariff. What is the new price per kg?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦620"
+        },
+        {
+          "label": "B",
+          "text": "₦550"
+        },
+        {
+          "label": "C",
+          "text": "₦500"
+        },
+        {
+          "label": "D",
+          "text": "₦600"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "20% of ₦500 = ₦100; adding this to the original price gives ₦600.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "International Trade",
+      "stem_text": "An export subsidy is likely to cause which of the following effects in the domestic market of the subsidised good?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Domestic price falls"
+        },
+        {
+          "label": "B",
+          "text": "Domestic price rises"
+        },
+        {
+          "label": "C",
+          "text": "Export quantity decreases"
+        },
+        {
+          "label": "D",
+          "text": "No change in domestic price"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The subsidy lowers producers' costs for export, increasing supply domestically and pushing the market price down.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "International Trade",
+      "stem_text": "When a country opens to free trade and its terms of trade deteriorate, what can happen to national welfare?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Welfare definitely rises"
+        },
+        {
+          "label": "B",
+          "text": "Welfare may still rise"
+        },
+        {
+          "label": "C",
+          "text": "Welfare unchanged"
+        },
+        {
+          "label": "D",
+          "text": "Welfare always falls"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Even with a worse terms of trade, gains from increased specialization and consumption possibilities can raise overall welfare.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Population and Labour",
+      "stem_text": "What does the term \"labour force\" include?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only persons who are currently employed"
+        },
+        {
+          "label": "B",
+          "text": "Only persons who are unemployed"
+        },
+        {
+          "label": "C",
+          "text": "Both employed and unemployed persons who are actively seeking work"
+        },
+        {
+          "label": "D",
+          "text": "All persons above 15 years regardless of job search"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The labour force consists of all people who are either employed or are unemployed but looking for work.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Population and Labour",
+      "stem_text": "Nigeria's population was 140 million in 2020 and grew at an annual rate of 2.5 %. Approximate the population in 2023.",
+      "options": [
+        {
+          "label": "A",
+          "text": "158 million"
+        },
+        {
+          "label": "B",
+          "text": "145 million"
+        },
+        {
+          "label": "C",
+          "text": "162 million"
+        },
+        {
+          "label": "D",
+          "text": "151 million"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "P = 140 × (1.025)³ ≈ 140 × 1.0769 ≈ 150.8 million, rounded to 151 million.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Population and Labour",
+      "stem_text": "At which stage of the demographic transition is a country characterised by high birth rates, falling death rates and rapid population growth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Stage 2"
+        },
+        {
+          "label": "B",
+          "text": "Stage 4"
+        },
+        {
+          "label": "C",
+          "text": "Stage 1"
+        },
+        {
+          "label": "D",
+          "text": "Stage 3"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Stage 2 sees death rates drop while birth rates remain high, leading to fast population increase.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Population and Labour",
+      "stem_text": "If the labour force is 20 million and the number of unemployed is 2.5 million, what is the unemployment rate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 %"
+        },
+        {
+          "label": "B",
+          "text": "12.5 %"
+        },
+        {
+          "label": "C",
+          "text": "15 %"
+        },
+        {
+          "label": "D",
+          "text": "20 %"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Unemployment rate = (2.5 ÷ 20) × 100 = 12.5 %.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Population and Labour",
+      "stem_text": "According to the marginal productivity theory of labour, a worker is paid a wage equal to:",
+      "options": [
+        {
+          "label": "A",
+          "text": "The price of the output"
+        },
+        {
+          "label": "B",
+          "text": "The average product of labour"
+        },
+        {
+          "label": "C",
+          "text": "The marginal product of labour"
+        },
+        {
+          "label": "D",
+          "text": "The total product of labour"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The theory states that a worker receives a wage equal to the value of the additional output his/her last unit of labour creates.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Population and Labour",
+      "stem_text": "Lagos State has an area of 3,577 km² and a population of 14 million. What is its population density (people per km²)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2,500 people per km²"
+        },
+        {
+          "label": "B",
+          "text": "3,000 people per km²"
+        },
+        {
+          "label": "C",
+          "text": "4,500 people per km²"
+        },
+        {
+          "label": "D",
+          "text": "3,915 people per km²"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Density = 14,000,000 ÷ 3,577 ≈ 3,914.7, rounded to 3,915 people per km².",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Agriculture and Industry in Nigeria",
+      "stem_text": "Which sector contributed the highest percentage to Nigeria's GDP in 2022?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Services sector"
+        },
+        {
+          "label": "B",
+          "text": "Manufacturing sector"
+        },
+        {
+          "label": "C",
+          "text": "Agriculture sector"
+        },
+        {
+          "label": "D",
+          "text": "Mining sector"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Services accounted for about 55% of Nigeria's GDP in 2022, outpacing agriculture and manufacturing.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Agriculture and Industry in Nigeria",
+      "stem_text": "A farmer in Lagos sells 5 tonnes of cocoa at ₦150,000 per tonne and incurs total production costs of ₦400,000. What is his profit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦400,000"
+        },
+        {
+          "label": "B",
+          "text": "₦250,000"
+        },
+        {
+          "label": "C",
+          "text": "₦350,000"
+        },
+        {
+          "label": "D",
+          "text": "₦150,000"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Revenue = 5 × ₦150,000 = ₦750,000; profit = revenue – cost = ₦750,000 – ₦400,000 = ₦350,000.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Agriculture and Industry in Nigeria",
+      "stem_text": "Which factor most limits the mechanisation of agriculture for farmers in Kano?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Inadequate credit facilities"
+        },
+        {
+          "label": "B",
+          "text": "High labour productivity"
+        },
+        {
+          "label": "C",
+          "text": "Abundant cheap diesel"
+        },
+        {
+          "label": "D",
+          "text": "Excessive farm size"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Limited access to affordable credit prevents many small‑scale farmers from purchasing tractors and other machinery.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Agriculture and Industry in Nigeria",
+      "stem_text": "The National Agricultural Insurance Scheme (NAIS) is administered by which agency?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Central Bank of Nigeria"
+        },
+        {
+          "label": "B",
+          "text": "Federal Ministry of Agriculture and Rural Development"
+        },
+        {
+          "label": "C",
+          "text": "Nigerian National Petroleum Corporation"
+        },
+        {
+          "label": "D",
+          "text": "Nigeria Export Promotion Council"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "NAIS is a risk‑mitigation programme run by the Federal Ministry of Agriculture and Rural Development to protect farmers against loss.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Agriculture and Industry in Nigeria",
+      "stem_text": "A farmer in Benue buys a tractor for ₦2,500,000 and expects to save ₦350,000 a year in labour costs. Ignoring interest, how many years will it take for the tractor to pay for itself?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6.5 years"
+        },
+        {
+          "label": "B",
+          "text": "7.1 years"
+        },
+        {
+          "label": "C",
+          "text": "7.8 years"
+        },
+        {
+          "label": "D",
+          "text": "8.4 years"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Payback period = cost ÷ annual saving = 2,500,000 ÷ 350,000 ≈ 7.14 years, which rounds to 7.1 years.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Agriculture and Industry in Nigeria",
+      "stem_text": "Which instrument does the Central Bank of Nigeria mainly use to encourage growth in the agro‑processing sector?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Export credit guarantee scheme"
+        },
+        {
+          "label": "B",
+          "text": "Minimum reserve requirement"
+        },
+        {
+          "label": "C",
+          "text": "Interest rate subsidy on agricultural loans"
+        },
+        {
+          "label": "D",
+          "text": "Open market operations"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The CBN offers interest rate subsidies on loans to agro‑processors, reducing financing costs and spurring investment in the sector.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Development and Planning",
+      "stem_text": "Economic development differs from economic growth because it...",
+      "options": [
+        {
+          "label": "A",
+          "text": "focuses solely on industrial output"
+        },
+        {
+          "label": "B",
+          "text": "only measures the increase in national income"
+        },
+        {
+          "label": "C",
+          "text": "refers to short‑term changes in the price level"
+        },
+        {
+          "label": "D",
+          "text": "includes improvements in living standards, health and education, not just a rise in GNP"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Economic development is a broader concept that looks at welfare indicators beyond mere income growth.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Development and Planning",
+      "stem_text": "According to the latest national accounts, which sector contributed the largest share to Nigeria’s GDP?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Agriculture"
+        },
+        {
+          "label": "B",
+          "text": "Manufacturing"
+        },
+        {
+          "label": "C",
+          "text": "Mining and quarrying"
+        },
+        {
+          "label": "D",
+          "text": "Services sector"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The services sector, especially trade, transport and communications, now accounts for the biggest portion of Nigeria’s output.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Development and Planning",
+      "stem_text": "The primary aim of a Five‑Year Development Plan is to:",
+      "options": [
+        {
+          "label": "A",
+          "text": "coordinate resources towards achieving specified economic and social targets"
+        },
+        {
+          "label": "B",
+          "text": "determine the annual budget for each state"
+        },
+        {
+          "label": "C",
+          "text": "set fixed exchange rates for the period"
+        },
+        {
+          "label": "D",
+          "text": "eliminate all foreign debt"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "A multi‑year plan is meant to guide the allocation of resources to meet defined development objectives.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Development and Planning",
+      "stem_text": "Which of the following is NOT a typical characteristic of a developing country?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Large proportion of the labour force in agriculture"
+        },
+        {
+          "label": "B",
+          "text": "High per‑capita income exceeding US$30 000"
+        },
+        {
+          "label": "C",
+          "text": "Dependence on primary commodity exports"
+        },
+        {
+          "label": "D",
+          "text": "Limited access to advanced technology"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "A per‑capita income above US$30 000 is characteristic of a developed economy, not a developing one.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Development and Planning",
+      "stem_text": "Which of the following is an example of a demand‑pull inflation factor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rise in wages due to labour unions"
+        },
+        {
+          "label": "B",
+          "text": "Increase in production costs of raw materials"
+        },
+        {
+          "label": "C",
+          "text": "Rapid increase in consumer spending"
+        },
+        {
+          "label": "D",
+          "text": "Higher taxes on businesses"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Demand‑pull inflation arises when aggregate demand outstrips aggregate supply, as with a surge in consumer expenditure.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Economic Development and Planning",
+      "stem_text": "How does economic development differ from economic growth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Economic development focuses solely on expanding the industrial sector."
+        },
+        {
+          "label": "B",
+          "text": "Economic development is measured only by the increase in real GDP."
+        },
+        {
+          "label": "C",
+          "text": "Economic development ignores the distribution of income within a country."
+        },
+        {
+          "label": "D",
+          "text": "Economic development involves qualitative improvements such as higher living standards and reduced poverty, not just a rise in output."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Growth refers to an increase in aggregate output, while development adds dimensions like health, education and equity.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    }
+  ]
+}

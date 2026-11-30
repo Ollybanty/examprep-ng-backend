@@ -1,5 +1,10 @@
 import { body, query } from 'express-validator';
-import { OPTION_LABELS, QUESTION_SOURCES, QUESTION_STATUS } from '../utils/constants.js';
+import {
+  OPTION_LABELS,
+  QUESTION_SOURCES,
+  QUESTION_STATUS,
+  REPORT_STATUS,
+} from '../utils/constants.js';
 import { idParamRule, paginationRules } from './commonValidators.js';
 
 // status and source aren't in the create or edit rules, so matchedData drops them.
@@ -115,3 +120,68 @@ export const listAdminQuestionsRules = [
 ];
 
 export const getAdminQuestionRules = [idParamRule];
+
+// Students get at most 50 a page
+const STUDENT_PAGE_MAX = 50;
+const studentPaginationRules = [
+  query('page').optional().isInt({ min: 1 }).withMessage('page must be 1 or more').toInt(),
+  query('limit')
+    .optional()
+    .isInt({ min: 1, max: STUDENT_PAGE_MAX })
+    .withMessage(`limit must be between 1 and ${STUDENT_PAGE_MAX}`)
+    .toInt(),
+];
+
+export const listQuestionsRules = [
+  query('exam_id').optional().isMongoId().withMessage('exam_id is not valid'),
+  query('subject_id').optional().isMongoId().withMessage('subject_id is not valid'),
+  query('topic_id').optional().isMongoId().withMessage('topic_id is not valid'),
+  query('year').optional().isInt({ min: 1970, max: 2100 }).withMessage('year is not valid').toInt(),
+  ...studentPaginationRules,
+];
+
+export const toggleBookmarkRules = [idParamRule];
+
+export const listBookmarksRules = [
+  query('subject_id').optional().isMongoId().withMessage('subject_id is not valid'),
+  ...studentPaginationRules,
+];
+
+// ---- Reports ----
+
+export const reportQuestionRules = [
+  idParamRule,
+  body('reason')
+    .isString()
+    .withMessage('reason is required')
+    .bail()
+    .trim()
+    .notEmpty()
+    .withMessage('Tell us what is wrong with this question')
+    .isLength({ max: 1000 })
+    .withMessage('reason must be at most 1000 characters'),
+];
+
+export const listReportsRules = [
+  query('status')
+    .optional()
+    .isIn(Object.values(REPORT_STATUS))
+    .withMessage('status must be "open", "resolved" or "rejected"'),
+  query('question_id').optional().isMongoId().withMessage('question_id is not valid'),
+  ...paginationRules,
+];
+
+// resolution is required because it goes into the email to the student
+export const resolveReportRules = [
+  idParamRule,
+  body('action').isIn(['resolve', 'reject']).withMessage('action must be "resolve" or "reject"'),
+  body('resolution')
+    .isString()
+    .withMessage('resolution is required')
+    .bail()
+    .trim()
+    .notEmpty()
+    .withMessage('Add a short note on what was done')
+    .isLength({ max: 1000 })
+    .withMessage('resolution must be at most 1000 characters'),
+];

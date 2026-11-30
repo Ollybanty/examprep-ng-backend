@@ -185,3 +185,52 @@ ${SIGN_OFF}`,
     }),
   };
 }
+
+// Cuts long questions so the email stays readable
+const preview = (text, max = 120) =>
+  text.length > max ? `${text.slice(0, max).trimEnd()}...` : text;
+
+// To the student who reported a question, once an admin has closed the report
+export function reportOutcomeEmail(name, { action, questionText, resolution }) {
+  const fixed = action === 'resolve';
+  const intro = fixed
+    ? 'Thanks for reporting a question. An admin has looked at it and agreed, and it has been fixed.'
+    : "Thanks for reporting a question. An admin has looked at it and found the question is correct as it is, so it hasn't been changed.";
+  const q = preview(questionText);
+  return {
+    subject: fixed
+      ? 'The question you reported has been fixed'
+      : 'An update on the question you reported',
+    text: `Hi ${name},
+
+${intro}
+
+Question: ${q}
+Admin's note: ${resolution}
+
+${fixed ? 'Reports like yours help every student on ExamPrep NG.' : 'Thanks for helping us keep the questions right.'}
+
+${SIGN_OFF}`,
+    html: renderEmail({
+      preheader: fixed ? 'An admin has fixed it.' : 'An admin has looked into it.',
+      heading: fixed ? 'Thank you, we have fixed it' : 'Thank you for your report',
+      body: [
+        { type: 'p', text: `Hi ${name},` },
+        { type: 'p', text: intro },
+        {
+          type: 'details',
+          rows: [
+            ['Question', q],
+            ["Admin's note", resolution],
+          ],
+        },
+        {
+          type: 'small',
+          text: fixed
+            ? 'Reports like yours help every student on ExamPrep NG.'
+            : 'Thank you for helping us keep the questions right.',
+        },
+      ],
+    }),
+  };
+}
