@@ -1,0 +1,2607 @@
+{
+  "exam": "JAMB",
+  "subject": "mathematics",
+  "checked_by": "openai/gpt-oss-20b",
+  "questions": [
+    {
+      "topic": "Number Bases",
+      "stem_text": "What is 101101₂ in decimal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "45"
+        },
+        {
+          "label": "B",
+          "text": "44"
+        },
+        {
+          "label": "C",
+          "text": "43"
+        },
+        {
+          "label": "D",
+          "text": "46"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "101101₂ = 1×2⁵+0×2⁴+1×2³+1×2²+0×2¹+1×2⁰ = 32+8+4+1 = 45.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Number Bases",
+      "stem_text": "Compute 342₅ + 124₅ and give the answer in base 5.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1011"
+        },
+        {
+          "label": "B",
+          "text": "1021"
+        },
+        {
+          "label": "C",
+          "text": "1121"
+        },
+        {
+          "label": "D",
+          "text": "1031"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "342₅=97 and 124₅=39; sum =136 decimal =1×5³+0×5²+2×5+1 =1021₅.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Number Bases",
+      "stem_text": "A shop in Lagos sells a gadget for 254₇ naira. What is the price in decimal naira?",
+      "options": [
+        {
+          "label": "A",
+          "text": "137"
+        },
+        {
+          "label": "B",
+          "text": "140"
+        },
+        {
+          "label": "C",
+          "text": "124"
+        },
+        {
+          "label": "D",
+          "text": "131"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "254₇ = 2×7²+5×7+4 = 98+35+4 = 137.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Number Bases",
+      "stem_text": "When the base‑9 number 527₉ is divided by 4 (decimal), what is the remainder?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "1"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "527₉ = 5×81+2×9+7 = 430; 430 ÷4 leaves remainder 2.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Number Bases",
+      "stem_text": "Compute 243₆ × 14₆ and give the product in base‑6.",
+      "options": [
+        {
+          "label": "A",
+          "text": "4331₆"
+        },
+        {
+          "label": "B",
+          "text": "4320₆"
+        },
+        {
+          "label": "C",
+          "text": "433₆"
+        },
+        {
+          "label": "D",
+          "text": "4330₆"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "243₆ = 99 and 14₆ = 10 in decimal; 99×10 = 990. Converting 990 to base 6 gives 4·6³+3·6²+3·6+0 = 4330₆.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Number Bases",
+      "stem_text": "What is the decimal value of the binary number 11011₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "31"
+        },
+        {
+          "label": "B",
+          "text": "28"
+        },
+        {
+          "label": "C",
+          "text": "27"
+        },
+        {
+          "label": "D",
+          "text": "26"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Convert by summing powers of 2: 1×2⁴+1×2³+0×2²+1×2¹+1×2⁰ = 16+8+0+2+1 = 27.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Fractions, Decimals and Approximations",
+      "stem_text": "What is the decimal equivalent of the fraction 7⁄8?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.785"
+        },
+        {
+          "label": "B",
+          "text": "0.87"
+        },
+        {
+          "label": "C",
+          "text": "0.875"
+        },
+        {
+          "label": "D",
+          "text": "0.78"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "7 divided by 8 equals 0.875. The other options result from incorrect division or rounding.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Fractions, Decimals and Approximations",
+      "stem_text": "Round √2 to two decimal places.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.45"
+        },
+        {
+          "label": "B",
+          "text": "1.40"
+        },
+        {
+          "label": "C",
+          "text": "1.42"
+        },
+        {
+          "label": "D",
+          "text": "1.41"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "√2 ≈ 1.4142; to two decimal places it rounds to 1.41. The other answers are common rounding errors.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Fractions, Decimals and Approximations",
+      "stem_text": "Find the sum: 2⁄5 + 3⁄10.",
+      "options": [
+        {
+          "label": "A",
+          "text": "7⁄10"
+        },
+        {
+          "label": "B",
+          "text": "9⁄10"
+        },
+        {
+          "label": "C",
+          "text": "1⁄2"
+        },
+        {
+          "label": "D",
+          "text": "5⁄10"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Convert 2⁄5 to 4⁄10, then add 3⁄10 to get 7⁄10. The wrong answers come from mis‑adding or simplifying incorrectly.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Fractions, Decimals and Approximations",
+      "stem_text": "A trader in Kano sells 3⁄4 kg of yams for ₦2,250. What is the price per kilogram, to the nearest naira?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦2,500"
+        },
+        {
+          "label": "B",
+          "text": "₦3,000"
+        },
+        {
+          "label": "C",
+          "text": "₦3,200"
+        },
+        {
+          "label": "D",
+          "text": "₦2,800"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Price per kg = 2,250 ÷ 0.75 = 3,000 naira. The other figures arise from arithmetic slips.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Fractions, Decimals and Approximations",
+      "stem_text": "Express 0.36 as a fraction in its lowest terms.",
+      "options": [
+        {
+          "label": "A",
+          "text": "18⁄50"
+        },
+        {
+          "label": "B",
+          "text": "3⁄8"
+        },
+        {
+          "label": "C",
+          "text": "9⁄25"
+        },
+        {
+          "label": "D",
+          "text": "36⁄100"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "0.36 = 36⁄100 = 9⁄25 after dividing numerator and denominator by 4. The distractors are either unsimplified or incorrectly reduced.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Fractions, Decimals and Approximations",
+      "stem_text": "Express the decimal 0.125 as a fraction in its lowest terms.",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/5"
+        },
+        {
+          "label": "B",
+          "text": "2/15"
+        },
+        {
+          "label": "C",
+          "text": "1/6"
+        },
+        {
+          "label": "D",
+          "text": "1/8"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "0.125 = 125/1000 = 1/8 after dividing numerator and denominator by 125.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Indices and Logarithms",
+      "stem_text": "Simplify 2³ × 2⁴.",
+      "options": [
+        {
+          "label": "A",
+          "text": "128"
+        },
+        {
+          "label": "B",
+          "text": "64"
+        },
+        {
+          "label": "C",
+          "text": "256"
+        },
+        {
+          "label": "D",
+          "text": "16"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Add the exponents: 3+4=7, so 2⁷=128.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Indices and Logarithms",
+      "stem_text": "If log₁₀(x)=2.5, what is x (to two decimal places)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "56.2"
+        },
+        {
+          "label": "B",
+          "text": "316.23"
+        },
+        {
+          "label": "C",
+          "text": "1000"
+        },
+        {
+          "label": "D",
+          "text": "250"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "x=10^(2.5)=10²·10^(0.5)=100·√10≈316.23.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Indices and Logarithms",
+      "stem_text": "Solve for x: 5ˣ⁻¹=125.",
+      "options": [
+        {
+          "label": "A",
+          "text": "6"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "125=5³, so x‑1=3 ⇒ x=4.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Indices and Logarithms",
+      "stem_text": "A Lagos bank offers a monthly compound interest rate i% such that the amount doubles after 12 months. What is i (to two decimal places)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.50"
+        },
+        {
+          "label": "B",
+          "text": "7.00"
+        },
+        {
+          "label": "C",
+          "text": "6.50"
+        },
+        {
+          "label": "D",
+          "text": "5.95"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "(1+i)¹²=2 ⇒ 1+i=2^(1/12)≈1.059463 ⇒ i≈0.0595=5.95%.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Indices and Logarithms",
+      "stem_text": "Simplify (3⁵) ÷ (3²).",
+      "options": [
+        {
+          "label": "A",
+          "text": "27"
+        },
+        {
+          "label": "B",
+          "text": "15"
+        },
+        {
+          "label": "C",
+          "text": "9"
+        },
+        {
+          "label": "D",
+          "text": "243"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Subtract the exponents: 5‑2 = 3, so 3³ = 27.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Indices and Logarithms",
+      "stem_text": "If log₂(y) = -3, what is the value of y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "0.125"
+        },
+        {
+          "label": "C",
+          "text": "-8"
+        },
+        {
+          "label": "D",
+          "text": "0.5"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "y = 2⁻³ = 1/2³ = 1/8 = 0.125.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Surds",
+      "stem_text": "Simplify: √50 + √18",
+      "options": [
+        {
+          "label": "A",
+          "text": "√68"
+        },
+        {
+          "label": "B",
+          "text": "13√2"
+        },
+        {
+          "label": "C",
+          "text": "8√2"
+        },
+        {
+          "label": "D",
+          "text": "√900"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "√50 = 5√2 and √18 = 3√2, so the sum is (5+3)√2 = 8√2.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Surds",
+      "stem_text": "Rationalise the denominator: 3/√7",
+      "options": [
+        {
+          "label": "A",
+          "text": "21/√7"
+        },
+        {
+          "label": "B",
+          "text": "3/7√7"
+        },
+        {
+          "label": "C",
+          "text": "√21/7"
+        },
+        {
+          "label": "D",
+          "text": "3√7/7"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Multiply numerator and denominator by √7 to get (3√7)/(√7·√7) = 3√7/7.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Surds",
+      "stem_text": "If √(x+9) = 5, find x",
+      "options": [
+        {
+          "label": "A",
+          "text": "16"
+        },
+        {
+          "label": "B",
+          "text": "-4"
+        },
+        {
+          "label": "C",
+          "text": "34"
+        },
+        {
+          "label": "D",
+          "text": "25"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Square both sides: x+9 = 25, so x = 25‑9 = 16.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Surds",
+      "stem_text": "(2+√3)² can be written as a + b√3. What is a + b?",
+      "options": [
+        {
+          "label": "A",
+          "text": "14"
+        },
+        {
+          "label": "B",
+          "text": "11"
+        },
+        {
+          "label": "C",
+          "text": "8"
+        },
+        {
+          "label": "D",
+          "text": "7"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "(2+√3)² = 4 +4√3 +3 = 7 +4√3, so a=7, b=4 and a+b = 11.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Surds",
+      "stem_text": "Simplify: (√12 × √27) ÷ √3",
+      "options": [
+        {
+          "label": "A",
+          "text": "3√3"
+        },
+        {
+          "label": "B",
+          "text": "6√6"
+        },
+        {
+          "label": "C",
+          "text": "12√3"
+        },
+        {
+          "label": "D",
+          "text": "6√3"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "√12·√27 = √324 = 18; 18 ÷ √3 = 18√3/3 = 6√3.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Surds",
+      "stem_text": "Rationalise the denominator: 5 ÷ (2 - √3)",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 + 5√3"
+        },
+        {
+          "label": "B",
+          "text": "10 - 5√3"
+        },
+        {
+          "label": "C",
+          "text": "5√3 - 10"
+        },
+        {
+          "label": "D",
+          "text": "5 + 10√3"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Multiply numerator and denominator by the conjugate (2+√3): 5(2+√3)/(4-3)=5(2+√3)=10+5√3.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sets",
+      "stem_text": "Let U = {1,2,3,4,5,6} and C = {2,4,6}. Which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "C equals U"
+        },
+        {
+          "label": "B",
+          "text": "C is a proper subset of U"
+        },
+        {
+          "label": "C",
+          "text": "C is not a subset of U"
+        },
+        {
+          "label": "D",
+          "text": "C is a superset of U"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "All elements of C are in U, but C does not contain every element of U, so it is a proper subset.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sets",
+      "stem_text": "A set D has 5 distinct elements. How many subsets does D have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "25"
+        },
+        {
+          "label": "C",
+          "text": "32"
+        },
+        {
+          "label": "D",
+          "text": "10"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "A set with n elements has 2ⁿ subsets; 2⁵ = 32.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sets",
+      "stem_text": "The student council at Lagos State University has 12 members. How many different committees of 3 members can be formed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12"
+        },
+        {
+          "label": "B",
+          "text": "36"
+        },
+        {
+          "label": "C",
+          "text": "180"
+        },
+        {
+          "label": "D",
+          "text": "220"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Number of ways = C(12,3) = 12!/(3!·9!) = 220.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sets",
+      "stem_text": "If X = {a,b,c,d} and Y = {b,d,e}, what is X \\ Y?",
+      "options": [
+        {
+          "label": "A",
+          "text": "{a,c}"
+        },
+        {
+          "label": "B",
+          "text": "{}"
+        },
+        {
+          "label": "C",
+          "text": "{b,d}"
+        },
+        {
+          "label": "D",
+          "text": "{a,b,c,d,e}"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "X \\ Y consists of elements of X that are not in Y, namely a and c.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sets",
+      "stem_text": "Set E = {1,2} and set F = {x,y,z}. How many ordered pairs are in the Cartesian product E × F?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "6"
+        },
+        {
+          "label": "C",
+          "text": "9"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "|E| = 2 and |F| = 3, so |E × F| = 2 × 3 = 6 ordered pairs.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sets",
+      "stem_text": "Given the universal set U = {1,2,3,4,5,6,7,8} and the set A = {2,4,6,8}, what is U \\ (A ∪ {1})?",
+      "options": [
+        {
+          "label": "A",
+          "text": "{1,3,5,7}"
+        },
+        {
+          "label": "B",
+          "text": "{2,3,5,7}"
+        },
+        {
+          "label": "C",
+          "text": "{3,5,7}"
+        },
+        {
+          "label": "D",
+          "text": "{3,5,7,8}"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "A \\cup {1} = {1,2,4,6,8}; removing these from U leaves {3,5,7}.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Variation",
+      "stem_text": "If y varies directly as the square of x and y = 48 when x = 4, what is y when x = 6?",
+      "options": [
+        {
+          "label": "A",
+          "text": "72"
+        },
+        {
+          "label": "B",
+          "text": "84"
+        },
+        {
+          "label": "C",
+          "text": "108"
+        },
+        {
+          "label": "D",
+          "text": "96"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "y = kx², k = 48/4² = 3, so y = 3·6² = 108.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Variation",
+      "stem_text": "The time t (in hours) to travel a distance varies inversely with speed v (km/h). If t = 5 h at 60 km/h, what is t at 80 km/h?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "3.5"
+        },
+        {
+          "label": "C",
+          "text": "2.5"
+        },
+        {
+          "label": "D",
+          "text": "3.75"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "t = k/v, k = 5·60 = 300; t = 300/80 = 3.75 h.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Variation",
+      "stem_text": "The volume V of a gas varies jointly with temperature T (K) and pressure P (atm). If V = 250 cm³ when T = 300 K and P = 2 atm, find V when T = 400 K and P = 3 atm.",
+      "options": [
+        {
+          "label": "A",
+          "text": "500"
+        },
+        {
+          "label": "B",
+          "text": "450"
+        },
+        {
+          "label": "C",
+          "text": "400"
+        },
+        {
+          "label": "D",
+          "text": "600"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "V = kTP, k = 250/(300·2) = 5/12; V = (5/12)·400·3 = 500 cm³.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Variation",
+      "stem_text": "A cube has edge length s cm. Its surface area A varies as s² and its volume V as s³. What is the ratio A : V when s = 2 cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2:1"
+        },
+        {
+          "label": "B",
+          "text": "4:1"
+        },
+        {
+          "label": "C",
+          "text": "3:1"
+        },
+        {
+          "label": "D",
+          "text": "1:3"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "A = 6s² = 24 cm², V = s³ = 8 cm³, so A:V = 24:8 = 3:1.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Variation",
+      "stem_text": "If y varies directly as the square of x and y = 125 when x = 5, what is y when x = 8?",
+      "options": [
+        {
+          "label": "A",
+          "text": "250"
+        },
+        {
+          "label": "B",
+          "text": "320"
+        },
+        {
+          "label": "C",
+          "text": "360"
+        },
+        {
+          "label": "D",
+          "text": "315"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "k = y/x² = 125/25 = 5; y = 5·8² = 5·64 = 320.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Variation",
+      "stem_text": "The volume V of a gas varies jointly with temperature T (K) and pressure P (atm). When T = 350 K and P = 1.5 atm, V = 420 cm³. Find V when T = 400 K and P = 2 atm.",
+      "options": [
+        {
+          "label": "A",
+          "text": "640"
+        },
+        {
+          "label": "B",
+          "text": "560"
+        },
+        {
+          "label": "C",
+          "text": "720"
+        },
+        {
+          "label": "D",
+          "text": "800"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "k = V/(T·P) = 420/(350·1.5) = 0.8; V = 0.8·400·2 = 640 cm³.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Linear Equations",
+      "stem_text": "The sum of two consecutive integers is 57; find the larger integer.",
+      "options": [
+        {
+          "label": "A",
+          "text": "27"
+        },
+        {
+          "label": "B",
+          "text": "30"
+        },
+        {
+          "label": "C",
+          "text": "29"
+        },
+        {
+          "label": "D",
+          "text": "28"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Let the integers be n and n+1; 2n+1 = 57 gives n = 28, so the larger is 28+1 = 29.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Linear Equations",
+      "stem_text": "Solve for y: (2/3)y - 5 = (1/4)y + 3",
+      "options": [
+        {
+          "label": "A",
+          "text": "96/5"
+        },
+        {
+          "label": "B",
+          "text": "12"
+        },
+        {
+          "label": "C",
+          "text": "15"
+        },
+        {
+          "label": "D",
+          "text": "24"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Multiply by 12: 8y - 60 = 3y + 36, so 5y = 96 and y = 96/5 (19.2).",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Linear Equations",
+      "stem_text": "A line parallel to 2x - 3y = 6 passes through (1,2) and (4,k). Find k.",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "5"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The given line has slope 2/3. Using the two points, (k-2)/(4-1) = 2/3 ⇒ (k-2)/3 = 2/3 ⇒ k-2 = 2 ⇒ k = 4.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Linear Equations",
+      "stem_text": "Find the equation of the line that passes through (0, -3) and is perpendicular to 4x + y = 7. Express it as y = mx + c.",
+      "options": [
+        {
+          "label": "A",
+          "text": "y = -(1/4)x - 3"
+        },
+        {
+          "label": "B",
+          "text": "y = (1/4)x - 3"
+        },
+        {
+          "label": "C",
+          "text": "y = -4x - 3"
+        },
+        {
+          "label": "D",
+          "text": "y = (1/4)x + 3"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The given line has slope -4; a perpendicular line has slope 1/4. Using point (0,-3) gives y = (1/4)x - 3.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Linear Equations",
+      "stem_text": "Solve for x: 5x - 7 = 2(x + 4)",
+      "options": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "7"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Expand right side: 5x-7 = 2x+8 → 5x-2x = 8+7 → 3x = 15 → x = 5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Linear Equations",
+      "stem_text": "In a school in Lagos, a student buys 3 notebooks each costing ₦250 and some pens each costing ₦75. If the total amount spent is ₦1125, how many pens were bought?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "7"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Cost of 3 notebooks = 3×250 = ₦750. Remaining amount = 1125‑750 = ₦375. Number of pens = 375÷75 = 5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Quadratic Equations",
+      "stem_text": "Solve the quadratic equation x²‑5x+6=0 for x.",
+      "options": [
+        {
+          "label": "A",
+          "text": "-2 and -3"
+        },
+        {
+          "label": "B",
+          "text": "3 and 4"
+        },
+        {
+          "label": "C",
+          "text": "2 and 3"
+        },
+        {
+          "label": "D",
+          "text": "1 and 6"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Factorising gives (x‑2)(x‑3)=0, so x=2 or x=3.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Quadratic Equations",
+      "stem_text": "If the roots of x²‑kx+12=0 are 3 and 4, find k.",
+      "options": [
+        {
+          "label": "A",
+          "text": "7"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "12"
+        },
+        {
+          "label": "D",
+          "text": "‑7"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Sum of roots = k, so k=3+4=7.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Quadratic Equations",
+      "stem_text": "A quadratic function has vertex (2,‑5) and passes through (0,‑1). Write its equation in standard form y=ax²+bx+c.",
+      "options": [
+        {
+          "label": "A",
+          "text": "y = x²+4x‑5"
+        },
+        {
+          "label": "B",
+          "text": "y = x²‑4x‑1"
+        },
+        {
+          "label": "C",
+          "text": "y = x²‑2x‑5"
+        },
+        {
+          "label": "D",
+          "text": "y = x²‑4x+1"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Using y=a(x‑2)²‑5 and (0,‑1):‑1=4a‑5 ⇒ a=1, so y=(x‑2)²‑5 = x²‑4x‑1.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Quadratic Equations",
+      "stem_text": "Solve for x: 2x²‑7x+3=0.",
+      "options": [
+        {
+          "label": "A",
+          "text": "3 and 1.5"
+        },
+        {
+          "label": "B",
+          "text": "1 and 3"
+        },
+        {
+          "label": "C",
+          "text": "2 and 0.5"
+        },
+        {
+          "label": "D",
+          "text": "3 and 0.5"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Using the quadratic formula, x=[7±√(49‑24)]/4=[7±5]/4, giving x=3 or x=0.5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Quadratic Equations",
+      "stem_text": "Solve the quadratic equation 3x² − 2x − 8 = 0 for x.",
+      "options": [
+        {
+          "label": "A",
+          "text": "x = −2 or x = 4/3"
+        },
+        {
+          "label": "B",
+          "text": "x = 1 or x = −8/3"
+        },
+        {
+          "label": "C",
+          "text": "x = 2 or x = −4/3"
+        },
+        {
+          "label": "D",
+          "text": "x = 3 or x = −1"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Using the quadratic formula x=[2 ± √(4+96)]/6=[2 ± 10]/6 gives x=12/6=2 and x=−8/6=−4/3.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Quadratic Equations",
+      "stem_text": "If the sum of the roots of the quadratic equation x² − kx + 15 = 0 is 7, what is the value of k?",
+      "options": [
+        {
+          "label": "A",
+          "text": "−7"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "7"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "For ax²+bx+c=0, the sum of the roots is −b/a. Here sum = k, so k = 7.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Inequalities",
+      "stem_text": "Solve for x: 3x - 7 < 5",
+      "options": [
+        {
+          "label": "A",
+          "text": "x < 4"
+        },
+        {
+          "label": "B",
+          "text": "x ≤ 4"
+        },
+        {
+          "label": "C",
+          "text": "x > 4"
+        },
+        {
+          "label": "D",
+          "text": "x < -4"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Add 7 to both sides to get 3x < 12, then divide by 3 giving x < 4.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Inequalities",
+      "stem_text": "Find all real x satisfying: x² - 4x - 5 ≤ 0",
+      "options": [
+        {
+          "label": "A",
+          "text": "x ≤ -1 or x ≥ 5"
+        },
+        {
+          "label": "B",
+          "text": "-1 ≤ x ≤ 5"
+        },
+        {
+          "label": "C",
+          "text": "-5 ≤ x ≤ 1"
+        },
+        {
+          "label": "D",
+          "text": "x ≤ -5 or x ≥ 1"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Factor the quadratic as (x-5)(x+1) ≤ 0; the product is non‑positive when x lies between the roots, giving -1 ≤ x ≤ 5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Inequalities",
+      "stem_text": "Solve the inequality: |2x + 3| > 7",
+      "options": [
+        {
+          "label": "A",
+          "text": "x ≤ -5 or x ≥ 2"
+        },
+        {
+          "label": "B",
+          "text": "-2 < x < 5"
+        },
+        {
+          "label": "C",
+          "text": "x < -5 or x > 2"
+        },
+        {
+          "label": "D",
+          "text": "-5 ≤ x ≤ 2"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Remove the absolute value: either 2x+3 >7 leading to x>2, or 2x+3 < -7 leading to x<-5. Combine the two intervals.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Inequalities",
+      "stem_text": "Petrol costs N₦165 per litre. If a driver spends less than N₦990 on petrol, what is the greatest whole number of litres he can buy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7 litres"
+        },
+        {
+          "label": "B",
+          "text": "6 litres"
+        },
+        {
+          "label": "C",
+          "text": "4 litres"
+        },
+        {
+          "label": "D",
+          "text": "5 litres"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Set 165L < 990, giving L < 6. The largest integer less than 6 is 5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Inequalities",
+      "stem_text": "Find the range of x that satisfies both: 2x - 3 > 1 and x + 4 ≤ 10",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 < x ≤ 6"
+        },
+        {
+          "label": "B",
+          "text": "2 ≤ x < 6"
+        },
+        {
+          "label": "C",
+          "text": "x ≥ 2 and x ≤ 6"
+        },
+        {
+          "label": "D",
+          "text": "x > 2 and x < 6"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "From 2x -3 >1 we get x >2; from x+4 ≤10 we get x ≤6. Together they give 2 < x ≤6.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Inequalities",
+      "stem_text": "Solve for x: 2ˣ ≥ 8",
+      "options": [
+        {
+          "label": "A",
+          "text": "x = 3"
+        },
+        {
+          "label": "B",
+          "text": "x ≥ 3"
+        },
+        {
+          "label": "C",
+          "text": "x > 3"
+        },
+        {
+          "label": "D",
+          "text": "x ≤ 3"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Rewrite 8 as 2³; then 2ˣ ≥ 2³ implies x ≥ 3 because the exponential function with base >1 is increasing.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sequences and Series",
+      "stem_text": "In an arithmetic sequence the first term is 7 and the common difference is 4. What is the 5th term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "21"
+        },
+        {
+          "label": "B",
+          "text": "19"
+        },
+        {
+          "label": "C",
+          "text": "23"
+        },
+        {
+          "label": "D",
+          "text": "27"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The nth term is aₙ = a₁ + (n-1)d = 7 + (5-1)·4 = 23.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sequences and Series",
+      "stem_text": "The sum of the first 12 terms of an arithmetic series is 156 and the first term is 5. What is the common difference?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "16/11"
+        },
+        {
+          "label": "C",
+          "text": "5/2"
+        },
+        {
+          "label": "D",
+          "text": "8/5"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Using Sₙ = n/2[2a + (n-1)d]: 156 = 12/2[2·5 + 11d] ⇒ 156 = 6[10+11d] ⇒ 26 = 10+11d ⇒ d = 16/11.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sequences and Series",
+      "stem_text": "The population of Aba was 1,200,000 in 2020 and has been increasing by 45,000 people each year. Assuming this arithmetic growth continues, what will be the estimated population at the end of 2027?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1,460,000"
+        },
+        {
+          "label": "B",
+          "text": "1,530,000"
+        },
+        {
+          "label": "C",
+          "text": "1,515,000"
+        },
+        {
+          "label": "D",
+          "text": "1,500,000"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Seven years have passed, so increase = 45,000×7 = 315,000. Adding to the 2020 population gives 1,200,000 + 315,000 = 1,515,000.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sequences and Series",
+      "stem_text": "If the infinite geometric series 5 + 2x + (2x)² + (2x)³ + … converges, what is the sum of the series?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5/(1+2x)"
+        },
+        {
+          "label": "B",
+          "text": "5/(1-x)"
+        },
+        {
+          "label": "C",
+          "text": "5(1-2x)"
+        },
+        {
+          "label": "D",
+          "text": "5/(1-2x)"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The series converges when |2x|<1 and its sum is a/(1-r) = 5/(1-2x).",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sequences and Series",
+      "stem_text": "A teacher in Lagos earns a starting salary of ₦120,000 in January and receives a monthly increase of ₦2,500. What is the total salary earned over the first six months?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦757,500"
+        },
+        {
+          "label": "B",
+          "text": "₦762,500"
+        },
+        {
+          "label": "C",
+          "text": "₦750,000"
+        },
+        {
+          "label": "D",
+          "text": "₦755,000"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Sum = n/2[2a₁+(n‑1)d] = 6/2[240,000+5·2,500] = 3·252,500 = ₦757,500.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Matrices and Determinants",
+      "stem_text": "Find the determinant of the matrix \\u005b\\u005b3, -2\\u005d, \\u005b5, 4\\u005d\\u005d.",
+      "options": [
+        {
+          "label": "A",
+          "text": "-2"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "12"
+        },
+        {
+          "label": "D",
+          "text": "22"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "det = 3\\u00d74 - (-2)\\u00d75 = 12 + 10 = 22.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Matrices and Determinants",
+      "stem_text": "If A = \\u005b\\u005b1, 2\\u005d, \\u005b3, 4\\u005d\\u005d and B = \\u005b\\u005b0, 1\\u005d, \\u005b-1, 0\\u005d\\u005d, what is the product AB?",
+      "options": [
+        {
+          "label": "A",
+          "text": "[[-2, 1], [-4, 3]]"
+        },
+        {
+          "label": "B",
+          "text": "[[-2, -1], [-4, -3]]"
+        },
+        {
+          "label": "C",
+          "text": "[[2, -1], [4, -3]]"
+        },
+        {
+          "label": "D",
+          "text": "[[0, 1], [-1, 0]]"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Multiply rows of A by columns of B: first row gives (-2,1); second row gives (-4,3).",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Matrices and Determinants",
+      "stem_text": "Determine the determinant of C = \\u005b\\u005b2, -1, 0\\u005d, \\u005b-1, 2, -1\\u005d, \\u005b0, -1, 2\\u005d\\u005d and state whether C is invertible.",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 (not invertible)"
+        },
+        {
+          "label": "B",
+          "text": "-4 (invertible)"
+        },
+        {
+          "label": "C",
+          "text": "4 (invertible)"
+        },
+        {
+          "label": "D",
+          "text": "2 (invertible)"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "det = 2(2\\u00d72-(-1)\\u00d7(-1)) - (-1)(-1\\u00d72-(-1)\\u00d70) = 6-2 = 4, non‑zero so invertible.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Matrices and Determinants",
+      "stem_text": "Using Cramer's rule, solve 2x + y = 7 and 3x - y = 4. What is x?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7/5"
+        },
+        {
+          "label": "B",
+          "text": "5/11"
+        },
+        {
+          "label": "C",
+          "text": "-11/5"
+        },
+        {
+          "label": "D",
+          "text": "11/5"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "D = 2(-1)-1\\u00d73 = -5, Dx = 7(-1)-1\\u00d74 = -11, so x = Dx/D = 11/5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Matrices and Determinants",
+      "stem_text": "A 3\\u00d73 matrix has rows that are linearly dependent. Which statement must be true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its determinant is zero."
+        },
+        {
+          "label": "B",
+          "text": "Its rank is 3."
+        },
+        {
+          "label": "C",
+          "text": "It has an inverse."
+        },
+        {
+          "label": "D",
+          "text": "Its rows are orthogonal."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Linear dependence of rows makes the matrix singular, giving determinant zero.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Mensuration",
+      "stem_text": "What is the exact area of a circle whose radius is 7 cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "144 cm²"
+        },
+        {
+          "label": "B",
+          "text": "49π cm²"
+        },
+        {
+          "label": "C",
+          "text": "100π cm²"
+        },
+        {
+          "label": "D",
+          "text": "154 cm²"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Area = πr² = π×7² = 49π cm². The other options are approximations or incorrect multiples of π.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Mensuration",
+      "stem_text": "Find the volume of a frustum of a right circular cone with lower radius 10 cm, upper radius 6 cm and height 15 cm. (Use V = ⅓πh(R²+Rr+r²))",
+      "options": [
+        {
+          "label": "A",
+          "text": "980 cm³"
+        },
+        {
+          "label": "B",
+          "text": "1470π cm³"
+        },
+        {
+          "label": "C",
+          "text": "490π cm³"
+        },
+        {
+          "label": "D",
+          "text": "980π cm³"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "R²+Rr+r² = 100+60+36 = 196. V = (1/3)π×15×196 = 5π×196 = 980π cm³.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Mensuration",
+      "stem_text": "What is the total surface area of a cube whose edge length is 8 cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "384 cm²"
+        },
+        {
+          "label": "B",
+          "text": "192 cm²"
+        },
+        {
+          "label": "C",
+          "text": "64 cm²"
+        },
+        {
+          "label": "D",
+          "text": "256 cm²"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Surface area = 6a² = 6×8² = 6×64 = 384 cm².",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Mensuration",
+      "stem_text": "A cylindrical water tank has radius 5 m and height 12 m. If it is filled to 75% of its capacity, how many cubic metres of water does it contain?",
+      "options": [
+        {
+          "label": "A",
+          "text": "200π m³"
+        },
+        {
+          "label": "B",
+          "text": "225π m³"
+        },
+        {
+          "label": "C",
+          "text": "250π m³"
+        },
+        {
+          "label": "D",
+          "text": "300π m³"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Full volume = πr²h = π×5²×12 = 300π m³. 75% of this = 0.75×300π = 225π m³.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Mensuration",
+      "stem_text": "A triangular garden has sides of lengths 13 m, 14 m and 15 m. What is its area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "78 m²"
+        },
+        {
+          "label": "B",
+          "text": "90 m²"
+        },
+        {
+          "label": "C",
+          "text": "84 m²"
+        },
+        {
+          "label": "D",
+          "text": "96 m²"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Semi‑perimeter s = (13+14+15)/2 = 21. Area = √[s(s‑a)(s‑b)(s‑c)] = √[21·8·7·6] = √7056 = 84 m².",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Trigonometry",
+      "stem_text": "What is the value of sin 30°?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "√2⁄2"
+        },
+        {
+          "label": "C",
+          "text": "0.5"
+        },
+        {
+          "label": "D",
+          "text": "√3⁄2"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "In a 30°‑60‑90 triangle the side opposite 30° is half the hypotenuse, so sin 30° = 1⁄2 = 0.5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Trigonometry",
+      "stem_text": "If sin A = 3⁄5 and cos B = 12⁄13 with A and B acute, what is sin(A + B)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "48⁄65"
+        },
+        {
+          "label": "B",
+          "text": "52⁄65"
+        },
+        {
+          "label": "C",
+          "text": "64⁄65"
+        },
+        {
+          "label": "D",
+          "text": "56⁄65"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "cos A = 4⁄5, sin B = 5⁄13; then sin(A+B)=sinA·cosB+cosA·sinB=(3⁄5)(12⁄13)+(4⁄5)(5⁄13)=36⁄65+20⁄65=56⁄65.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Trigonometry",
+      "stem_text": "If sin θ = 4⁄5 and θ is acute, what is cos θ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3⁄5"
+        },
+        {
+          "label": "B",
+          "text": "4⁄5"
+        },
+        {
+          "label": "C",
+          "text": "7⁄5"
+        },
+        {
+          "label": "D",
+          "text": "5⁄4"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Since sin²θ+cos²θ=1, cos²θ=1-(4⁄5)²=9⁄25, so cos θ=3⁄5 (positive for acute angles).",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Trigonometry",
+      "stem_text": "Solve 2 sin x = √3 for 0° ≤ x ≤ 360°. Which answer is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "60° only"
+        },
+        {
+          "label": "B",
+          "text": "60° and 120°"
+        },
+        {
+          "label": "C",
+          "text": "30° and 150°"
+        },
+        {
+          "label": "D",
+          "text": "120° only"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Dividing by 2 gives sin x=√3⁄2, whose solutions in the given interval are x=60° and x=120°.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Trigonometry",
+      "stem_text": "Given sin A = 3⁄5 and cos B = 12⁄13 with A,B acute, find cos(A‑B).",
+      "options": [
+        {
+          "label": "A",
+          "text": "12⁄13"
+        },
+        {
+          "label": "B",
+          "text": "7⁄13"
+        },
+        {
+          "label": "C",
+          "text": "63⁄65"
+        },
+        {
+          "label": "D",
+          "text": "3⁄5"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "cos A=4⁄5, sin B=5⁄13. Then cos(A‑B)=cos A cos B+sin A sin B=(4⁄5)(12⁄13)+(3⁄5)(5⁄13)=48⁄65+15⁄65=63⁄65.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordinate Geometry",
+      "stem_text": "What is the distance between the points (3, -2) and (7, 2)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "√32"
+        },
+        {
+          "label": "C",
+          "text": "8"
+        },
+        {
+          "label": "D",
+          "text": "4√2"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Distance = √[(7-3)²+(2-(-2))²]=√[16+16]=√32=4√2.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordinate Geometry",
+      "stem_text": "Find the equation of the line that passes through (-1, 4) and has slope -3.",
+      "options": [
+        {
+          "label": "A",
+          "text": "y = -3x + 1"
+        },
+        {
+          "label": "B",
+          "text": "y = 3x - 1"
+        },
+        {
+          "label": "C",
+          "text": "y = -3x + 3"
+        },
+        {
+          "label": "D",
+          "text": "y = -3x - 1"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Using y‑y₁=m(x‑x₁): y-4 = -3(x+1) → y = -3x + 1.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordinate Geometry",
+      "stem_text": "The point P divides the segment joining (2, 3) and (8, 9) internally in the ratio 2:3. What are the coordinates of P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(4, 6)"
+        },
+        {
+          "label": "B",
+          "text": "(22/5, 27/5)"
+        },
+        {
+          "label": "C",
+          "text": "(22/5, 33/5)"
+        },
+        {
+          "label": "D",
+          "text": "(5, 7)"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "x = (3·2+2·8)/5 = 22/5, y = (3·3+2·9)/5 = 27/5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordinate Geometry",
+      "stem_text": "On a map where 1 cm represents 20 km, Lagos is at (0,0) and Abuja at (120,160). What is the straight‑line distance between the two cities in kilometres?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8000 km"
+        },
+        {
+          "label": "B",
+          "text": "200 km"
+        },
+        {
+          "label": "C",
+          "text": "4000 km"
+        },
+        {
+          "label": "D",
+          "text": "400 km"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Map distance = √(120²+160²)=200 cm; real distance = 200×20 = 4000 km.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Coordinate Geometry",
+      "stem_text": "Write the equation of the circle with centre (-2, 5) that passes through the point (1, 9).",
+      "options": [
+        {
+          "label": "A",
+          "text": "(x-2)² + (y-5)² = 25"
+        },
+        {
+          "label": "B",
+          "text": "(x+2)² + (y-5)² = 16"
+        },
+        {
+          "label": "C",
+          "text": "(x+2)² + (y+5)² = 25"
+        },
+        {
+          "label": "D",
+          "text": "(x+2)² + (y-5)² = 25"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Radius² = (1+2)²+(9-5)² = 3²+4² = 25, so (x+2)²+(y-5)²=25.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Differentiation",
+      "stem_text": "Find the derivative of f(x)=3x⁴-5x²+7.",
+      "options": [
+        {
+          "label": "A",
+          "text": "12x³-10x"
+        },
+        {
+          "label": "B",
+          "text": "12x³-5x"
+        },
+        {
+          "label": "C",
+          "text": "12x⁴-10x"
+        },
+        {
+          "label": "D",
+          "text": "3x³-10x"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Differentiate termwise: d/dx(3x⁴)=12x³, d/dx(-5x²)=-10x, constant term disappears.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Differentiation",
+      "stem_text": "What is the gradient of the tangent to y=sin x at x=π/6?",
+      "options": [
+        {
+          "label": "A",
+          "text": "√3"
+        },
+        {
+          "label": "B",
+          "text": "√3/2"
+        },
+        {
+          "label": "C",
+          "text": "1/2"
+        },
+        {
+          "label": "D",
+          "text": "0"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "dy/dx=cos x; cos(π/6)=√3/2.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Differentiation",
+      "stem_text": "If y=(2x+3)⁵, find dy/dx.",
+      "options": [
+        {
+          "label": "A",
+          "text": "5×2(2x+3)³"
+        },
+        {
+          "label": "B",
+          "text": "5(2x+3)⁴"
+        },
+        {
+          "label": "C",
+          "text": "10(2x+3)⁴"
+        },
+        {
+          "label": "D",
+          "text": "10(2x+3)⁵"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Using the chain rule, derivative =5(2x+3)⁴·2=10(2x+3)⁴.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Differentiation",
+      "stem_text": "A farmer in Lagos expands a rectangular field by moving one side outward at 3 m per day while the adjacent side remains 40 m. At what rate is the area increasing when the moving side is 50 m?",
+      "options": [
+        {
+          "label": "A",
+          "text": "120 m² per day"
+        },
+        {
+          "label": "B",
+          "text": "150 m² per day"
+        },
+        {
+          "label": "C",
+          "text": "90 m² per day"
+        },
+        {
+          "label": "D",
+          "text": "180 m² per day"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Area A=40x, dA/dt=40·dx/dt=40·3=120 m²/day; the rate is independent of the current length.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Integration",
+      "stem_text": "Find the indefinite integral ∫ (3x² − 5) dx.",
+      "options": [
+        {
+          "label": "A",
+          "text": "x³ − 5x² + C"
+        },
+        {
+          "label": "B",
+          "text": "x³ − 5x + C"
+        },
+        {
+          "label": "C",
+          "text": "(x³)/3 − 5x + C"
+        },
+        {
+          "label": "D",
+          "text": "3x³ − 5x + C"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Integrate term‑wise: ∫3x²dx = x³ and ∫‑5dx = ‑5x; add the constant of integration C.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Integration",
+      "stem_text": "Evaluate the definite integral ∫₀² (4x − 1) dx.",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "8"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "An antiderivative is 2x² − x; evaluating from 0 to 2 gives (8‑2) − 0 = 6.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Integration",
+      "stem_text": "Compute ∫ 2x eˣ² dx.",
+      "options": [
+        {
+          "label": "A",
+          "text": "x eˣ² + C"
+        },
+        {
+          "label": "B",
+          "text": "2eˣ² + C"
+        },
+        {
+          "label": "C",
+          "text": "eˣ²/2 + C"
+        },
+        {
+          "label": "D",
+          "text": "eˣ² + C"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Let u = x², then du = 2x dx, so the integral becomes ∫eᵘdu = eᵘ+C = eˣ²+C.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Integration",
+      "stem_text": "Find the area enclosed between y = x² and y = 2x from x = 0 to x = 2.",
+      "options": [
+        {
+          "label": "A",
+          "text": "4/3"
+        },
+        {
+          "label": "B",
+          "text": "2/3"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "8/3"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Area = ∫₀² (2x − x²)dx = [x² − x³/3]₀² = 4 − 8/3 = 4/3.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Integration",
+      "stem_text": "What is the average value of f(x)=3x² on the interval [1,4]?",
+      "options": [
+        {
+          "label": "A",
+          "text": "22"
+        },
+        {
+          "label": "B",
+          "text": "21"
+        },
+        {
+          "label": "C",
+          "text": "20"
+        },
+        {
+          "label": "D",
+          "text": "18"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Average value = (1/3)∫₁⁴ 3x²dx = (1/3)[x³]₁⁴ = (1/3)(64‑1)=63/3=21.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Statistics",
+      "stem_text": "The numbers 12, 15, 7, 10 and 16 are listed. What is their arithmetic mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "13"
+        },
+        {
+          "label": "B",
+          "text": "10"
+        },
+        {
+          "label": "C",
+          "text": "12"
+        },
+        {
+          "label": "D",
+          "text": "14"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Add the numbers: 12+15+7+10+16 = 60. Divide by 5 gives 60÷5 = 12.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Statistics",
+      "stem_text": "Arrange the data set 4, 8, 6, 9, 7, 5, 3 in ascending order and state the median.",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "7"
+        },
+        {
+          "label": "C",
+          "text": "8"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Ordered set: 3,4,5,6,7,8,9. The middle (4th) value is 6, which is the median.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Statistics",
+      "stem_text": "A class obtained the following test scores: 68, 74, 81, 73, 69, 85 and 90. What is the range of the scores?",
+      "options": [
+        {
+          "label": "A",
+          "text": "22"
+        },
+        {
+          "label": "B",
+          "text": "20"
+        },
+        {
+          "label": "C",
+          "text": "24"
+        },
+        {
+          "label": "D",
+          "text": "18"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Range = highest score – lowest score = 90 – 68 = 22.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Statistics",
+      "stem_text": "For the data values 5, 7, 7 and 10, calculate the population standard deviation (rounded to two decimal places).",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.50"
+        },
+        {
+          "label": "B",
+          "text": "1.79"
+        },
+        {
+          "label": "C",
+          "text": "2.00"
+        },
+        {
+          "label": "D",
+          "text": "2.50"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Mean = (5+7+7+10)/4 = 7.25. Squared deviations: (5‑7.25)²=5.0625, (7‑7.25)²=0.0625 (twice), (10‑7.25)²=7.5625. Sum = 12.75. Variance = 12.75/4 = 3.1875. SD = √3.1875 ≈ 1.786 ≈ 1.79.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Statistics",
+      "stem_text": "A Lagos vendor sold 30 kg of yams at ₦200 per kg, 20 kg at ₦250 per kg and 10 kg at ₦300 per kg. What was the average price per kilogram?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦240"
+        },
+        {
+          "label": "B",
+          "text": "₦230"
+        },
+        {
+          "label": "C",
+          "text": "₦233.33"
+        },
+        {
+          "label": "D",
+          "text": "₦235"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Total revenue = 30×200 + 20×250 + 10×300 = 6000 + 5000 + 3000 = 14000 N. Total weight = 60 kg. Average price = 14000÷60 = 233.33 N per kg.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Probability",
+      "stem_text": "A fair six‑sided die is rolled once. What is the probability of obtaining a number greater than 4?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/2"
+        },
+        {
+          "label": "B",
+          "text": "1/4"
+        },
+        {
+          "label": "C",
+          "text": "2/3"
+        },
+        {
+          "label": "D",
+          "text": "1/3"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Numbers greater than 4 are 5 and 6, giving 2 favourable outcomes out of 6 possible, so 2/6=1/3.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Probability",
+      "stem_text": "A box contains 5 red, 4 blue and 3 green balls. Two balls are drawn at random without replacement. What is the probability that both are blue?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/9"
+        },
+        {
+          "label": "B",
+          "text": "1/11"
+        },
+        {
+          "label": "C",
+          "text": "2/33"
+        },
+        {
+          "label": "D",
+          "text": "4/33"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "First blue: 4/12=1/3. After removing one blue, 3 blue remain among 11 balls, so second blue: 3/11. Multiply: (1/3)*(3/11)=1/11.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Probability",
+      "stem_text": "A bag contains 6 white and 9 black marbles. One marble is drawn and found to be white. It is not replaced. What is the probability that a second marble drawn is black?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9/15"
+        },
+        {
+          "label": "B",
+          "text": "6/14"
+        },
+        {
+          "label": "C",
+          "text": "9/14"
+        },
+        {
+          "label": "D",
+          "text": "5/14"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "After removing a white marble, 5 white and 9 black remain, total 14. The chance of drawing a black marble now is 9/14.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Probability",
+      "stem_text": "A bag contains 3 red, 5 blue and 2 yellow beads. One bead is drawn at random. What is the probability that the bead drawn is not yellow?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4/5"
+        },
+        {
+          "label": "B",
+          "text": "1/5"
+        },
+        {
+          "label": "C",
+          "text": "7/10"
+        },
+        {
+          "label": "D",
+          "text": "3/10"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "There are 3+5=8 beads that are not yellow out of a total of 10 beads, so the probability is 8/10 = 4/5.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Probability",
+      "stem_text": "A fair coin is tossed three times. What is the probability of obtaining exactly two heads?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/2"
+        },
+        {
+          "label": "B",
+          "text": "1/8"
+        },
+        {
+          "label": "C",
+          "text": "3/4"
+        },
+        {
+          "label": "D",
+          "text": "3/8"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Exactly two heads can occur in C(3,2)=3 ways; each outcome has probability (1/2)³, giving 3×1/8 = 3/8.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sequences and Series",
+      "stem_text": "In an arithmetic sequence the first term is 12 and the common difference is -3. What is the 8th term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "-6"
+        },
+        {
+          "label": "B",
+          "text": "-9"
+        },
+        {
+          "label": "C",
+          "text": "-12"
+        },
+        {
+          "label": "D",
+          "text": "0"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The nth term is aₙ = a₁ + (n‑1)d = 12 + (8‑1)(-3) = 12 - 21 = -9.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Differentiation",
+      "stem_text": "Find the derivative of f(x)= (x³‑2x)/(x+1).",
+      "options": [
+        {
+          "label": "A",
+          "text": "(3x²‑2)/(x+1)"
+        },
+        {
+          "label": "B",
+          "text": "(2x³+3x²‑2)/(x+1)"
+        },
+        {
+          "label": "C",
+          "text": "(3x³‑2x)/(x+1)²"
+        },
+        {
+          "label": "D",
+          "text": "(2x³+3x²‑2)/(x+1)²"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Using the quotient rule: f' = [(3x²‑2)(x+1)‑(x³‑2x)]/(x+1)² = (2x³+3x²‑2)/(x+1)².",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    }
+  ]
+}

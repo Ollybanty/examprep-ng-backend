@@ -1,0 +1,2612 @@
+{
+  "exam": "JAMB",
+  "subject": "english",
+  "checked_by": "openai/gpt-oss-20b",
+  "questions": [
+    {
+      "topic": "Comprehension",
+      "stem_text": "Recent satellite images of the Niger Delta reveal a worrying trend: forest cover has shrunk by nearly 12 per cent in the past decade. Logging companies, driven by the demand for timber and palm oil plantations, clear vast tracts of land without replanting. The loss of trees not only disrupts wildlife habitats but also accelerates soil erosion, threatening the livelihoods of riverine communities. Environmentalists warn that if the present pace continues, the region's biodiversity could be irreversibly damaged.\nWhich of the following best states the author's attitude towards the current rate of deforestation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "deeply concerned"
+        },
+        {
+          "label": "B",
+          "text": "joyful"
+        },
+        {
+          "label": "C",
+          "text": "indifferent"
+        },
+        {
+          "label": "D",
+          "text": "optimistic"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The passage highlights serious environmental damage and warns of irreversible loss, indicating the author is deeply concerned.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "In the 15th century, the Yoruba city‑states thrived on trans‑Saharan trade routes that linked West Africa to the Mediterranean. Merchants journeyed across the desert carrying woven cloth, ivory and, most importantly, gold mined from the inland hills. In return, they received salt, horses, and luxury fabrics from North African markets. This exchange not only enriched the Yoruba elite but also introduced Arabic script and Islamic learning, shaping the cultural landscape of the region for centuries to come.\nWhat was the primary commodity exchanged by Yoruba merchants with North African traders?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cotton"
+        },
+        {
+          "label": "B",
+          "text": "Gold"
+        },
+        {
+          "label": "C",
+          "text": "Spices"
+        },
+        {
+          "label": "D",
+          "text": "Salt"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The passage explicitly states that gold was the most important item Yoruba merchants carried across the desert.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "Over the past three years, Lagos has witnessed a surge in mobile banking usage. Banks have launched user‑friendly apps that allow customers to transfer funds, pay bills, and save without visiting a branch. The main driver behind this shift is the city's enhanced 4G coverage, which offers reliable internet even in densely populated districts. As a result, many youths, previously dependent on cash, now manage their finances through smartphones, reporting faster transactions and lower fees.\nAccording to the passage, which factor most contributed to the rapid adoption of mobile banking?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Government subsidies for cash"
+        },
+        {
+          "label": "B",
+          "text": "High interest rates on savings"
+        },
+        {
+          "label": "C",
+          "text": "Improved internet connectivity"
+        },
+        {
+          "label": "D",
+          "text": "Frequent power cuts"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The text attributes the surge to enhanced 4G coverage, i.e., better internet connectivity.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "In the rural community of Kogi, a recent health campaign introduced insecticide‑treated mosquito nets to every household. After six months, reported malaria cases dropped by 40 per cent. Residents praised the nets for their durability and the ease with which they could be hung over beds. Some initial scepticism faded as families observed fewer bites during the night. The health workers now aim to distribute more nets before the rainy season begins.\nWhat inference can be drawn about the community's perception of the nets?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They consider them too expensive"
+        },
+        {
+          "label": "B",
+          "text": "They think they cause skin irritation"
+        },
+        {
+          "label": "C",
+          "text": "They are unaware of their existence"
+        },
+        {
+          "label": "D",
+          "text": "They view them as essential"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Residents praised the nets and noted fewer bites, showing they consider the nets essential for protection.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "During the Yoruba naming ceremony, known as 'Ìṣẹ̀lè', a newborn is presented to the extended family amidst chants and drum beats. The mother recites the child's oriki, a poetic line that links the infant to ancestral virtues and hopes. Elders then bestow a name that reflects either the circumstances of birth or desired traits. The event reinforces communal bonds, reminding everyone that each child carries forward the lineage's legacy.\nThe word \"oriki\" in the passage most nearly means:",
+      "options": [
+        {
+          "label": "A",
+          "text": "praise poetry"
+        },
+        {
+          "label": "B",
+          "text": "family heirloom"
+        },
+        {
+          "label": "C",
+          "text": "ritual dance"
+        },
+        {
+          "label": "D",
+          "text": "traditional dress"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "In Yoruba culture, \"oriki\" refers to a form of praise poetry that celebrates ancestry and virtues.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "Cocoa farms in Ondo State have long been the backbone of Nigeria's export earnings. Yet, recent yields have slipped due to ageing trees and inadequate pest control. Farmers who adopted improved seedlings and integrated pest management reported a 25 per cent increase in output. The government, recognizing these challenges, plans to subsidise modern farming equipment and provide training workshops. Without such interventions, the sector risks losing its competitive edge in the global market.\nWhich statement best reflects the author's view on the future of cocoa farming?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It will continue to grow without any changes"
+        },
+        {
+          "label": "B",
+          "text": "It will decline unless modern techniques are adopted"
+        },
+        {
+          "label": "C",
+          "text": "It should be replaced by oil extraction"
+        },
+        {
+          "label": "D",
+          "text": "It is already at its peak"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The author warns that without modern techniques and support, cocoa production will decline.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "The latest satellite photographs of the Niger Delta show that forested land has contracted by almost twelve percent over the last ten years. Researchers attribute the loss mainly to illegal logging and expanding oil palm plantations. The reduction has also intensified soil erosion, making the region more vulnerable to flooding during the rainy season. Local communities, whose livelihoods depend on fishing and small‑scale agriculture, are reporting lower catches and poorer harvests. Conservationists warn that without immediate intervention, the ecological balance of the delta could be irreversibly altered.\n\nWhat is the most likely consequence of the forest loss described in the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Higher fish populations"
+        },
+        {
+          "label": "B",
+          "text": "Improvement in air quality"
+        },
+        {
+          "label": "C",
+          "text": "Increased soil erosion and flooding"
+        },
+        {
+          "label": "D",
+          "text": "Rise in tourism"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The passage links forest loss directly to intensified soil erosion and greater vulnerability to flooding.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "During the fifteenth century, the Yoruba city‑states of Oyo, Ijebu and Ife flourished as commercial hubs along the trans‑Saharan routes that linked West Africa to the Mediterranean basin. Merchants from Timbuktu exchanged gold, salt and cloth for locally produced textiles, kola nuts and ivory. The wealth generated enabled the construction of grand palaces and the patronage of sophisticated art. However, the arrival of Portuguese ships on the western coast in the early sixteenth century began to shift trade patterns, gradually diminishing the dominance of inland routes.\n\nWhich development began to undermine the Yoruba city‑states' control of trade?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Introduction of camel caravans"
+        },
+        {
+          "label": "B",
+          "text": "Discovery of new gold mines inland"
+        },
+        {
+          "label": "C",
+          "text": "Spread of Islam among the Yoruba"
+        },
+        {
+          "label": "D",
+          "text": "Arrival of Portuguese ships"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The passage states that Portuguese ships arriving on the coast shifted trade patterns, reducing the importance of the inland routes used by the Yoruba.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Comprehension",
+      "stem_text": "In the rural community of Okene, Kogi State, a health campaign launched six months ago distributed insecticide‑treated mosquito nets to every household. Prior to the intervention, malaria accounted for 38 % of outpatient visits. Follow‑up data indicate that the incidence of malaria has fallen to 22 % among children under five. Health workers attribute the decline to increased net usage, but they also note that some families reuse old nets without proper re‑treatment, which could lessen effectiveness over time.\n\nWhat does the passage suggest is a potential problem with the net distribution programme?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Some families reuse nets without re‑treatment"
+        },
+        {
+          "label": "B",
+          "text": "Nets are too expensive for most households"
+        },
+        {
+          "label": "C",
+          "text": "Distribution excluded pregnant women"
+        },
+        {
+          "label": "D",
+          "text": "Nets cause allergic reactions"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The passage mentions that reuse of nets without re‑treatment may reduce their effectiveness, indicating a possible problem.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "Scientists have observed that the melting of polar ice caps is accelerating, leading to a steady rise in global sea levels. Coastal cities such as Jakarta, Miami and Lagos are already experiencing frequent flooding during high tides. Experts warn that if greenhouse‑gas emissions are not curbed, many low‑lying areas could become uninhabitable within decades, displacing millions of people and causing massive economic loss. Which option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The government plans to build new dams to generate electricity."
+        },
+        {
+          "label": "B",
+          "text": "Sea levels are rising, threatening coastal communities worldwide."
+        },
+        {
+          "label": "C",
+          "text": "Pollution in rivers is reducing fish populations."
+        },
+        {
+          "label": "D",
+          "text": "Global warming is causing temperatures to increase in the desert."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The passage focuses on rising sea levels and their impact on coastal cities, which is captured by the correct summary.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "Aisha, a 38‑year‑old textile trader in Kano’s Sabon Gari market, has watched the naira lose value over the past year. The price of cotton fabric she buys from wholesalers has risen from ₦1,200 to ₦1,800 per metre, forcing her to increase the selling price to customers. Although she works longer hours, many regular buyers now complain they cannot afford the higher costs, leaving Aisha worried about her livelihood. Which option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The government provides subsidies to market traders."
+        },
+        {
+          "label": "B",
+          "text": "Aisha opens a new shop in Lagos to expand her business."
+        },
+        {
+          "label": "C",
+          "text": "Aisha struggles to afford basic goods as the naira loses value, forcing her to raise prices."
+        },
+        {
+          "label": "D",
+          "text": "The passage discusses the history of textile weaving in Nigeria."
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The summary captures the key points: naira depreciation, rising costs, and Aisha’s concern.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "In 'The Road Not Taken', Robert Frost narrates a traveller standing in a yellow wood, faced with two diverging paths. He reflects on the difficulty of choosing one route over the other, aware that his decision will shape his future. The poem ends with the speaker admitting that the choice made \"all the difference\", highlighting the theme of personal responsibility and the lasting impact of decisions. Which option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The poem describes a literal road through a forest."
+        },
+        {
+          "label": "B",
+          "text": "It is a satire on urban planning."
+        },
+        {
+          "label": "C",
+          "text": "The poem is about the poet's love for travel."
+        },
+        {
+          "label": "D",
+          "text": "The poem reflects the speaker's contemplation of choices and their lasting impact."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The passage emphasises the theme of choices and their consequences, which the correct summary states.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "Researchers conducted an experiment to test the role of light in photosynthesis using spinach leaves. The leaves were placed in two sealed containers; one was exposed to bright sunlight while the other was kept in complete darkness. After two hours, the oxygen level in the sunny container rose significantly, whereas the dark container showed no measurable increase. The results confirm that light is a crucial factor for oxygen production in photosynthesis. Which option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The experiment shows that light is essential for oxygen production in photosynthesis."
+        },
+        {
+          "label": "B",
+          "text": "The study proves that carbon dioxide is not needed for plant growth."
+        },
+        {
+          "label": "C",
+          "text": "The research indicates that temperature has no effect on photosynthesis."
+        },
+        {
+          "label": "D",
+          "text": "The investigation demonstrates that plants can survive without water."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The key finding is that light is necessary for oxygen generation, which the correct summary conveys.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "On 6 March 1957, Ghana declared its independence from British colonial rule, becoming the first sub‑Saharan African nation to achieve self‑government. Led by Kwame Nkrumah, the new state embraced a vision of Pan‑African unity and rapid industrialisation. Ghana’s successful breakaway inspired neighbouring colonies to intensify their own nationalist movements, eventually leading to a wave of independence across the continent during the 1960s. Which option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ghana joined the United Nations in 1957 after World War II."
+        },
+        {
+          "label": "B",
+          "text": "Ghana became the first sub‑Saharan African country to gain independence in 1957, inspiring others."
+        },
+        {
+          "label": "C",
+          "text": "The passage explains Ghana's economic policies in the 1970s."
+        },
+        {
+          "label": "D",
+          "text": "The text details Ghana's colonial trade in the 19th century."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The passage’s main point is Ghana’s pioneering independence and its influence on other colonies.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "Mobile banking services such as M‑Pesa have transformed financial transactions in Kenya. By linking a simple mobile phone to a bank account, users can send money, pay bills and receive salaries without visiting a bank branch. This convenience has brought banking to millions of people in rural areas who previously had no access to formal financial institutions, greatly enhancing economic participation and reducing poverty. Which option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The text describes how mobile banking is illegal in Kenya."
+        },
+        {
+          "label": "B",
+          "text": "The passage argues that mobile phones are being replaced by landlines."
+        },
+        {
+          "label": "C",
+          "text": "Mobile banking has revolutionised financial inclusion in Kenya, allowing many without bank accounts to transact via phones."
+        },
+        {
+          "label": "D",
+          "text": "Mobile banking caused a decline in traditional banking jobs in South Africa."
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The correct summary captures the impact of mobile banking on inclusion and poverty reduction in Kenya.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "Recent studies show that the rapid loss of Arctic sea ice is not only a symptom of rising global temperatures but also a catalyst for further warming. As the reflective surface of ice diminishes, darker ocean water absorbs more solar radiation, accelerating the melt cycle. This feedback loop threatens marine ecosystems, disrupts weather patterns, and raises sea levels, endangering coastal communities worldwide. Which option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Arctic sea ice is disappearing solely because of natural climate cycles unrelated to human activity."
+        },
+        {
+          "label": "B",
+          "text": "The loss of sea ice has no impact on ocean temperature or weather patterns."
+        },
+        {
+          "label": "C",
+          "text": "Rising sea levels are caused only by melting glaciers in the Himalayas."
+        },
+        {
+          "label": "D",
+          "text": "The melting Arctic ice reduces the planet’s albedo, leading to a self‑reinforcing warming effect and global consequences."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The passage highlights how loss of ice lowers reflectivity, causing more heat absorption and worldwide effects, which is captured in the correct summary.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "Chinedu, a 42‑year‑old electronics vendor in Onitsha Main Market, has watched the naira depreciate sharply over the past eight months. The cost of imported components has risen from ₦1,200 to over ₦2,000 per unit, cutting his profit margins in half. To stay afloat, he now sources cheaper alternatives locally and has begun accepting mobile money payments to attract younger customers who prefer cash‑less transactions. Which option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chinedu adapts to a falling naira by finding cheaper supplies and using mobile payments to maintain his business."
+        },
+        {
+          "label": "B",
+          "text": "The naira’s rise has allowed Chinedu to increase prices and expand his profit margins."
+        },
+        {
+          "label": "C",
+          "text": "Chinedu stopped selling electronics altogether because of the currency’s stability."
+        },
+        {
+          "label": "D",
+          "text": "Mobile money is unpopular in Onitsha, so Chinedu’s customers prefer cash."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The summary reflects Chinedu’s response to the devaluation: sourcing locally and adopting mobile money.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Summary",
+      "stem_text": "In the poem 'If—', the poet presents a series of conditional statements that outline the virtues of self‑control, patience, and humility. He advises the reader to remain calm under pressure, to trust one’s own judgment while being open to doubt, and to treat success and failure with equal composure. By mastering these qualities, the speaker suggests that one can achieve true maturity and fulfil the potential of a responsible adult. Which option best summarises the passage?",
+      "options": [
+        {
+          "label": "A",
+          "text": "'If—' focuses on the benefits of wealth and social status above personal character."
+        },
+        {
+          "label": "B",
+          "text": "The poem advises calmness, resilience and balanced conduct as keys to mature adulthood."
+        },
+        {
+          "label": "C",
+          "text": "The poem suggests that success is guaranteed without effort."
+        },
+        {
+          "label": "D",
+          "text": "The poet encourages reckless ambition and disregard for others’ opinions."
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The correct choice captures the poem’s emphasis on self‑discipline and equilibrium as routes to maturity.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "Which word is a synonym of “diligent”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "lazy"
+        },
+        {
+          "label": "B",
+          "text": "reckless"
+        },
+        {
+          "label": "C",
+          "text": "industrious"
+        },
+        {
+          "label": "D",
+          "text": "indifferent"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Diligent describes someone who works hard and steadily; industrious conveys the same meaning.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "Choose the sentence that correctly uses the subjunctive mood.",
+      "options": [
+        {
+          "label": "A",
+          "text": "If I was you, I would study harder."
+        },
+        {
+          "label": "B",
+          "text": "She suggested that he goes home."
+        },
+        {
+          "label": "C",
+          "text": "He wishes he is on time."
+        },
+        {
+          "label": "D",
+          "text": "If he were to arrive early, we would start the meeting."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The subjunctive form ‘were’ is required after ‘if’ to express an unreal condition.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "In the sentence “The committee, which was appointed by the governor, met yesterday”, the clause “which was appointed by the governor” is a…",
+      "options": [
+        {
+          "label": "A",
+          "text": "non‑defining relative clause"
+        },
+        {
+          "label": "B",
+          "text": "noun clause"
+        },
+        {
+          "label": "C",
+          "text": "adverbial clause"
+        },
+        {
+          "label": "D",
+          "text": "defining relative clause"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The clause adds extra information about the committee and is set off by commas, making it a non‑defining relative clause.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "The ____ of the market caused prices to soar.",
+      "options": [
+        {
+          "label": "A",
+          "text": "stagnation"
+        },
+        {
+          "label": "B",
+          "text": "inflation"
+        },
+        {
+          "label": "C",
+          "text": "recession"
+        },
+        {
+          "label": "D",
+          "text": "deflation"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Inflation refers to a general rise in price levels, which explains the increase in prices.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "If Chinedu had saved ₦5,000 each month, he would have ____ enough money for the tuition.",
+      "options": [
+        {
+          "label": "A",
+          "text": "accumulate"
+        },
+        {
+          "label": "B",
+          "text": "accumulating"
+        },
+        {
+          "label": "C",
+          "text": "accumulated"
+        },
+        {
+          "label": "D",
+          "text": "accumulation"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The past perfect conditional requires the past participle ‘accumulated’.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "Which word is an antonym of “benevolent”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "malevolent"
+        },
+        {
+          "label": "B",
+          "text": "generous"
+        },
+        {
+          "label": "C",
+          "text": "kind"
+        },
+        {
+          "label": "D",
+          "text": "compassionate"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "‘Benevolent’ means kind and well‑meaning; its opposite is ‘malevolent’, meaning ill‑will or evil.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "In the sentence “Because the rains were heavy, the match was postponed”, the clause “Because the rains were heavy” is a…",
+      "options": [
+        {
+          "label": "A",
+          "text": "relative clause"
+        },
+        {
+          "label": "B",
+          "text": "adverbial clause"
+        },
+        {
+          "label": "C",
+          "text": "noun clause"
+        },
+        {
+          "label": "D",
+          "text": "conditional clause"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "It modifies the verb ‘was postponed’ by giving a reason, therefore it is an adverbial clause of cause.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "Neither the teachers nor the student ___ prepared for the exam.",
+      "options": [
+        {
+          "label": "A",
+          "text": "are"
+        },
+        {
+          "label": "B",
+          "text": "be"
+        },
+        {
+          "label": "C",
+          "text": "is"
+        },
+        {
+          "label": "D",
+          "text": "were"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "With ‘neither…nor’, the verb agrees with the subject closest to it; ‘student’ is singular, so the verb is ‘is’.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "Which word is a synonym of 'abundant'?",
+      "options": [
+        {
+          "label": "A",
+          "text": "limited"
+        },
+        {
+          "label": "B",
+          "text": "rare"
+        },
+        {
+          "label": "C",
+          "text": "scarce"
+        },
+        {
+          "label": "D",
+          "text": "plentiful"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "'Plentiful' means existing in large quantity, which is the same as 'abundant'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "Which word best matches the meaning of 'lament'?",
+      "options": [
+        {
+          "label": "A",
+          "text": "mourn"
+        },
+        {
+          "label": "B",
+          "text": "celebrate"
+        },
+        {
+          "label": "C",
+          "text": "ignore"
+        },
+        {
+          "label": "D",
+          "text": "conceal"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "'Mourn' means to feel or express sorrow, which is the sense of 'lament'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "Select the synonym of 'candid'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "deceptive"
+        },
+        {
+          "label": "B",
+          "text": "frank"
+        },
+        {
+          "label": "C",
+          "text": "silent"
+        },
+        {
+          "label": "D",
+          "text": "shy"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "'Frank' describes someone who is open and honest, just like 'candid'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "The clerk in Abuja was ____ in verifying each receipt. Which word best completes the sentence?",
+      "options": [
+        {
+          "label": "A",
+          "text": "careless"
+        },
+        {
+          "label": "B",
+          "text": "sloppy"
+        },
+        {
+          "label": "C",
+          "text": "meticulous"
+        },
+        {
+          "label": "D",
+          "text": "negligent"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "'Meticulous' means showing great attention to detail, fitting the context of careful verification.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "Which word is closest in meaning to 'obscure'?",
+      "options": [
+        {
+          "label": "A",
+          "text": "simple"
+        },
+        {
+          "label": "B",
+          "text": "obvious"
+        },
+        {
+          "label": "C",
+          "text": "bright"
+        },
+        {
+          "label": "D",
+          "text": "unclear"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "'Unclear' conveys the idea of not being easily understood, which is synonymous with 'obscure'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "Choose the synonym of 'exuberant'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "lively"
+        },
+        {
+          "label": "B",
+          "text": "sorrowful"
+        },
+        {
+          "label": "C",
+          "text": "dull"
+        },
+        {
+          "label": "D",
+          "text": "timid"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "'Lively' describes energetic and enthusiastic behaviour, matching the meaning of 'exuberant'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "The verb 'to grumble' is closest in meaning to which word?",
+      "options": [
+        {
+          "label": "A",
+          "text": "laugh"
+        },
+        {
+          "label": "B",
+          "text": "complain"
+        },
+        {
+          "label": "C",
+          "text": "celebrate"
+        },
+        {
+          "label": "D",
+          "text": "ignore"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "'Grumble' means to express dissatisfaction quietly, which is the same as to 'complain'.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "Select the synonym of 'melancholy'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "joy"
+        },
+        {
+          "label": "B",
+          "text": "excitement"
+        },
+        {
+          "label": "C",
+          "text": "sadness"
+        },
+        {
+          "label": "D",
+          "text": "anger"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "'Melancholy' refers to a deep, lingering sadness, making 'sadness' its direct synonym.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Synonyms",
+      "stem_text": "The clerk in Lagos was ____ when he double‑checked every invoice.",
+      "options": [
+        {
+          "label": "A",
+          "text": "careless"
+        },
+        {
+          "label": "B",
+          "text": "hasty"
+        },
+        {
+          "label": "C",
+          "text": "reckless"
+        },
+        {
+          "label": "D",
+          "text": "meticulous"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "'Meticulous' describes someone who pays great attention to detail, fitting the context of careful checking.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Select the antonym of \"sparse\".",
+      "options": [
+        {
+          "label": "A",
+          "text": "scattered"
+        },
+        {
+          "label": "B",
+          "text": "dense"
+        },
+        {
+          "label": "C",
+          "text": "thin"
+        },
+        {
+          "label": "D",
+          "text": "limited"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "\"Sparse\" describes something thinly distributed, whereas \"dense\" means tightly packed.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "What is the antonym of \"exuberant\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "joyous"
+        },
+        {
+          "label": "B",
+          "text": "vibrant"
+        },
+        {
+          "label": "C",
+          "text": "subdued"
+        },
+        {
+          "label": "D",
+          "text": "lively"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "\"Exuberant\" means full of lively energy; the opposite state is \"subdued\".",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Choose the word that is the opposite of \"obscure\".",
+      "options": [
+        {
+          "label": "A",
+          "text": "hidden"
+        },
+        {
+          "label": "B",
+          "text": "vague"
+        },
+        {
+          "label": "C",
+          "text": "unknown"
+        },
+        {
+          "label": "D",
+          "text": "clear"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Something that is \"obscure\" is unclear or hidden; the opposite is \"clear\".",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "If Chinedu is known for being frugal with his N5000 allowance, which word best describes the opposite of his spending habit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "lavish"
+        },
+        {
+          "label": "B",
+          "text": "economical"
+        },
+        {
+          "label": "C",
+          "text": "thrifty"
+        },
+        {
+          "label": "D",
+          "text": "parsimonious"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "A \"frugal\" person spends sparingly; the opposite behaviour is \"lavish\" spending.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Identify the antonym of \"diminish\".",
+      "options": [
+        {
+          "label": "A",
+          "text": "lessen"
+        },
+        {
+          "label": "B",
+          "text": "increase"
+        },
+        {
+          "label": "C",
+          "text": "reduce"
+        },
+        {
+          "label": "D",
+          "text": "shrink"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "To \"diminish\" is to lessen; the opposite action is to \"increase\".",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Choose the word that means the opposite of \"abundant\".",
+      "options": [
+        {
+          "label": "A",
+          "text": "scarce"
+        },
+        {
+          "label": "B",
+          "text": "numerous"
+        },
+        {
+          "label": "C",
+          "text": "ample"
+        },
+        {
+          "label": "D",
+          "text": "plentiful"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "\"Abundant\" means present in large quantities; its opposite is \"scarce\", meaning scarce or insufficient.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Select the antonym of \"lucid\".",
+      "options": [
+        {
+          "label": "A",
+          "text": "clear"
+        },
+        {
+          "label": "B",
+          "text": "coherent"
+        },
+        {
+          "label": "C",
+          "text": "confusing"
+        },
+        {
+          "label": "D",
+          "text": "transparent"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "\"Lucid\" describes something clear and easy to understand; the opposite is \"confusing\".",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Antonyms",
+      "stem_text": "Which word is opposite in meaning to \"vigilant\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "attentive"
+        },
+        {
+          "label": "B",
+          "text": "alert"
+        },
+        {
+          "label": "C",
+          "text": "watchful"
+        },
+        {
+          "label": "D",
+          "text": "careless"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "A \"vigilant\" person is watchful; the contrary quality is \"careless\".",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "The professor's lecture was so _______ that many students fell asleep.",
+      "options": [
+        {
+          "label": "A",
+          "text": "monotonous"
+        },
+        {
+          "label": "B",
+          "text": "vivid"
+        },
+        {
+          "label": "C",
+          "text": "concise"
+        },
+        {
+          "label": "D",
+          "text": "engaging"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Monotonous means dull and unvarying, which explains why students would become sleepy.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "If you _______ the deadline, you will miss the scholarship opportunity.",
+      "options": [
+        {
+          "label": "A",
+          "text": "ignore"
+        },
+        {
+          "label": "B",
+          "text": "miss"
+        },
+        {
+          "label": "C",
+          "text": "exceed"
+        },
+        {
+          "label": "D",
+          "text": "extend"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Missing the deadline means failing to meet it, which results in losing the chance.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "Obi, who had been studying for weeks, finally _______ the complex equation.",
+      "options": [
+        {
+          "label": "A",
+          "text": "ignored"
+        },
+        {
+          "label": "B",
+          "text": "misread"
+        },
+        {
+          "label": "C",
+          "text": "solved"
+        },
+        {
+          "label": "D",
+          "text": "simplified"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "After extensive study, he was able to solve the equation correctly.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "The novel's climax _______ the reader's expectations, delivering an unexpected twist.",
+      "options": [
+        {
+          "label": "A",
+          "text": "ignored"
+        },
+        {
+          "label": "B",
+          "text": "confirmed"
+        },
+        {
+          "label": "C",
+          "text": "repeated"
+        },
+        {
+          "label": "D",
+          "text": "defied"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Defied means to go against, showing the climax broke the expected pattern.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "Despite the heavy rain, the market in Lagos remained _______ with shoppers.",
+      "options": [
+        {
+          "label": "A",
+          "text": "bustling"
+        },
+        {
+          "label": "B",
+          "text": "deserted"
+        },
+        {
+          "label": "C",
+          "text": "quiet"
+        },
+        {
+          "label": "D",
+          "text": "closed"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Bustling describes a place full of activity and people, even in bad weather.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "She spoke so _______ that everyone could understand her despite the background noise.",
+      "options": [
+        {
+          "label": "A",
+          "text": "softly"
+        },
+        {
+          "label": "B",
+          "text": "clearly"
+        },
+        {
+          "label": "C",
+          "text": "loudly"
+        },
+        {
+          "label": "D",
+          "text": "hesitantly"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Clearly indicates that her speech was easy to hear and comprehend.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "If the rain continues, the cricket match in Lagos will be _________.",
+      "options": [
+        {
+          "label": "A",
+          "text": "cancelled"
+        },
+        {
+          "label": "B",
+          "text": "shortened"
+        },
+        {
+          "label": "C",
+          "text": "abandoned"
+        },
+        {
+          "label": "D",
+          "text": "postponed"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Rain typically forces the organisers to postpone the match to a later date.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "Every one of the students _______ finished his assignment.",
+      "options": [
+        {
+          "label": "A",
+          "text": "were"
+        },
+        {
+          "label": "B",
+          "text": "have"
+        },
+        {
+          "label": "C",
+          "text": "has"
+        },
+        {
+          "label": "D",
+          "text": "was"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "‘Every one’ is singular in meaning, so the singular verb ‘has’ is required.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "Obi and Chika _______ travelling to Lagos for the conference.",
+      "options": [
+        {
+          "label": "A",
+          "text": "was"
+        },
+        {
+          "label": "B",
+          "text": "is"
+        },
+        {
+          "label": "C",
+          "text": "be"
+        },
+        {
+          "label": "D",
+          "text": "are"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The compound subject ‘Obi and Chika’ is plural, therefore the plural verb ‘are’ is correct.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "The number of applicants _______ increasing each year.",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "has"
+        },
+        {
+          "label": "C",
+          "text": "were"
+        },
+        {
+          "label": "D",
+          "text": "are"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "‘Number’ is a singular noun; the verb must be singular, so ‘is’ is appropriate.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "Either the teachers or the headmaster _______ responsible for the new policy.",
+      "options": [
+        {
+          "label": "A",
+          "text": "are"
+        },
+        {
+          "label": "B",
+          "text": "is"
+        },
+        {
+          "label": "C",
+          "text": "were"
+        },
+        {
+          "label": "D",
+          "text": "be"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "When subjects are joined by 'or', the verb agrees with the nearer subject; here the nearer subject is the singular 'headmaster', so the verb is singular.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "Each of the essays submitted by the candidates _______ evaluated thoroughly.",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "were"
+        },
+        {
+          "label": "C",
+          "text": "be"
+        },
+        {
+          "label": "D",
+          "text": "are"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The word 'each' is singular, so the verb must be singular despite the plural noun that follows.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "Neither the principal nor the teachers _______ aware of the schedule change.",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "be"
+        },
+        {
+          "label": "C",
+          "text": "are"
+        },
+        {
+          "label": "D",
+          "text": "was"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "With 'nor' the verb agrees with the noun closest to it, which is the plural 'teachers', so a plural verb 'are' is used.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "Obi, along with his three cousins, _______ planning to buy a new car worth N2.5 million.",
+      "options": [
+        {
+          "label": "A",
+          "text": "were"
+        },
+        {
+          "label": "B",
+          "text": "are"
+        },
+        {
+          "label": "C",
+          "text": "be"
+        },
+        {
+          "label": "D",
+          "text": "is"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The subject is the singular name 'Obi'; the phrase 'along with his three cousins' is parenthetical and does not affect verb agreement, so the singular verb 'is' is correct.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Concord (Subject-Verb Agreement)",
+      "stem_text": "The series of lectures on African literature _______ attracting large audiences.",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "are"
+        },
+        {
+          "label": "C",
+          "text": "be"
+        },
+        {
+          "label": "D",
+          "text": "was"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The word 'series' is treated as a singular collective noun, so the verb must be singular.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "By the time the rain stopped, the children _______ (play) for an hour.",
+      "options": [
+        {
+          "label": "A",
+          "text": "played"
+        },
+        {
+          "label": "B",
+          "text": "had been playing"
+        },
+        {
+          "label": "C",
+          "text": "have been playing"
+        },
+        {
+          "label": "D",
+          "text": "were playing"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The action started before and continued up to another past point, requiring past perfect continuous.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "Which part of the sentence is grammatically incorrect? \"She will has finished her homework before dinner.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "her homework"
+        },
+        {
+          "label": "B",
+          "text": "will has"
+        },
+        {
+          "label": "C",
+          "text": "before dinner"
+        },
+        {
+          "label": "D",
+          "text": "She"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Future perfect uses \"will have\"; \"will has\" is the erroneous combination.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "By next July, the government _______ (complete) the new bridge.",
+      "options": [
+        {
+          "label": "A",
+          "text": "has completed"
+        },
+        {
+          "label": "B",
+          "text": "will be completing"
+        },
+        {
+          "label": "C",
+          "text": "will have completed"
+        },
+        {
+          "label": "D",
+          "text": "will complete"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Future perfect expresses an action that will be finished before a specified future time.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "Which sentence uses the present perfect continuous correctly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "He is studying French for three years."
+        },
+        {
+          "label": "B",
+          "text": "He studied French for three years."
+        },
+        {
+          "label": "C",
+          "text": "He has studied French for three years."
+        },
+        {
+          "label": "D",
+          "text": "He has been studying French for three years."
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Present perfect continuous links a past‑started activity to the present, requiring \"has been + -ing\".",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "If he _______ (study) harder, he would have passed the exam.",
+      "options": [
+        {
+          "label": "A",
+          "text": "had studied"
+        },
+        {
+          "label": "B",
+          "text": "studied"
+        },
+        {
+          "label": "C",
+          "text": "studies"
+        },
+        {
+          "label": "D",
+          "text": "will study"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "A past perfect verb in the if‑clause creates a third‑conditional meaning.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "Which part of the sentence is grammatically incorrect? \"If she had known about the traffic, she will leave earlier.\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "she"
+        },
+        {
+          "label": "B",
+          "text": "had known"
+        },
+        {
+          "label": "C",
+          "text": "will leave"
+        },
+        {
+          "label": "D",
+          "text": "about the traffic"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "In a third‑type conditional the result clause should use \"would have\"; \"will leave\" is incorrect.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "By the end of this year, I ___ (work) for this company for ten years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "have worked"
+        },
+        {
+          "label": "B",
+          "text": "am working"
+        },
+        {
+          "label": "C",
+          "text": "will work"
+        },
+        {
+          "label": "D",
+          "text": "will have been working"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Future perfect continuous expresses an action that will be in progress up to a future point.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "What does the idiom \"beat around the bush\" mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "to avoid addressing the main issue directly"
+        },
+        {
+          "label": "B",
+          "text": "to literally strike a shrub"
+        },
+        {
+          "label": "C",
+          "text": "to run in circles quickly"
+        },
+        {
+          "label": "D",
+          "text": "to hide something secretly"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The phrase means to speak indirectly or evade the main point.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "If something is described as \"a blessing in disguise\", it is:",
+      "options": [
+        {
+          "label": "A",
+          "text": "a curse that looks like a blessing"
+        },
+        {
+          "label": "B",
+          "text": "something that appears bad at first but turns out to be good"
+        },
+        {
+          "label": "C",
+          "text": "a hidden gift that is obvious"
+        },
+        {
+          "label": "D",
+          "text": "a secret that remains unknown"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The expression refers to an apparently negative event that later proves beneficial.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "In the sentence \"She has a heart of stone\", the figurative language suggests that she is:",
+      "options": [
+        {
+          "label": "A",
+          "text": "physically strong like a rock"
+        },
+        {
+          "label": "B",
+          "text": "very kind and compassionate"
+        },
+        {
+          "label": "C",
+          "text": "emotionally cold and unfeeling"
+        },
+        {
+          "label": "D",
+          "text": "a geologist who loves stones"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "\"Heart of stone\" is a metaphor indicating lack of feeling or compassion.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "To \"spill the beans\" means to:",
+      "options": [
+        {
+          "label": "A",
+          "text": "accidentally drop cooked beans"
+        },
+        {
+          "label": "B",
+          "text": "reveal a secret unintentionally"
+        },
+        {
+          "label": "C",
+          "text": "create a mess with food"
+        },
+        {
+          "label": "D",
+          "text": "plant beans in a garden"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The idiom refers to disclosing information that was meant to be kept confidential.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "What does the idiom \"let the cat out of the bag\" mean?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To finish a difficult task"
+        },
+        {
+          "label": "B",
+          "text": "To release a pet from a sack"
+        },
+        {
+          "label": "C",
+          "text": "To start an argument"
+        },
+        {
+          "label": "D",
+          "text": "To reveal a secret unintentionally"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The idiom means disclosing information that was meant to be kept hidden.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "In the expression \"as cool as a cucumber\", the word \"cool\" describes someone who is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Highly intelligent"
+        },
+        {
+          "label": "B",
+          "text": "Very fashionable"
+        },
+        {
+          "label": "C",
+          "text": "Calm and composed"
+        },
+        {
+          "label": "D",
+          "text": "Physically cold to the touch"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The phrase compares a person's calmness to the coolness of a cucumber.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "The sentence \"The wind whispered through the trees\" contains which figure of speech?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Metaphor"
+        },
+        {
+          "label": "B",
+          "text": "Hyperbole"
+        },
+        {
+          "label": "C",
+          "text": "Simile"
+        },
+        {
+          "label": "D",
+          "text": "Personification"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Attributing the human action of whispering to the wind is personification.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same vowel sound as the letters in capitals: bEAt",
+      "options": [
+        {
+          "label": "A",
+          "text": "seat"
+        },
+        {
+          "label": "B",
+          "text": "bait"
+        },
+        {
+          "label": "C",
+          "text": "bit"
+        },
+        {
+          "label": "D",
+          "text": "bet"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "bEAt contains the long /iː/ sound; 'seat' also has /iː/ while the others differ.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same initial consonant sound as the letter in capitals: Bone",
+      "options": [
+        {
+          "label": "A",
+          "text": "dog"
+        },
+        {
+          "label": "B",
+          "text": "boat"
+        },
+        {
+          "label": "C",
+          "text": "tone"
+        },
+        {
+          "label": "D",
+          "text": "cone"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Bone begins with the /b/ sound, and so does boat. Dog begins with /d/, tone with /t/ and cone with /k/.",
+      "written_by": "openai/gpt-oss-120b",
+      "edited_by": "claude",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same vowel sound as the letters in capitals: hOUse",
+      "options": [
+        {
+          "label": "A",
+          "text": "mouse"
+        },
+        {
+          "label": "B",
+          "text": "hush"
+        },
+        {
+          "label": "C",
+          "text": "horse"
+        },
+        {
+          "label": "D",
+          "text": "hose"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The capitalised letters OU produce the diphthong /aʊ/, the same sound found in \"mouse\".",
+      "written_by": "openai/gpt-oss-120b",
+      "edited_by": "claude",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same final consonant sound as the letters in capitals: liM",
+      "options": [
+        {
+          "label": "A",
+          "text": "run"
+        },
+        {
+          "label": "B",
+          "text": "leaf"
+        },
+        {
+          "label": "C",
+          "text": "ram"
+        },
+        {
+          "label": "D",
+          "text": "light"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The final M in \"lim\" gives the /m/ sound, the same as in \"ram\". The other words end with /n/, /f/ and /t/ respectively.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same initial vowel sound as the letters in capitals: Ape",
+      "options": [
+        {
+          "label": "A",
+          "text": "anchor"
+        },
+        {
+          "label": "B",
+          "text": "apple"
+        },
+        {
+          "label": "C",
+          "text": "eagle"
+        },
+        {
+          "label": "D",
+          "text": "age"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The capital A in \"Ape\" is pronounced /eɪ/, the same vowel sound as in \"age\". The other options start with different vowel sounds.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same initial vowel sound as the letters in capitals: EAgle",
+      "options": [
+        {
+          "label": "A",
+          "text": "eerie"
+        },
+        {
+          "label": "B",
+          "text": "eager"
+        },
+        {
+          "label": "C",
+          "text": "echo"
+        },
+        {
+          "label": "D",
+          "text": "egg"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The capital EA produces the long /iː/ sound; \"eager\" starts with that vowel, the others start with /e/ or a different glide.",
+      "written_by": "openai/gpt-oss-120b",
+      "edited_by": "claude",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the sentence, which word is stressed? She will PRESENT the report tomorrow.",
+      "options": [
+        {
+          "label": "A",
+          "text": "report"
+        },
+        {
+          "label": "B",
+          "text": "She"
+        },
+        {
+          "label": "C",
+          "text": "PRESENT"
+        },
+        {
+          "label": "D",
+          "text": "tomorrow"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The capitalised word PRESENT indicates the stress; the others are not stressed in the utterance.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "Identify the stressed syllable in the word inFORmation as indicated.",
+      "options": [
+        {
+          "label": "A",
+          "text": "IN"
+        },
+        {
+          "label": "B",
+          "text": "MA"
+        },
+        {
+          "label": "C",
+          "text": "TION"
+        },
+        {
+          "label": "D",
+          "text": "FOR"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The stress falls on the second syllable FOR; the other syllables are unstressed.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "Which intonation pattern best fits the yes‑no question: \"Are you coming to the party?\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "rising"
+        },
+        {
+          "label": "B",
+          "text": "falling"
+        },
+        {
+          "label": "C",
+          "text": "level"
+        },
+        {
+          "label": "D",
+          "text": "falling‑rising"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Yes‑no questions in English typically end with a rising intonation.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "Select the sentence that uses a falling intonation at the end to show completion.",
+      "options": [
+        {
+          "label": "A",
+          "text": "You are going?"
+        },
+        {
+          "label": "B",
+          "text": "She said she might come."
+        },
+        {
+          "label": "C",
+          "text": "He finished his work."
+        },
+        {
+          "label": "D",
+          "text": "Will you help me?"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "A statement that ends with a falling pitch, such as \"He finished his work,\" signals completion.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the phrase LAGOS is a bustling city, which word is stressed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "bustling"
+        },
+        {
+          "label": "B",
+          "text": "is"
+        },
+        {
+          "label": "C",
+          "text": "a"
+        },
+        {
+          "label": "D",
+          "text": "LAGOS"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The capitalised word LAGOS indicates the stressed element in the utterance.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "In the sentence, which word is stressed? The teacher will PRESENT the lesson at 9am.",
+      "options": [
+        {
+          "label": "A",
+          "text": "9am"
+        },
+        {
+          "label": "B",
+          "text": "PRESENT"
+        },
+        {
+          "label": "C",
+          "text": "teacher"
+        },
+        {
+          "label": "D",
+          "text": "lesson"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The capitalised word PRESENT indicates the stressed word in the spoken sentence.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "Identify the stressed syllable in the word deVELopment as indicated.",
+      "options": [
+        {
+          "label": "A",
+          "text": "VEL"
+        },
+        {
+          "label": "B",
+          "text": "de"
+        },
+        {
+          "label": "C",
+          "text": "op"
+        },
+        {
+          "label": "D",
+          "text": "ment"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The capitalised syllable VEL shows where the primary stress falls in deVELopment.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Stress and Intonation",
+      "stem_text": "Which intonation pattern best fits the yes‑no question: \"Are you coming tomorrow?\"",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rising‑then‑falling intonation"
+        },
+        {
+          "label": "B",
+          "text": "Rising intonation"
+        },
+        {
+          "label": "C",
+          "text": "Level intonation"
+        },
+        {
+          "label": "D",
+          "text": "Falling intonation"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Yes‑no questions in English typically end with a rising pitch.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which of the following words rhymes with \"light\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "late"
+        },
+        {
+          "label": "B",
+          "text": "leaf"
+        },
+        {
+          "label": "C",
+          "text": "night"
+        },
+        {
+          "label": "D",
+          "text": "laugh"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "‘Night’ shares the same final vowel and consonant sounds as ‘light’, making it a perfect rhyme. The other options have different ending sounds.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which of the following words rhymes with \"home\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "hum"
+        },
+        {
+          "label": "B",
+          "text": "honey"
+        },
+        {
+          "label": "C",
+          "text": "humor"
+        },
+        {
+          "label": "D",
+          "text": "foam"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "‘Foam’ ends with the same /oʊm/ sound as ‘home’. The distractors end with /i/, /ʌ/, and /ɜː/ respectively, so they do not rhyme.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which of the following words rhymes with \"rain\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "rope"
+        },
+        {
+          "label": "B",
+          "text": "pain"
+        },
+        {
+          "label": "C",
+          "text": "run"
+        },
+        {
+          "label": "D",
+          "text": "stone"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "\"Rain\" and \"pain\" end with the same vowel‑consonant blend /eɪn/, whereas the other options have different final sounds.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which of the following words rhymes with \"tree\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "free"
+        },
+        {
+          "label": "B",
+          "text": "sun"
+        },
+        {
+          "label": "C",
+          "text": "blue"
+        },
+        {
+          "label": "D",
+          "text": "hard"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Both \"tree\" and \"free\" finish with the /iː/ sound, while the other choices do not share this ending.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same initial consonant sound as the letters in capitals: CHair",
+      "options": [
+        {
+          "label": "A",
+          "text": "church"
+        },
+        {
+          "label": "B",
+          "text": "car"
+        },
+        {
+          "label": "C",
+          "text": "shout"
+        },
+        {
+          "label": "D",
+          "text": "cane"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The capitalised letters CH give the /tʃ/ sound, which is the initial sound in \"church\".",
+      "written_by": "openai/gpt-oss-120b",
+      "edited_by": "claude",
+      "verified": true
+    },
+    {
+      "topic": "Lexis and Structure",
+      "stem_text": "Choose the word that best completes the sentence: “The novel’s plot was so ____ that readers could not predict the ending.”",
+      "options": [
+        {
+          "label": "A",
+          "text": "obvious"
+        },
+        {
+          "label": "B",
+          "text": "simplistic"
+        },
+        {
+          "label": "C",
+          "text": "intricate"
+        },
+        {
+          "label": "D",
+          "text": "tedious"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "‘Intricate’ means complex and detailed, fitting the idea of an unpredictable plot, whereas the other options imply simplicity or dullness.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sentence Completion",
+      "stem_text": "The scientist's explanation was so __________ that even the lay audience could grasp the complex theory.",
+      "options": [
+        {
+          "label": "A",
+          "text": "verbose"
+        },
+        {
+          "label": "B",
+          "text": "obscure"
+        },
+        {
+          "label": "C",
+          "text": "tedious"
+        },
+        {
+          "label": "D",
+          "text": "lucid"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "'Lucid' means clear and easy to understand, fitting the context of making a complex theory accessible.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Tenses",
+      "stem_text": "When the train finally arrived, the passengers _______ (wait) for more than an hour.",
+      "options": [
+        {
+          "label": "A",
+          "text": "have waited"
+        },
+        {
+          "label": "B",
+          "text": "had been waiting"
+        },
+        {
+          "label": "C",
+          "text": "were waiting"
+        },
+        {
+          "label": "D",
+          "text": "will have waited"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The action started before and continued up to the past moment when the train arrived, so the past perfect continuous (had been waiting) is required.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Idioms and Figurative Expressions",
+      "stem_text": "The sentence “The classroom was a zoo” is an example of which figure of speech?",
+      "options": [
+        {
+          "label": "A",
+          "text": "personification"
+        },
+        {
+          "label": "B",
+          "text": "hyperbole"
+        },
+        {
+          "label": "C",
+          "text": "metaphor"
+        },
+        {
+          "label": "D",
+          "text": "simile"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "A metaphor directly compares two unlike things without using ‘like’ or ‘as’, as in calling a noisy classroom a zoo.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Vowels and Consonants",
+      "stem_text": "Choose the word that has the same vowel sound as the letters in capitals: rEAd (present tense)",
+      "options": [
+        {
+          "label": "A",
+          "text": "raid"
+        },
+        {
+          "label": "B",
+          "text": "road"
+        },
+        {
+          "label": "C",
+          "text": "rid"
+        },
+        {
+          "label": "D",
+          "text": "seed"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "EA in read (present tense) is the long vowel /iː/, the same sound as in seed. Raid has /eɪ/, road has /əʊ/ and rid has /ɪ/.",
+      "written_by": "openai/gpt-oss-120b",
+      "edited_by": "claude",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which of the following words rhymes with \"stone\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "tone"
+        },
+        {
+          "label": "B",
+          "text": "torn"
+        },
+        {
+          "label": "C",
+          "text": "sand"
+        },
+        {
+          "label": "D",
+          "text": "sun"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "\"Stone\" and \"tone\" share the same final sound /əʊn/, making them perfect rhymes.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which of the following words rhymes with \"bright\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "bread"
+        },
+        {
+          "label": "B",
+          "text": "flight"
+        },
+        {
+          "label": "C",
+          "text": "bought"
+        },
+        {
+          "label": "D",
+          "text": "frank"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The ending \"-ight\" in \"bright\" and \"flight\" is identical, so they rhyme.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which of the following words rhymes with \"sea\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "saw"
+        },
+        {
+          "label": "B",
+          "text": "pie"
+        },
+        {
+          "label": "C",
+          "text": "key"
+        },
+        {
+          "label": "D",
+          "text": "sun"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Both \"sea\" and \"key\" end with the long‑e sound /iː\".",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Rhymes",
+      "stem_text": "Which of the following words rhymes with \"foam\"?",
+      "options": [
+        {
+          "label": "A",
+          "text": "home"
+        },
+        {
+          "label": "B",
+          "text": "hum"
+        },
+        {
+          "label": "C",
+          "text": "horm"
+        },
+        {
+          "label": "D",
+          "text": "harm"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "\"Foam\" and \"home\" both end with the \"‑ome\" sound /əʊm\".",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    }
+  ]
+}

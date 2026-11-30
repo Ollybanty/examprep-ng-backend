@@ -141,7 +141,7 @@ Every file you need to fill in already exists. It has a `// to be handled by:` l
 ## Team rules
 
 1. **One feature per branch**, from the latest `dev`: e.g. `feat/auth-register`, `feat/question-crud`. Open a PR into `dev`.
-2. **Only Oladele merges.** When your PR is ready, ask Oladele to review it. Never merge your own PR or anyone else's, and never push straight to `dev` or `main`.
+2. **Only Oladele merges.** When your PR is ready, ask Oladele to review it. Never merge your own PR or anyone else's, and never push straight to `dev` or `main`. This is here so as to ensure that we review everything properly before merging.
 3. **Fill in the owner line** at the top of the file: `// to be handled by: <your name>`.
 4. **Delete `return notImplemented(res);`** when you build an endpoint.
 5. **Responses:** success is `{ data }` (plus `message` when useful, and `pagination` for lists). Errors: `throw new AppError(status, 'CODE', 'Message')`; the error handler formats it. No try/catch needed (Express 5).
@@ -150,5 +150,5 @@ Every file you need to fill in already exists. It has a `// to be handled by:` l
 8. **Never send `correct_option` or `explanation_text` to a student** before the right moment (practice: after answering; CBT: after submitting).
 9. **Owners only:** a student can only read their own sessions; a teacher only their own classes. Return 404 (not 403) for someone else's record.
 10. **Document every endpoint you build** in `docs/openapi.yaml`, in the same PR. Copy the shape of a Block 1 endpoint. Check it at `/api/docs`.
-11. **Format before you push:** `npm run format`.
-12. **Never commit `.env`.**
+11. **Format before you push:** `npm run format`. **Very important**
+12. **Never commit `.env`. else I will bite you oooo**

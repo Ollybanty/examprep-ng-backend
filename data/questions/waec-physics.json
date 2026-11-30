@@ -1,0 +1,2607 @@
+{
+  "exam": "WAEC",
+  "subject": "physics",
+  "checked_by": "openai/gpt-oss-20b",
+  "questions": [
+    {
+      "topic": "Measurements and Units",
+      "stem_text": "Which of the following is the SI base unit for mass?",
+      "options": [
+        {
+          "label": "A",
+          "text": "kilogram (kg)"
+        },
+        {
+          "label": "B",
+          "text": "gram (g)"
+        },
+        {
+          "label": "C",
+          "text": "newton (N)"
+        },
+        {
+          "label": "D",
+          "text": "pascal (Pa)"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The SI base unit for mass is the kilogram, symbol kg. Gram, newton and pascal are derived or other units.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Measurements and Units",
+      "stem_text": "The period of a simple pendulum of length 0.5 m is measured as 1.42 s. What is the acceleration due to gravity g (to two decimal places) in m/s²?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9.60"
+        },
+        {
+          "label": "B",
+          "text": "9.79"
+        },
+        {
+          "label": "C",
+          "text": "9.81"
+        },
+        {
+          "label": "D",
+          "text": "10.00"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Using T=2π√(L/g) ⇒ g=4π²L/T² = (4×π²×0.5)/(1.42)² ≈ 9.79 m/s².",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Measurements and Units",
+      "stem_text": "A rectangular metal plate has length 12.3 cm (±0.1 cm) and width 8.0 cm (±0.1 cm). What is the maximum possible percentage error in the calculated area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.0%"
+        },
+        {
+          "label": "B",
+          "text": "4.2%"
+        },
+        {
+          "label": "C",
+          "text": "2.1%"
+        },
+        {
+          "label": "D",
+          "text": "1.6%"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Maximum relative error = ΔL/L + ΔW/W = 0.1/12.3 + 0.1/8.0 ≈ 0.0206 = 2.06%, rounded to 2.1%.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Measurements and Units",
+      "stem_text": "If a student in Lagos buys a digital stopwatch for ₦2 500 and it is calibrated to have an accuracy of ±0.02 s, what is the relative error in timing a 5.00 s interval?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.8%"
+        },
+        {
+          "label": "B",
+          "text": "2%"
+        },
+        {
+          "label": "C",
+          "text": "0.2%"
+        },
+        {
+          "label": "D",
+          "text": "0.4%"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Relative error = (absolute error)/(measured value) = 0.02/5.00 = 0.004 = 0.4%.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Measurements and Units",
+      "stem_text": "How many joules of energy are equivalent to 2500 nutritional calories?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.05×10⁷ J"
+        },
+        {
+          "label": "B",
+          "text": "2.5×10⁷ J"
+        },
+        {
+          "label": "C",
+          "text": "6.5×10⁶ J"
+        },
+        {
+          "label": "D",
+          "text": "1.25×10⁶ J"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "1 Cal = 4184 J, so 2500 Cal = 2500×4184 ≈ 1.046×10⁷ J, rounded to 1.05×10⁷ J.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Measurements and Units",
+      "stem_text": "A voltage is measured as 12.345 V using a digital meter. To how many significant figures should the result be reported?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6"
+        },
+        {
+          "label": "B",
+          "text": "5"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "All non‑zero digits and any trailing zeros after a decimal are significant, giving five significant figures.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Measurements and Units",
+      "stem_text": "A power rating of 5 kW is to be expressed in joules per second in scientific notation with three significant figures. What is the correct representation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5×10³ J"
+        },
+        {
+          "label": "B",
+          "text": "5.0×10³ J s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "5.00×10⁴ J s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "5.00×10³ J s⁻¹"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "1 kW equals 10³ J s⁻¹, so 5 kW = 5×10³ J s⁻¹; three significant figures give 5.00×10³ J s⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Motion",
+      "stem_text": "A cyclist travels at a constant speed of 12 m s⁻¹ for 5 minutes. What distance does she cover?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 400 m"
+        },
+        {
+          "label": "B",
+          "text": "300 m"
+        },
+        {
+          "label": "C",
+          "text": "3 600 m"
+        },
+        {
+          "label": "D",
+          "text": "720 m"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Distance = speed × time = 12 m s⁻¹ × (5 min × 60 s min⁻¹) = 12 × 300 = 3 600 m.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Motion",
+      "stem_text": "A ball is thrown vertically upwards with an initial speed of 20 m s⁻¹. Ignoring air resistance, what is its speed after 1.5 s? (Take g = 10 m s⁻² downwards)",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 m s⁻¹ upwards"
+        },
+        {
+          "label": "B",
+          "text": "35 m s⁻¹ upwards"
+        },
+        {
+          "label": "C",
+          "text": "15 m s⁻¹ downwards"
+        },
+        {
+          "label": "D",
+          "text": "5 m s⁻¹ downwards"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "v = u – g t = 20 – 10×1.5 = 20 – 15 = 5 m s⁻¹ upward.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Motion",
+      "stem_text": "A projectile is launched horizontally from a 45 m high cliff with a speed of 30 m s⁻¹. How far from the base of the cliff does it land? (Take g = 10 m s⁻²)",
+      "options": [
+        {
+          "label": "A",
+          "text": "75 m"
+        },
+        {
+          "label": "B",
+          "text": "90 m"
+        },
+        {
+          "label": "C",
+          "text": "135 m"
+        },
+        {
+          "label": "D",
+          "text": "120 m"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Time to fall: t = √(2h/g) = √(2×45/10)=√9=3 s. Horizontal distance = speed × time = 30×3 = 90 m.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Motion",
+      "stem_text": "A boat can row at 5 m s⁻¹ in still water. It wants to cross a 200 m wide river flowing at 3 m s⁻¹. If the boat heads directly across, what is the resultant speed of the boat relative to the ground?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8 m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "3 m s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "√34 m s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "5 m s⁻¹"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Resultant speed = √(5² + 3²) = √(25+9) = √34 m s⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Motion",
+      "stem_text": "A car of mass 1 200 kg moves round a circular track of radius 50 m at a constant speed of 20 m s⁻¹. What is the magnitude of the centripetal force acting on it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 800 N"
+        },
+        {
+          "label": "B",
+          "text": "12 000 N"
+        },
+        {
+          "label": "C",
+          "text": "480 N"
+        },
+        {
+          "label": "D",
+          "text": "9 600 N"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "F = mv²/r = 1 200×20²/50 = 1 200×400/50 = 480 000/50 = 9 600 N.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Motion",
+      "stem_text": "A runner starts from rest and accelerates uniformly at 2 m s⁻² for 8 s. How far does she travel during this time?",
+      "options": [
+        {
+          "label": "A",
+          "text": "64 m"
+        },
+        {
+          "label": "B",
+          "text": "80 m"
+        },
+        {
+          "label": "C",
+          "text": "96 m"
+        },
+        {
+          "label": "D",
+          "text": "32 m"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Using s = ½ a t² = ½×2×8² = ½×2×64 = 64 m.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Motion",
+      "stem_text": "Car A moves east at 30 m s⁻¹ while Car B moves west at 20 m s⁻¹ on the same straight road. What is the speed of Car A relative to Car B?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30 m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "50 m s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "10 m s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "70 m s⁻¹"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "When the cars travel in opposite directions, relative speed = 30 + 20 = 50 m s⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Newton's Laws of Motion",
+      "stem_text": "A 2 000 kg truck moving at 20 m s⁻¹ suddenly brakes to a stop. The load of sand, initially at rest relative to the truck, continues to move forward. Which of Newton's laws explains the sand's motion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Law of universal gravitation"
+        },
+        {
+          "label": "B",
+          "text": "Newton's second law of motion"
+        },
+        {
+          "label": "C",
+          "text": "Newton's first law of motion"
+        },
+        {
+          "label": "D",
+          "text": "Newton's third law of motion"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The sand tends to remain in its state of uniform motion until acted on by an external force, which is the statement of the first law (law of inertia).",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Newton's Laws of Motion",
+      "stem_text": "A horizontal force of 45 N is applied to a 9 kg crate on a smooth floor. What is the acceleration of the crate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 m s⁻²"
+        },
+        {
+          "label": "B",
+          "text": "6 m s⁻²"
+        },
+        {
+          "label": "C",
+          "text": "0.2 m s⁻²"
+        },
+        {
+          "label": "D",
+          "text": "5 m s⁻²"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Using Newton's second law, a = F/m = 45 N ÷ 9 kg = 5 m s⁻².",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Newton's Laws of Motion",
+      "stem_text": "While standing on a smooth floor, a person pushes a stationary wall with a force of 30 N. According to Newton's third law, the wall exerts on the person a force that is:",
+      "options": [
+        {
+          "label": "A",
+          "text": "equal in magnitude and opposite in direction"
+        },
+        {
+          "label": "B",
+          "text": "in the same direction as the push"
+        },
+        {
+          "label": "C",
+          "text": "zero, because the wall does not move"
+        },
+        {
+          "label": "D",
+          "text": "greater in magnitude than 30 N"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Every action has an equal and opposite reaction; the wall pushes back with 30 N opposite to the applied force.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Newton's Laws of Motion",
+      "stem_text": "In a school experiment in Abuja, a 4 kg block slides down a frictionless incline that makes an angle of 30° with the horizontal. What is the acceleration of the block down the plane? (Take g = 10 m s⁻²)",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 m s⁻²"
+        },
+        {
+          "label": "B",
+          "text": "5 m s⁻²"
+        },
+        {
+          "label": "C",
+          "text": "8.66 m s⁻²"
+        },
+        {
+          "label": "D",
+          "text": "2.5 m s⁻²"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The component of gravity along the plane is g sin30° = 10 × 0.5 = 5 m s⁻², which equals the block's acceleration on a frictionless incline.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Newton's Laws of Motion",
+      "stem_text": "A 12 kg crate is pulled horizontally by a rope with a tension of 48 N. Assuming negligible friction, what is the acceleration of the crate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "6 m s⁻²"
+        },
+        {
+          "label": "C",
+          "text": "4 m s⁻²"
+        },
+        {
+          "label": "D",
+          "text": "12 m s⁻²"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Net force equals the tension (48 N). Using a = F/m gives a = 48 N ÷ 12 kg = 4 m s⁻².",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Newton's Laws of Motion",
+      "stem_text": "A 0.5 kg ball attached to a string is swung in a horizontal circle of radius 0.8 m at a constant speed of 4 m s⁻¹. What is the magnitude of the net (centripetal) force acting on the ball?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 N"
+        },
+        {
+          "label": "B",
+          "text": "5 N"
+        },
+        {
+          "label": "C",
+          "text": "8 N"
+        },
+        {
+          "label": "D",
+          "text": "10 N"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Centripetal force is F = m v²/r = 0.5 × (4)² ÷ 0.8 = 0.5 × 16 ÷ 0.8 = 10 N.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Newton's Laws of Motion",
+      "stem_text": "A 1500 kg car is acted on by a forward engine force of 3000 N and a resistive force of 800 N. What is the car's acceleration?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.5 m s⁻²"
+        },
+        {
+          "label": "B",
+          "text": "1.2 m s⁻²"
+        },
+        {
+          "label": "C",
+          "text": "2.0 m s⁻²"
+        },
+        {
+          "label": "D",
+          "text": "0.93 m s⁻²"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The net force is 3000 N‑800 N = 2200 N. Acceleration = net force ÷ mass = 2200 N ÷ 1500 kg ≈ 1.5 m s⁻².",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Work, Energy and Power",
+      "stem_text": "A constant horizontal force of 15 N moves a crate through a displacement of 4 m on a frictionless floor. What is the work done by the force?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30 J"
+        },
+        {
+          "label": "B",
+          "text": "60 J"
+        },
+        {
+          "label": "C",
+          "text": "0 J"
+        },
+        {
+          "label": "D",
+          "text": "45 J"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Work = force × displacement = 15 N × 4 m = 60 J.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Work, Energy and Power",
+      "stem_text": "A motor lifts a 500‑kg load vertically at constant speed to a height of 10 m in 20 s. What is the mechanical power output of the motor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.2 kW"
+        },
+        {
+          "label": "B",
+          "text": "3.9 kW"
+        },
+        {
+          "label": "C",
+          "text": "2.45 kW"
+        },
+        {
+          "label": "D",
+          "text": "490 W"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Work = mgh = 500×9.8×10 = 49 000 J. Power = work/time = 49 000 J ÷ 20 s = 2 450 W = 2.45 kW.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Work, Energy and Power",
+      "stem_text": "A ball of mass 0.2 kg is thrown vertically upward with a speed of 12 m s⁻¹. What is its kinetic energy at launch?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 J"
+        },
+        {
+          "label": "B",
+          "text": "28.8 J"
+        },
+        {
+          "label": "C",
+          "text": "7.2 J"
+        },
+        {
+          "label": "D",
+          "text": "14.4 J"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Kinetic energy = ½mv² = 0.5×0.2×12² = 0.1×144 = 14.4 J.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Work, Energy and Power",
+      "stem_text": "A 1500‑kg car slows from 20 m s⁻¹ to rest while the brakes act over a distance of 40 m. What is the average braking force?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7.5×10³ N"
+        },
+        {
+          "label": "B",
+          "text": "3.0×10³ N"
+        },
+        {
+          "label": "C",
+          "text": "0 N"
+        },
+        {
+          "label": "D",
+          "text": "1.5×10⁴ N"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Change in kinetic energy = –½mv² = –0.5×1500×20² = –300 000 J. Force = ΔE/d = 300 000 J ÷ 40 m = 7 500 N.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Work, Energy and Power",
+      "stem_text": "At the University of Ibadan, a student lifts a 12‑kg textbook from the floor to a shelf 1.5 m high in 2 s. What is the average power output?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.58 W"
+        },
+        {
+          "label": "B",
+          "text": "88 W"
+        },
+        {
+          "label": "C",
+          "text": "176 W"
+        },
+        {
+          "label": "D",
+          "text": "44 W"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Work = mgh = 12×9.8×1.5 = 176.4 J. Power = work/time = 176.4 J ÷ 2 s ≈ 88 W.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Work, Energy and Power",
+      "stem_text": "Which statement correctly describes the relationship between power, work and time?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Power equals work multiplied by time."
+        },
+        {
+          "label": "B",
+          "text": "Power is independent of work."
+        },
+        {
+          "label": "C",
+          "text": "Power is the work done per unit time."
+        },
+        {
+          "label": "D",
+          "text": "Power is the time taken to do a given work."
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "By definition, power = work ÷ time, i.e., the rate at which work is done.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Work, Energy and Power",
+      "stem_text": "A 10‑kg crate is pulled across a horizontal floor by a constant force of 25 N that acts at 30° above the horizontal. The coefficient of kinetic friction between the crate and the floor is 0.20. If the crate moves 6 m, what is the net work done on the crate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0 J"
+        },
+        {
+          "label": "B",
+          "text": "102 J"
+        },
+        {
+          "label": "C",
+          "text": "130 J"
+        },
+        {
+          "label": "D",
+          "text": "27 J"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Horizontal component of the pull is 25 cos30°≈21.65 N, giving work ≈21.65×6≈130 J. The normal force is reduced by the vertical component (12.5 N), so N≈85.5 N and friction ≈0.20×85.5≈17.1 N, doing –17.1×6≈‑103 J. Net work ≈130‑103≈27 J.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Equilibrium of Forces",
+      "stem_text": "A body is acted upon by two forces: 10 N due east and 6 N due north. To keep the body in static equilibrium, what must be the magnitude and direction of the third force?",
+      "options": [
+        {
+          "label": "A",
+          "text": "≈11.7 N, 31° south of west"
+        },
+        {
+          "label": "B",
+          "text": "≈11.7 N, 31° north of east"
+        },
+        {
+          "label": "C",
+          "text": "≈8.0 N, 45° south of west"
+        },
+        {
+          "label": "D",
+          "text": "≈13.0 N, 30° south of west"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The third force must cancel the vector sum of the first two; its magnitude is √(10²+6²)≈11.7 N and it points opposite to the resultant, i.e. 31° south of west.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Equilibrium of Forces",
+      "stem_text": "A uniform rod 2 m long is hinged at its left end. A weight of 20 N hangs from the free right end. A horizontal force of 50 N is applied at the hinge to keep the rod in equilibrium. What is the magnitude of the vertical reaction at the hinge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 N"
+        },
+        {
+          "label": "B",
+          "text": "20 N"
+        },
+        {
+          "label": "C",
+          "text": "30 N"
+        },
+        {
+          "label": "D",
+          "text": "0 N"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "The vertical reaction must balance the downward weight of 20 N; the horizontal force does not affect the vertical equilibrium.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Equilibrium of Forces",
+      "stem_text": "Four coplanar forces act on a particle: 8 N east, 8 N west, 6 N north and an unknown force. What must be the magnitude and direction of the unknown force for the particle to be in equilibrium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6 N north"
+        },
+        {
+          "label": "B",
+          "text": "8 N south"
+        },
+        {
+          "label": "C",
+          "text": "6 N south"
+        },
+        {
+          "label": "D",
+          "text": "10 N south"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The east and west forces cancel, leaving a net 6 N north; the unknown must be equal and opposite, i.e. 6 N south.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Equilibrium of Forces",
+      "stem_text": "A truck of mass 1500 kg is parked on a 10° slope in Lagos. The coefficient of static friction between the tyres and road is 0.3. What minimum brake force up the slope is required to keep the truck from sliding?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.0 ×10³ N"
+        },
+        {
+          "label": "B",
+          "text": "5.0 ×10³ N"
+        },
+        {
+          "label": "C",
+          "text": "2.6 ×10³ N"
+        },
+        {
+          "label": "D",
+          "text": "0 N (friction alone holds the truck)"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The uphill frictional force μmg cosθ ≈ 4340 N exceeds the downhill component mg sinθ ≈ 2550 N, so no additional brake force is needed.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Equilibrium of Forces",
+      "stem_text": "A force of 20 N acts on a block at 30° above the horizontal. To keep the block in equilibrium, a second force of 20 N must act at what angle relative to the horizontal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30° below the horizontal"
+        },
+        {
+          "label": "B",
+          "text": "30° above the horizontal"
+        },
+        {
+          "label": "C",
+          "text": "60° below the horizontal"
+        },
+        {
+          "label": "D",
+          "text": "45° below the horizontal"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "For equilibrium the horizontal and vertical components of the two equal‑magnitude forces must cancel, giving the second force the same angle below the horizontal as the first is above it.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Equilibrium of Forces",
+      "stem_text": "A sign of mass 25 kg is suspended by two cables that make angles of 20° and 30° with the vertical. What is the tension in the cable that makes 20° with the vertical?",
+      "options": [
+        {
+          "label": "A",
+          "text": "≈200 N"
+        },
+        {
+          "label": "B",
+          "text": "≈160 N"
+        },
+        {
+          "label": "C",
+          "text": "≈120 N"
+        },
+        {
+          "label": "D",
+          "text": "≈100 N"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Using ΣF_y: T1 cos20°+T2 cos30°=mg and ΣF_x: T1 sin20°=T2 sin30°, solving gives T1≈160 N.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Simple Harmonic Motion",
+      "stem_text": "A mass of 0.25 kg is attached to a vertical spring of force constant 100 N m⁻¹ and set into simple harmonic motion. What is the period of oscillation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.20 s"
+        },
+        {
+          "label": "B",
+          "text": "0.50 s"
+        },
+        {
+          "label": "C",
+          "text": "0.31 s"
+        },
+        {
+          "label": "D",
+          "text": "0.78 s"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "T=2π√(m/k)=2π√(0.25/100)=2π√0.0025=2π·0.05≈0.314 s, i.e. 0.31 s.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Simple Harmonic Motion",
+      "stem_text": "A simple pendulum of length 0.8 m swings with small amplitude. Take g=9.8 m s⁻². What is its period (to two decimal places)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.50 s"
+        },
+        {
+          "label": "B",
+          "text": "0.90 s"
+        },
+        {
+          "label": "C",
+          "text": "1.00 s"
+        },
+        {
+          "label": "D",
+          "text": "1.80 s"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "T=2π√(L/g)=2π√(0.8/9.8)=2π·0.2858≈1.795 s≈1.80 s.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Simple Harmonic Motion",
+      "stem_text": "In simple harmonic motion, which statement is true at the extreme position?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All the mechanical energy is stored as elastic potential energy."
+        },
+        {
+          "label": "B",
+          "text": "Kinetic energy is maximum and potential energy is zero."
+        },
+        {
+          "label": "C",
+          "text": "Both kinetic and potential energies are equal."
+        },
+        {
+          "label": "D",
+          "text": "Total energy is zero."
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "At the extreme displacement the velocity is zero, so kinetic energy is zero and the total energy equals the elastic potential energy ½kA².",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Simple Harmonic Motion",
+      "stem_text": "A damped oscillator is under‑damped if its damping coefficient γ satisfies which condition relative to its natural angular frequency ω₀?",
+      "options": [
+        {
+          "label": "A",
+          "text": "γ = ω₀"
+        },
+        {
+          "label": "B",
+          "text": "γ < ω₀"
+        },
+        {
+          "label": "C",
+          "text": "γ = 0"
+        },
+        {
+          "label": "D",
+          "text": "γ > ω₀"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Under‑damping occurs when the damping is weak, i.e. γ is less than the undamped angular frequency ω₀, giving oscillatory motion.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Simple Harmonic Motion",
+      "stem_text": "A block of mass 0.5 kg is attached to a spring with k=200 N m⁻¹. It is pulled 5 cm from equilibrium and released. What is its maximum speed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.5 m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "2.0 m s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "1.0 m s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "0.2 m s⁻¹"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Using energy conservation, ½kA²=½mv² ⇒ v=A√(k/m)=0.05·√(200/0.5)=0.05·20=1.0 m s⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Simple Harmonic Motion",
+      "stem_text": "In Lagos, a student measures the period of a simple pendulum of length 1.2 m to be 2.2 s. Using g=4π²L/T², what is the value of g (to one decimal place) in m s⁻²?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8.2 m s⁻²"
+        },
+        {
+          "label": "B",
+          "text": "9.0 m s⁻²"
+        },
+        {
+          "label": "C",
+          "text": "10.5 m s⁻²"
+        },
+        {
+          "label": "D",
+          "text": "9.8 m s⁻²"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "g=4π²·1.2/(2.2)²=39.478·1.2/4.84≈47.37/4.84≈9.78≈9.8 m s⁻².",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Pressure",
+      "stem_text": "A force of 150 N is applied uniformly on a circular piston of radius 0.05 m. What pressure is exerted on the piston?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.9×10⁴ Pa"
+        },
+        {
+          "label": "B",
+          "text": "3.0×10³ Pa"
+        },
+        {
+          "label": "C",
+          "text": "7.5×10⁴ Pa"
+        },
+        {
+          "label": "D",
+          "text": "2.1×10⁵ Pa"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Area = πr² = 3.1416×0.0025 ≈ 0.00785 m². Pressure = Force/Area = 150/0.00785 ≈ 1.91×10⁴ Pa, rounded to 1.9×10⁴ Pa.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Pressure",
+      "stem_text": "A water tank is 5 m deep. What is the gauge pressure at the bottom of the tank? (Take ρwater = 1000 kg m⁻³, g = 9.8 m s⁻²)",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.3×10⁴ Pa"
+        },
+        {
+          "label": "B",
+          "text": "4.9×10⁴ Pa"
+        },
+        {
+          "label": "C",
+          "text": "1.0×10⁵ Pa"
+        },
+        {
+          "label": "D",
+          "text": "9.8×10³ Pa"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Gauge pressure = ρgh = 1000×9.8×5 = 49 000 Pa = 4.9×10⁴ Pa.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Pressure",
+      "stem_text": "In a hydraulic press, a small piston of area 2 cm² is linked to a large piston of area 200 cm². A force of 10 N is applied on the small piston. What force is exerted by the large piston?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20 N"
+        },
+        {
+          "label": "B",
+          "text": "500 N"
+        },
+        {
+          "label": "C",
+          "text": "1000 N"
+        },
+        {
+          "label": "D",
+          "text": "200 N"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Pressure on small piston = 10 N/2 cm² = 5 N cm⁻². Same pressure acts on large piston, so force = 5 N cm⁻² × 200 cm² = 1000 N.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Pressure",
+      "stem_text": "Atmospheric pressure at sea level is about 101 kPa. If a sealed container shows a gauge pressure of 250 kPa, what is its absolute pressure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "101 kPa"
+        },
+        {
+          "label": "B",
+          "text": "250 kPa"
+        },
+        {
+          "label": "C",
+          "text": "150 kPa"
+        },
+        {
+          "label": "D",
+          "text": "351 kPa"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Absolute pressure = atmospheric pressure + gauge pressure = 101 kPa + 250 kPa = 351 kPa.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Pressure",
+      "stem_text": "Oil of density 800 kg m⁻³ fills a tank. What is the increase in pressure at a depth of 12 m compared with the surface? (Take g = 9.8 m s⁻²)",
+      "options": [
+        {
+          "label": "A",
+          "text": "9.4×10⁴ Pa"
+        },
+        {
+          "label": "B",
+          "text": "1.2×10⁵ Pa"
+        },
+        {
+          "label": "C",
+          "text": "5.9×10³ Pa"
+        },
+        {
+          "label": "D",
+          "text": "7.8×10⁴ Pa"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "ΔP = ρgh = 800×9.8×12 = 94 080 Pa ≈ 9.4×10⁴ Pa.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Pressure",
+      "stem_text": "A water tank in Lagos supplies water at an absolute pressure of 2.5×10⁵ Pa at the outlet. If the tank is open to the atmosphere (101 kPa), what is the gauge pressure of the water at the outlet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.5×10⁵ Pa"
+        },
+        {
+          "label": "B",
+          "text": "1.5×10⁵ Pa"
+        },
+        {
+          "label": "C",
+          "text": "2.5×10⁵ Pa"
+        },
+        {
+          "label": "D",
+          "text": "1.0×10⁵ Pa"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Gauge pressure = absolute pressure – atmospheric pressure = 2.5×10⁵ Pa – 1.01×10⁵ Pa ≈ 1.49×10⁵ Pa, rounded to 1.5×10⁵ Pa.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Heat and Temperature",
+      "stem_text": "A 200 g sample of water at 80 °C is mixed with 300 g of water at 20 °C in an insulated container. What is the final temperature of the mixture?",
+      "options": [
+        {
+          "label": "A",
+          "text": "40 °C"
+        },
+        {
+          "label": "B",
+          "text": "48 °C"
+        },
+        {
+          "label": "C",
+          "text": "44 °C"
+        },
+        {
+          "label": "D",
+          "text": "52 °C"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Heat lost by the hot water equals heat gained by the cold water: (200×80)+(300×20)= (200+300)Tf, giving Tf=44 °C.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Heat and Temperature",
+      "stem_text": "A steel rod 2.00 m long at 20 °C has a linear expansion coefficient of 12×10⁻⁶ °C⁻¹. What is its length at 100 °C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.998 m"
+        },
+        {
+          "label": "B",
+          "text": "2.0096 m"
+        },
+        {
+          "label": "C",
+          "text": "2.015 m"
+        },
+        {
+          "label": "D",
+          "text": "2.002 m"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "ΔL = αL₀ΔT = 12×10⁻⁶×2.00×80 = 0.00192 m, so L = 2.00+0.00192 ≈ 2.002 m.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Heat and Temperature",
+      "stem_text": "A substance has a specific heat capacity of 0.5 cal g⁻¹ °C⁻¹. How much heat is needed to raise the temperature of 50 g of it from 30 °C to 70 °C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1000 cal"
+        },
+        {
+          "label": "B",
+          "text": "2000 cal"
+        },
+        {
+          "label": "C",
+          "text": "1500 cal"
+        },
+        {
+          "label": "D",
+          "text": "500 cal"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Q = mcΔT = 50 g × 0.5 cal g⁻¹ °C⁻¹ × (70‑30) °C = 1000 cal.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Heat and Temperature",
+      "stem_text": "A Lagos household uses a 1.5 kW electric heater for 3 hours each day. Approximately how many kilowatt‑hours does it consume in a 30‑day month?",
+      "options": [
+        {
+          "label": "A",
+          "text": "150 kWh"
+        },
+        {
+          "label": "B",
+          "text": "135 kWh"
+        },
+        {
+          "label": "C",
+          "text": "90 kWh"
+        },
+        {
+          "label": "D",
+          "text": "180 kWh"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Energy per day = 1.5 kW × 3 h = 4.5 kWh; over 30 days = 4.5 kWh × 30 = 135 kWh.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Heat and Temperature",
+      "stem_text": "Which statement about radiant heat transfer is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It requires a material medium to propagate"
+        },
+        {
+          "label": "B",
+          "text": "It only occurs at temperatures above 1000 °C"
+        },
+        {
+          "label": "C",
+          "text": "It can occur in vacuum"
+        },
+        {
+          "label": "D",
+          "text": "It is the slowest mode of heat transfer"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Radiation involves emission of electromagnetic waves and does not need a material medium, so it can take place in vacuum.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Heat and Temperature",
+      "stem_text": "The amount of heat required to convert 1 g of a solid into liquid at its melting point, without change of temperature, is called:",
+      "options": [
+        {
+          "label": "A",
+          "text": "specific heat capacity"
+        },
+        {
+          "label": "B",
+          "text": "thermal conductivity"
+        },
+        {
+          "label": "C",
+          "text": "coefficient of linear expansion"
+        },
+        {
+          "label": "D",
+          "text": "latent heat of fusion"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The heat absorbed at constant temperature during melting is the latent heat of fusion.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "A sample of gas occupies 400 cm³ at a pressure of 1.0 atm. If it is compressed to 250 cm³ at constant temperature, what is the new pressure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.6 atm"
+        },
+        {
+          "label": "B",
+          "text": "0.63 atm"
+        },
+        {
+          "label": "C",
+          "text": "1.0 atm"
+        },
+        {
+          "label": "D",
+          "text": "2.0 atm"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Boyle's law gives P₁V₁ = P₂V₂, so P₂ = 1.0 atm × 400 cm³ ÷ 250 cm³ = 1.6 atm.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "A balloon is heated from 20 °C to 80 °C at constant pressure. If its initial volume is 2.0 L, what is the final volume?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.0 L"
+        },
+        {
+          "label": "B",
+          "text": "2.4 L"
+        },
+        {
+          "label": "C",
+          "text": "2.8 L"
+        },
+        {
+          "label": "D",
+          "text": "2.0 L"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Convert to kelvin: 293 K → 353 K. By Charles's law V₂ = V₁·T₂/T₁ = 2.0 L × 353/293 ≈ 2.4 L.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "A gas has P=750 mmHg, V=500 cm³ at 27 °C. It is heated to 127 °C and its volume becomes 600 cm³. What is the final pressure?",
+      "options": [
+        {
+          "label": "A",
+          "text": "750 mmHg"
+        },
+        {
+          "label": "B",
+          "text": "900 mmHg"
+        },
+        {
+          "label": "C",
+          "text": "830 mmHg"
+        },
+        {
+          "label": "D",
+          "text": "1000 mmHg"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Using the combined gas law P₁V₁/T₁ = P₂V₂/T₂ with T in kelvin (300 K → 400 K), P₂ = 750×500×400 ÷ (600×300) ≈ 8.3×10² mmHg.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "Two containers at the same temperature and pressure contain 0.5 mol and 1.2 mol of an ideal gas respectively. What is the ratio of their volumes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12:5"
+        },
+        {
+          "label": "B",
+          "text": "2:1"
+        },
+        {
+          "label": "C",
+          "text": "1:2"
+        },
+        {
+          "label": "D",
+          "text": "5:12"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Avogadro's law states V ∝ n, so V₁/V₂ = 0.5/1.2 = 5/12.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "At 300 K, gas A effuses 3 times faster than gas B. If the molar mass of gas B is 28 g mol⁻¹, what is the molar mass of gas A?",
+      "options": [
+        {
+          "label": "A",
+          "text": "12.5 g mol⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "3.1 g mol⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "84 g mol⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "9.3 g mol⁻¹"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Graham's law: rate ∝ 1/√M, so (rate_A/rate_B)² = M_B/M_A ⇒ 3² = 28/M_A ⇒ M_A = 28/9 ≈ 3.1 g mol⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Gas Laws",
+      "stem_text": "A 5.0 L sample of an ideal gas is at a pressure of 1.2 atm and a temperature of 27 °C. The gas is heated to 57 °C while the pressure rises to 1.5 atm. What is the new volume of the gas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.4 L"
+        },
+        {
+          "label": "B",
+          "text": "5.5 L"
+        },
+        {
+          "label": "C",
+          "text": "3.8 L"
+        },
+        {
+          "label": "D",
+          "text": "4.0 L"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Using the combined gas law, V₂ = P₁V₁T₂/(P₂T₁) = (1.2 atm × 5.0 L × 330 K)/(1.5 atm × 300 K) = 4.4 L.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Waves",
+      "stem_text": "A wave traveling along a rope has a frequency of 5 Hz and a wavelength of 0.8 m. What is its speed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.62 m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "13 m s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "4 m s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "10 m s⁻¹"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Speed v = f λ = 5 × 0.8 = 4 m s⁻¹. The other values result from incorrect arithmetic such as adding instead of multiplying or dividing the given numbers.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Waves",
+      "stem_text": "The intensity of a sound at a concert hall is 1.0×10⁻⁴ W m⁻². With a reference intensity I₀ = 1.0×10⁻¹² W m⁻², what is the sound level in decibels?",
+      "options": [
+        {
+          "label": "A",
+          "text": "120 dB"
+        },
+        {
+          "label": "B",
+          "text": "40 dB"
+        },
+        {
+          "label": "C",
+          "text": "60 dB"
+        },
+        {
+          "label": "D",
+          "text": "80 dB"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "β = 10 log₁₀(I/I₀) = 10 log₁₀(10⁸) = 10 × 8 = 80 dB. The other choices come from using the wrong factor (5 dB) or mis‑reading the exponent.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Waves",
+      "stem_text": "A string 0.65 m long under tension has a wave speed of 120 m s⁻¹. What is the frequency of its fundamental standing wave?",
+      "options": [
+        {
+          "label": "A",
+          "text": "92 Hz"
+        },
+        {
+          "label": "B",
+          "text": "180 Hz"
+        },
+        {
+          "label": "C",
+          "text": "60 Hz"
+        },
+        {
+          "label": "D",
+          "text": "240 Hz"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Fundamental frequency f = v/(2L) = 120/(2 × 0.65) = 120/1.3 ≈ 92 Hz. The distractors arise from using L instead of 2L or halving the result.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Waves",
+      "stem_text": "A water wave passes from deep water where its speed is 1500 m s⁻¹ into shallow water where its speed is 1200 m s⁻¹. If the incident angle to the normal is 30°, what is the angle of refraction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "36°"
+        },
+        {
+          "label": "B",
+          "text": "24°"
+        },
+        {
+          "label": "C",
+          "text": "30°"
+        },
+        {
+          "label": "D",
+          "text": "45°"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Using Snell’s law for waves, sinθ₂ = (v₂/v₁) sinθ₁ = (1200/1500) × 0.5 = 0.4, giving θ₂ ≈ 23.6°, rounded to 24°. The other angles ignore the speed change or use the wrong ratio.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Waves",
+      "stem_text": "An ambulance sounding a siren of frequency 700 Hz approaches a stationary observer at 30 m s⁻¹. With the speed of sound 340 m s⁻¹, what frequency does the observer hear?",
+      "options": [
+        {
+          "label": "A",
+          "text": "650 Hz"
+        },
+        {
+          "label": "B",
+          "text": "700 Hz"
+        },
+        {
+          "label": "C",
+          "text": "768 Hz"
+        },
+        {
+          "label": "D",
+          "text": "820 Hz"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "For a source moving towards the observer, f' = f · v/(v‑vs) = 700 × 340/(340‑30) ≈ 768 Hz. The other options result from neglecting the Doppler shift or using the wrong sign.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Waves",
+      "stem_text": "A radio station in Lagos broadcasts at a frequency of 100 MHz. What is the wavelength of the transmitted wave in free space?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30 m"
+        },
+        {
+          "label": "B",
+          "text": "300 m"
+        },
+        {
+          "label": "C",
+          "text": "0.3 m"
+        },
+        {
+          "label": "D",
+          "text": "3 m"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Wavelength λ = c/f = (3×10⁸ m s⁻¹)/(100×10⁶ Hz) = 3 m. The distractors arise from misplacing the decimal point or using the wrong power of ten.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Light (Reflection and Refraction)",
+      "stem_text": "A ray of light strikes a plane mirror at an angle of incidence of 30°. What is the angle of reflection?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30°"
+        },
+        {
+          "label": "B",
+          "text": "60°"
+        },
+        {
+          "label": "C",
+          "text": "0°"
+        },
+        {
+          "label": "D",
+          "text": "90°"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "The law of reflection states that the angle of incidence equals the angle of reflection, so both are 30°.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Light (Reflection and Refraction)",
+      "stem_text": "A ray passes from air (n≈1.00) into water (n=1.33) making an incidence of 45° with the normal. What is the angle of refraction in the water? (Give your answer to the nearest degree.)",
+      "options": [
+        {
+          "label": "A",
+          "text": "45°"
+        },
+        {
+          "label": "B",
+          "text": "32°"
+        },
+        {
+          "label": "C",
+          "text": "53°"
+        },
+        {
+          "label": "D",
+          "text": "38°"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Using Snell's law, sin r = sin 45°/1.33 ≈0.532, giving r≈32°.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Light (Reflection and Refraction)",
+      "stem_text": "Light travels from glass (refractive index 1.50) into air. What is the critical angle for total internal reflection at the glass‑air interface?",
+      "options": [
+        {
+          "label": "A",
+          "text": "90°"
+        },
+        {
+          "label": "B",
+          "text": "30°"
+        },
+        {
+          "label": "C",
+          "text": "41.8°"
+        },
+        {
+          "label": "D",
+          "text": "56°"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "The critical angle c satisfies sin c = n₂/n₁ = 1/1.50 = 0.6667, so c≈41.8°.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Light (Reflection and Refraction)",
+      "stem_text": "A beam of light in water (n=1.33) strikes the water‑air boundary at an angle of 60° with the normal. Will total internal reflection occur?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because water has the lower refractive index"
+        },
+        {
+          "label": "B",
+          "text": "Yes, because water has the higher refractive index"
+        },
+        {
+          "label": "C",
+          "text": "No, because the angle of incidence is less than the critical angle"
+        },
+        {
+          "label": "D",
+          "text": "Yes, because the angle of incidence exceeds the critical angle"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "The critical angle for water‑air is sin⁻¹(1/1.33)≈48.8°, and 60° > 48.8°, so total internal reflection occurs.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Light (Reflection and Refraction)",
+      "stem_text": "An object is placed 15 cm in front of a concave mirror whose focal length is 10 cm. Where is the image formed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "30 cm in front of the mirror (real, inverted)"
+        },
+        {
+          "label": "B",
+          "text": "30 cm behind the mirror (virtual)"
+        },
+        {
+          "label": "C",
+          "text": "5 cm in front of the mirror"
+        },
+        {
+          "label": "D",
+          "text": "5 cm behind the mirror"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Using 1/f = 1/v + 1/u with f = –10 cm, u = –15 cm gives v = –30 cm, meaning a real image 30 cm in front of the mirror.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Light (Reflection and Refraction)",
+      "stem_text": "In Lagos, a street lamp uses a convex lens of focal length 2 cm to concentrate sunlight. Where should a small metal piece be placed to receive the focused light?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 cm behind the lens"
+        },
+        {
+          "label": "B",
+          "text": "2 cm behind the lens"
+        },
+        {
+          "label": "C",
+          "text": "2 cm in front of the lens"
+        },
+        {
+          "label": "D",
+          "text": "at infinity"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Parallel sunlight is focused at the focal point on the opposite side of a convex lens, i.e., 2 cm behind the lens.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sound",
+      "stem_text": "A sound wave travels from a source to a wall 68 m away and is reflected back to the source. How much time does the round‑trip take? (Speed of sound in air = 343 m s⁻¹)",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.20 s"
+        },
+        {
+          "label": "B",
+          "text": "0.68 s"
+        },
+        {
+          "label": "C",
+          "text": "0.40 s"
+        },
+        {
+          "label": "D",
+          "text": "0.80 s"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Total distance = 2×68 m = 136 m; time = distance/speed = 136/343 ≈ 0.396 s ≈ 0.40 s.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sound",
+      "stem_text": "A student in Lagos records a pure tone of frequency 440 Hz. If the speed of sound at 30 °C is about 349 m s⁻¹, what is the wavelength of the sound?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.13 m"
+        },
+        {
+          "label": "B",
+          "text": "0.35 m"
+        },
+        {
+          "label": "C",
+          "text": "0.44 m"
+        },
+        {
+          "label": "D",
+          "text": "0.79 m"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Wavelength λ = v/f = 349 ÷ 440 ≈ 0.793 m, rounded to 0.79 m.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sound",
+      "stem_text": "A tube closed at one end resonates at its fundamental frequency of 256 Hz. The temperature is 0 °C where the speed of sound is 331 m s⁻¹. What is the length of the tube?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.32 m"
+        },
+        {
+          "label": "B",
+          "text": "0.64 m"
+        },
+        {
+          "label": "C",
+          "text": "0.48 m"
+        },
+        {
+          "label": "D",
+          "text": "0.16 m"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "For a closed tube, λ = 4L and f = v/λ, so L = v/(4f) = 331/(4×256) ≈ 0.322 m ≈ 0.32 m.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sound",
+      "stem_text": "Two tuning forks of frequencies 256 Hz and 260 Hz are sounded together. What is the beat frequency heard?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8 Hz"
+        },
+        {
+          "label": "B",
+          "text": "4 Hz"
+        },
+        {
+          "label": "C",
+          "text": "256 Hz"
+        },
+        {
+          "label": "D",
+          "text": "516 Hz"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Beat frequency = |f₂ – f₁| = |260 − 256| = 4 Hz.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sound",
+      "stem_text": "A loudspeaker receives electrical power costing ₦200 per hour and has an efficiency of 0.5 %. What is the acoustic power output in naira per hour?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦0.5 per hour"
+        },
+        {
+          "label": "B",
+          "text": "₦2 per hour"
+        },
+        {
+          "label": "C",
+          "text": "₦1 per hour"
+        },
+        {
+          "label": "D",
+          "text": "₦5 per hour"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Acoustic power = efficiency × electrical power = 0.005 × 200 = 1 naira per hour.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Sound",
+      "stem_text": "A car sounding a horn of frequency 500 Hz approaches a stationary observer at 30 m s⁻¹. If the speed of sound is 340 m s⁻¹, what frequency does the observer hear?",
+      "options": [
+        {
+          "label": "A",
+          "text": "470 Hz"
+        },
+        {
+          "label": "B",
+          "text": "500 Hz"
+        },
+        {
+          "label": "C",
+          "text": "610 Hz"
+        },
+        {
+          "label": "D",
+          "text": "548 Hz"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Using f' = f (v)/(v − vs) = 500 × 340/(340 − 30) ≈ 500 × 1.097 ≈ 548 Hz.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrostatics",
+      "stem_text": "Two point charges, q₁=+3 µC and q₂=–2 µC, are 0.05 m apart in vacuum. What is the magnitude of the electrostatic force between them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "21.6 N"
+        },
+        {
+          "label": "B",
+          "text": "0.216 N"
+        },
+        {
+          "label": "C",
+          "text": "10.8 N"
+        },
+        {
+          "label": "D",
+          "text": "43.2 N"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "F = k|q₁q₂|/r² = 9×10⁹×(3×10⁻⁶×2×10⁻⁶)/0.05² = 0.054 N/0.0025 = 21.6 N.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrostatics",
+      "stem_text": "A point charge of +5 µC produces an electric field of magnitude 2.25×10⁴ N C⁻¹ at a point P. How far is P from the charge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.00 m"
+        },
+        {
+          "label": "B",
+          "text": "1.41 m"
+        },
+        {
+          "label": "C",
+          "text": "2.00 m"
+        },
+        {
+          "label": "D",
+          "text": "0.71 m"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "E = kQ/r² ⇒ r = √(kQ/E) = √[(9×10⁹×5×10⁻⁶)/(2.25×10⁴)] = √2 ≈ 1.41 m.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrostatics",
+      "stem_text": "A neutral metal sphere is brought near a positively charged rod. The sphere is then grounded while the rod remains nearby and finally the rod is removed. What is the net charge on the sphere?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neutral"
+        },
+        {
+          "label": "B",
+          "text": "Positive"
+        },
+        {
+          "label": "C",
+          "text": "Negative"
+        },
+        {
+          "label": "D",
+          "text": "Zero net charge"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Grounding allows electrons to flow onto the sphere from Earth, giving it an overall negative charge after the rod is removed.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrostatics",
+      "stem_text": "A parallel‑plate capacitor has plate area 0.02 m² and plate separation 0.5 mm, with air as the dielectric (εᵣ≈1). What is its capacitance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.0×10⁻¹⁰ F"
+        },
+        {
+          "label": "B",
+          "text": "1.8×10⁻⁹ F"
+        },
+        {
+          "label": "C",
+          "text": "7.1×10⁻¹¹ F"
+        },
+        {
+          "label": "D",
+          "text": "3.5×10⁻¹⁰ F"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "C = ε₀A/d = 8.85×10⁻¹²×0.02/5×10⁻⁴ = 3.54×10⁻¹⁰ F,≈3.5×10⁻¹⁰ F.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrostatics",
+      "stem_text": "A uniform electric field of magnitude 5×10³ N C⁻¹ points from left to right. Points A and B lie 4 cm apart along the field direction, with A on the left. What is the potential difference V_A – V_B?",
+      "options": [
+        {
+          "label": "A",
+          "text": "200 V"
+        },
+        {
+          "label": "B",
+          "text": "0 V"
+        },
+        {
+          "label": "C",
+          "text": "–200 V"
+        },
+        {
+          "label": "D",
+          "text": "100 V"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "V_A – V_B = E·d = 5×10³ × 0.04 = 200 V; the potential drops in the direction of the field.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Electrostatics",
+      "stem_text": "A shop in Kano sells a Van de Graaff generator that can give a maximum charge of 2.0 µC on a metal sphere of radius 0.10 m. What is the maximum potential of the sphere relative to ground?",
+      "options": [
+        {
+          "label": "A",
+          "text": "9.0×10⁴ V"
+        },
+        {
+          "label": "B",
+          "text": "1.8×10⁵ V"
+        },
+        {
+          "label": "C",
+          "text": "2.0×10⁵ V"
+        },
+        {
+          "label": "D",
+          "text": "3.6×10⁴ V"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "V = kQ/r = 9×10⁹×2.0×10⁻⁶/0.10 = 1.8×10⁵ V.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Current Electricity",
+      "stem_text": "A copper wire of length 2 m and cross‑sectional area 1.0×10⁻⁶ m² carries a current of 5 A. What is the drift velocity of the electrons? (Take n=8.5×10²⁸ m⁻³, e=1.6×10⁻¹⁹ C)",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.7×10⁻⁵ m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "5.0×10⁻⁴ m s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "3.7×10⁻⁴ m s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "3.7×10⁻³ m s⁻¹"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Using I = n e A v_d, v_d = I/(n e A) = 5/(8.5×10²⁸×1.6×10⁻¹⁹×1.0×10⁻⁶) ≈ 3.7×10⁻⁴ m s⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Current Electricity",
+      "stem_text": "A 60 W incandescent bulb is used for 5 hours each day in a Lagos household. If the electricity tariff is ₦45 per kilowatt‑hour, what is the monthly cost (30 days) of operating the bulb?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₦450"
+        },
+        {
+          "label": "B",
+          "text": "₦315"
+        },
+        {
+          "label": "C",
+          "text": "₦360"
+        },
+        {
+          "label": "D",
+          "text": "₦405"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Power = 0.06 kW; daily energy = 0.06×5 = 0.30 kWh; monthly energy = 0.30×30 = 9 kWh; cost = 9×₦45 = ₦405.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Current Electricity",
+      "stem_text": "Three resistors R₁=2 Ω, R₂=4 Ω and R₃=6 Ω are connected in series across a 12 V battery. What is the current through the circuit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 A"
+        },
+        {
+          "label": "B",
+          "text": "0.5 A"
+        },
+        {
+          "label": "C",
+          "text": "2 A"
+        },
+        {
+          "label": "D",
+          "text": "1.5 A"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Total resistance = 2+4+6 = 12 Ω; I = V/R = 12 V / 12 Ω = 1 A.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Current Electricity",
+      "stem_text": "A cell of emf 1.5 V and internal resistance 0.5 Ω is connected to an external resistor of 1.5 Ω. What is the terminal voltage of the cell?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.5 V"
+        },
+        {
+          "label": "B",
+          "text": "1.125 V"
+        },
+        {
+          "label": "C",
+          "text": "0.75 V"
+        },
+        {
+          "label": "D",
+          "text": "0.9 V"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "Total resistance = 0.5+1.5 = 2 Ω; I = 1.5 V / 2 Ω = 0.75 A; V_terminal = emf – I r = 1.5 – 0.75×0.5 = 1.125 V.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Current Electricity",
+      "stem_text": "In a potential divider, two resistors R₁=3 kΩ and R₂=7 kΩ are connected in series across a 10 V supply. What is the potential difference across R₂?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 V"
+        },
+        {
+          "label": "B",
+          "text": "3 V"
+        },
+        {
+          "label": "C",
+          "text": "7 V"
+        },
+        {
+          "label": "D",
+          "text": "0.7 V"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "V_R₂ = V_total × R₂/(R₁+R₂) = 10 V × 7/(3+7) = 7 V.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Current Electricity",
+      "stem_text": "A copper wire 5 m long with cross‑sectional area 2.0×10⁻⁶ m² carries a current of 3 A. Given the number density of conduction electrons in copper is 8.5×10²⁸ m⁻³, calculate the drift velocity of the electrons.",
+      "options": [
+        {
+          "label": "A",
+          "text": "5.5×10⁻⁴ m s⁻¹"
+        },
+        {
+          "label": "B",
+          "text": "3.0×10⁻⁵ m s⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "9.8×10⁻³ m s⁻¹"
+        },
+        {
+          "label": "D",
+          "text": "1.1×10⁻⁴ m s⁻¹"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "v_d = I/(nAe) = 3/(8.5×10²⁸×2.0×10⁻⁶×1.6×10⁻¹⁹) ≈ 1.1×10⁻⁴ m s⁻¹.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Magnetism and Electromagnetic Induction",
+      "stem_text": "A rectangular coil of 20 turns is rotated at 30 rev/s in a uniform magnetic field of 0.5 T. The area of the coil is 0.02 m². What is the maximum emf induced in the coil?",
+      "options": [
+        {
+          "label": "A",
+          "text": "38 V"
+        },
+        {
+          "label": "B",
+          "text": "12 V"
+        },
+        {
+          "label": "C",
+          "text": "0.6 V"
+        },
+        {
+          "label": "D",
+          "text": "75 V"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Maximum emf = N B A ω, ω=2πf=60π rad/s, so ε=20×0.5×0.02×60π≈38 V.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Magnetism and Electromagnetic Induction",
+      "stem_text": "A solenoid 0.5 m long has 800 turns and carries a current of 2 A. What is the magnetic field inside the solenoid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.8 mT"
+        },
+        {
+          "label": "B",
+          "text": "4.0 mT"
+        },
+        {
+          "label": "C",
+          "text": "8.0 mT"
+        },
+        {
+          "label": "D",
+          "text": "0.04 mT"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "B=μ₀nI, n=800/0.5=1600 turns/m, μ₀=4π×10⁻⁷ T·m/A, so B≈4π×10⁻⁷×1600×2≈4.0×10⁻³ T =4.0 mT.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Magnetism and Electromagnetic Induction",
+      "stem_text": "In a DC generator, if the number of poles is doubled while the speed of rotation and magnetic flux remain the same, the generated emf will",
+      "options": [
+        {
+          "label": "A",
+          "text": "remain the same"
+        },
+        {
+          "label": "B",
+          "text": "become zero"
+        },
+        {
+          "label": "C",
+          "text": "double"
+        },
+        {
+          "label": "D",
+          "text": "halve"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "E.m.f. is proportional to the number of poles; doubling the poles doubles the induced emf.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Magnetism and Electromagnetic Induction",
+      "stem_text": "A 50‑turn coil of area 0.1 m² is placed in a magnetic field that increases uniformly from 0 to 0.2 T in 0.5 s. What is the average induced emf in the coil?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 V"
+        },
+        {
+          "label": "B",
+          "text": "0.2 V"
+        },
+        {
+          "label": "C",
+          "text": "10 V"
+        },
+        {
+          "label": "D",
+          "text": "2 V"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "ΔΦ = AΔB =0.1×0.2=0.02 Wb, ε = NΔΦ/Δt =50×0.02/0.5 =2 V.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Magnetism and Electromagnetic Induction",
+      "stem_text": "A rectangular coil of 30 turns and area 0.015 m² rotates at 10 rev s⁻¹ in a uniform magnetic field of 0.4 T. What is the maximum emf induced in the coil?",
+      "options": [
+        {
+          "label": "A",
+          "text": "11.3 V"
+        },
+        {
+          "label": "B",
+          "text": "13.6 V"
+        },
+        {
+          "label": "C",
+          "text": "9.5 V"
+        },
+        {
+          "label": "D",
+          "text": "12.0 V"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "ε_max = N B A ω; ω=2πf=2π×10=62.8 rad s⁻¹. ε_max=30×0.4×0.015×62.8≈11.3 V.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Magnetism and Electromagnetic Induction",
+      "stem_text": "A solenoid 0.8 m long has 1 200 turns and carries a current of 3 A. What is the magnetic field inside the solenoid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7.2×10⁻³ T"
+        },
+        {
+          "label": "B",
+          "text": "5.7×10⁻³ T"
+        },
+        {
+          "label": "C",
+          "text": "1.2×10⁻² T"
+        },
+        {
+          "label": "D",
+          "text": "3.8×10⁻³ T"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "B=μ₀nI where n=N/L=1200/0.8=1500 turns m⁻¹. B=4π×10⁻⁷×1500×3≈5.7×10⁻³ T.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Modern Physics",
+      "stem_text": "Monica shines light of wavelength 400 nm on a clean copper surface and measures a stopping potential of 1.2 V. What is the work function of copper in electron‑volts?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.1 eV"
+        },
+        {
+          "label": "B",
+          "text": "2.3 eV"
+        },
+        {
+          "label": "C",
+          "text": "1.9 eV"
+        },
+        {
+          "label": "D",
+          "text": "1.5 eV"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "Photon energy = hc/λ = 1240 eV·nm / 400 nm = 3.10 eV. Work function φ = photon energy – eVₛ = 3.10 eV – 1.2 eV = 1.9 eV.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Modern Physics",
+      "stem_text": "According to the Bohr model, what is the radius of the n = 2 orbit for a hydrogen atom? (Bohr radius a₀ = 0.53×10⁻¹⁰ m)",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.53×10⁻⁹ m"
+        },
+        {
+          "label": "B",
+          "text": "1.06×10⁻¹⁰ m"
+        },
+        {
+          "label": "C",
+          "text": "3.18×10⁻¹⁰ m"
+        },
+        {
+          "label": "D",
+          "text": "2.12×10⁻¹⁰ m"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "rₙ = n²a₀, so r₂ = 4 × 0.53×10⁻¹⁰ m = 2.12×10⁻¹⁰ m.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Modern Physics",
+      "stem_text": "The mass of a helium‑4 nucleus is 4.0015 u while the combined mass of four separate protons and neutrons is 4.0319 u. What is the average binding energy per nucleon in MeV? (1 u = 931 MeV/c²)",
+      "options": [
+        {
+          "label": "A",
+          "text": "7.1 MeV"
+        },
+        {
+          "label": "B",
+          "text": "8.5 MeV"
+        },
+        {
+          "label": "C",
+          "text": "6.0 MeV"
+        },
+        {
+          "label": "D",
+          "text": "5.2 MeV"
+        }
+      ],
+      "correct_option": "A",
+      "explanation_text": "Mass defect = 0.0304 u; energy =0.0304×931 ≈28.3 MeV; per nucleon =28.3/4 ≈7.1 MeV.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Modern Physics",
+      "stem_text": "When 30 keV electrons strike a tungsten target, what is the wavelength of the most energetic X‑ray photon produced?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.2×10⁻¹⁰ m"
+        },
+        {
+          "label": "B",
+          "text": "4.1×10⁻¹¹ m"
+        },
+        {
+          "label": "C",
+          "text": "2.5×10⁻¹¹ m"
+        },
+        {
+          "label": "D",
+          "text": "6.2×10⁻¹¹ m"
+        }
+      ],
+      "correct_option": "B",
+      "explanation_text": "λ_min = hc/E = 1240 eV·nm / 30000 eV ≈0.0413 nm =4.1×10⁻¹¹ m.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Modern Physics",
+      "stem_text": "A particle accelerator in Abuja accelerates protons to a kinetic energy of 1 GeV. What fraction of the speed of light do the protons attain? (Rest mass of proton = 938 MeV/c²)",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.99 c"
+        },
+        {
+          "label": "B",
+          "text": "0.65 c"
+        },
+        {
+          "label": "C",
+          "text": "0.88 c"
+        },
+        {
+          "label": "D",
+          "text": "0.50 c"
+        }
+      ],
+      "correct_option": "C",
+      "explanation_text": "γ‑1 = KE/mc² =1000/938≈1.07 ⇒γ≈2.07; β = √(1‑1/γ²)≈√(1‑0.234)=0.875≈0.88 c.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    },
+    {
+      "topic": "Modern Physics",
+      "stem_text": "A beam of ultraviolet light of wavelength 250 nm is incident on a clean potassium surface in a laboratory at the University of Lagos. The stopping potential measured is 0.80 V. What is the work function of potassium in electron‑volts?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.2 eV"
+        },
+        {
+          "label": "B",
+          "text": "2.0 eV"
+        },
+        {
+          "label": "C",
+          "text": "5.6 eV"
+        },
+        {
+          "label": "D",
+          "text": "4.2 eV"
+        }
+      ],
+      "correct_option": "D",
+      "explanation_text": "Photon energy E = hc/λ = (6.626×10⁻³⁴ J·s)(3×10⁸ m s⁻¹)/(250×10⁻⁹ m)=7.95×10⁻¹⁹ J = 4.96 eV. Work function φ = E – eV_s = 4.96 eV – 0.80 eV ≈ 4.2 eV.",
+      "written_by": "openai/gpt-oss-120b",
+      "verified": true
+    }
+  ]
+}

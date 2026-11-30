@@ -36,6 +36,7 @@ export const QUESTION_SOURCES = {
   MANUAL: 'manual',
   CSV: 'csv',
   ALOC: 'aloc',
+  AI: 'ai',
 };
 
 export const OPTION_LABELS = ['A', 'B', 'C', 'D'];
