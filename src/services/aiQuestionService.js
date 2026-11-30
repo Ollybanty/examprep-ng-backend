@@ -183,3 +183,66 @@ export function topicTargets(topics, total) {
   const spare = total % topics.length;
   return Object.fromEntries(topics.map((topic, index) => [topic, base + (index < spare ? 1 : 0)]));
 }
+
+// ---------- Admin "Draft explanation" button ----------
+// The AI answers first, so it can warn when it disagrees with the marked answer
+
+export function explanationPrompt({ examName, subjectName, question, topics }) {
+  const system = `You help the admins of ExamPrep NG, a Nigerian JAMB and WAEC practice app, write explanations for multiple choice questions. Students read the explanation straight after answering, so it should teach, not just state the answer.`;
+
+  const lines = [
+    `Exam: ${examName}`,
+    `Subject: ${subjectName}`,
+    '',
+    `Question: ${question.stem_text}`,
+    ...question.options.map((option) => `${option.label}. ${option.text}`),
+    '',
+    `The admin marked ${question.correct_option} as the correct answer.`,
+    '',
+    'Do this:',
+    '1. Work out the correct answer yourself, carefully, without assuming the admin is right.',
+    '2. Write an explanation for students of why the correct answer is right. 1 to 4 sentences. For calculations, show the working. Use British spelling. Plain text only: write maths with Unicode (x², 2⁵, R₁, √, π, ×, ÷, ₦), no LaTeX, no markdown. You may refer to options by their letters.',
+    '   If you think the admin marked the wrong option, explain the answer you think is correct.',
+  ];
+  if (topics.length) {
+    lines.push(
+      `3. Choose the one topic this question belongs to, copied exactly from this list: ${topics.map((topic) => `"${topic.name}"`).join(', ')}`,
+    );
+  }
+  lines.push(
+    '',
+    'Reply with JSON only, in this shape:',
+    topics.length
+      ? '{"your_answer":"B","explanation":"...","topic":"..."}'
+      : '{"your_answer":"B","explanation":"..."}',
+  );
+
+  return [
+    { role: 'system', content: system },
+    { role: 'user', content: lines.join('\n') },
+  ];
+}
+
+const EXPLANATION_MAX = 5000;
+
+// Throws if there's no explanation
+export function readExplanationReply(data, question, topics) {
+  const explanation = String(data?.explanation ?? '').trim();
+  if (!explanation) throw new Error('The AI reply had no explanation');
+
+  const letter = String(data?.your_answer ?? '')
+    .trim()
+    .toUpperCase();
+  const aiAnswer = question.options.some((option) => option.label === letter) ? letter : null;
+
+  // Only a topic from the list
+  const wanted = normalise(data?.topic);
+  const topic = wanted ? (topics.find((item) => normalise(item.name) === wanted) ?? null) : null;
+
+  return {
+    explanation: explanation.slice(0, EXPLANATION_MAX),
+    ai_answer: aiAnswer,
+    agrees_with_answer: aiAnswer ? aiAnswer === question.correct_option : null,
+    suggested_topic: topic ? { _id: topic._id, name: topic.name } : null,
+  };
+}
