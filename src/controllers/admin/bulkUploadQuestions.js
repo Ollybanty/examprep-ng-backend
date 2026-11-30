@@ -5,6 +5,7 @@ import {
   buildCatalogLookup,
   checkRow,
   duplicateKey,
+  keysAlreadyInBank,
   readQuestionsCsv,
 } from '../../services/questionImportService.js';
 
@@ -37,34 +38,11 @@ export async function bulkUploadQuestions(req, res) {
     valid.push({ row, question });
   });
 
-  // Questions already in the bank, in one query. The collation ignores case.
-  if (valid.length) {
-    const groups = new Map(); // "exam|subject": { exam, subject, stems }
-    for (const { question } of valid) {
-      const groupKey = `${question.exam}|${question.subject}`;
-      if (!groups.has(groupKey)) {
-        groups.set(groupKey, { exam: question.exam, subject: question.subject, stems: [] });
-      }
-      groups.get(groupKey).stems.push(question.stem_text);
-    }
-
-    const existing = await Question.find({
-      $or: [...groups.values()].map(({ exam, subject, stems }) => ({
-        exam,
-        subject,
-        stem_text: { $in: stems },
-      })),
-    })
-      .select('exam subject stem_text')
-      .collation({ locale: 'en', strength: 2 })
-      .lean();
-    const inBank = new Set(existing.map(duplicateKey));
-
-    for (let i = valid.length - 1; i >= 0; i--) {
-      if (inBank.has(duplicateKey(valid[i].question))) {
-        errors.push({ row: valid[i].row, message: 'this question is already in the bank' });
-        valid.splice(i, 1);
-      }
+  const inBank = await keysAlreadyInBank(valid.map(({ question }) => question));
+  for (let i = valid.length - 1; i >= 0; i--) {
+    if (inBank.has(duplicateKey(valid[i].question))) {
+      errors.push({ row: valid[i].row, message: 'this question is already in the bank' });
+      valid.splice(i, 1);
     }
   }
 

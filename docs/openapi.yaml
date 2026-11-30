@@ -1838,14 +1838,15 @@ paths:
       summary: List questions in any status
       description: |
         Newest first, with the correct answer and explanation. `search` looks in the question text.
-        `source=aloc&status=draft` is the review queue for imported questions.
+        `source=aloc&status=draft` is the review queue for imported questions. `source=ai` lists the
+        AI written bank loaded by `npm run seed:questions`.
       parameters:
         - name: status
           in: query
           schema: { type: string, enum: [draft, reviewed, published, flagged] }
         - name: source
           in: query
-          schema: { type: string, enum: [manual, csv, aloc] }
+          schema: { type: string, enum: [manual, csv, aloc, ai] }
         - name: exam_id
           in: query
           schema: { $ref: '#/components/schemas/ObjectId' }
@@ -2376,7 +2377,7 @@ components:
         explanation_text: { type: string }
         status: { type: string, enum: [draft, reviewed, published, flagged] }
         version: { type: integer, example: 1 }
-        source: { type: string, enum: [manual, csv, aloc] }
+        source: { type: string, enum: [manual, csv, aloc, ai] }
         first_published_at: { type: string, format: date-time, nullable: true }
         created_by: { $ref: '#/components/schemas/ObjectId' }
         created_at: { type: string, format: date-time }

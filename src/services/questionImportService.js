@@ -1,5 +1,5 @@
 import { parse } from 'csv-parse/sync';
-import { Exam, Subject, Topic } from '../models/index.js';
+import { Exam, Question, Subject, Topic } from '../models/index.js';
 import { AppError } from '../utils/AppError.js';
 import { OPTION_LABELS } from '../utils/constants.js';
 
@@ -196,3 +196,29 @@ export function checkRow(row, lookup) {
 // Same exam, subject and text counts as the same question
 export const duplicateKey = (question) =>
   `${question.exam}|${question.subject}|${key(question.stem_text)}`;
+
+// Duplicate keys already in the bank, in one query. The collation ignores case.
+export async function keysAlreadyInBank(questions) {
+  if (!questions.length) return new Set();
+
+  const groups = new Map(); // "exam|subject": { exam, subject, stems }
+  for (const question of questions) {
+    const groupKey = `${question.exam}|${question.subject}`;
+    if (!groups.has(groupKey)) {
+      groups.set(groupKey, { exam: question.exam, subject: question.subject, stems: [] });
+    }
+    groups.get(groupKey).stems.push(question.stem_text);
+  }
+
+  const existing = await Question.find({
+    $or: [...groups.values()].map(({ exam, subject, stems }) => ({
+      exam,
+      subject,
+      stem_text: { $in: stems },
+    })),
+  })
+    .select('exam subject stem_text')
+    .collation({ locale: 'en', strength: 2 })
+    .lean();
+  return new Set(existing.map(duplicateKey));
+}
