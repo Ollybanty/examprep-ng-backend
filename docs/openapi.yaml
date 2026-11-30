@@ -11,7 +11,6 @@ info:
     **Responses:** success is `{ data }`, plus `message` when useful and `pagination` for lists.
     Errors are always `{ error: { code, message } }`. Validation errors also include `details`.
 
-    Endpoints that aren't built yet return `501 NOT_IMPLEMENTED` and are not listed here yet.
     When you build an endpoint, add it to this file in the same PR.
 
 servers:
@@ -1838,15 +1837,14 @@ paths:
       summary: List questions in any status
       description: |
         Newest first, with the correct answer and explanation. `search` looks in the question text.
-        `source=aloc&status=draft` is the review queue for imported questions. `source=ai` lists the
-        AI written bank loaded by `npm run seed:questions`.
+        `source=ai` lists the AI written bank loaded by `npm run seed:questions`.
       parameters:
         - name: status
           in: query
           schema: { type: string, enum: [draft, reviewed, published, flagged] }
         - name: source
           in: query
-          schema: { type: string, enum: [manual, csv, aloc, ai] }
+          schema: { type: string, enum: [manual, csv, ai] }
         - name: exam_id
           in: query
           schema: { $ref: '#/components/schemas/ObjectId' }
@@ -2451,7 +2449,7 @@ components:
         explanation_text: { type: string }
         status: { type: string, enum: [draft, reviewed, published, flagged] }
         version: { type: integer, example: 1 }
-        source: { type: string, enum: [manual, csv, aloc, ai] }
+        source: { type: string, enum: [manual, csv, ai] }
         first_published_at: { type: string, format: date-time, nullable: true }
         created_by: { $ref: '#/components/schemas/ObjectId' }
         created_at: { type: string, format: date-time }

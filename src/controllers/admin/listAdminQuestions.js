@@ -8,7 +8,7 @@ import { QUESTION_POPULATE } from '../../services/questionService.js';
 const escapeRegex = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 // GET /api/v1/admin/questions  (Admin)
-// Any status, newest first, with answers. source=aloc&status=draft is the import review queue.
+// Any status, newest first, with answers. source=ai lists the AI written bank.
 export async function listAdminQuestions(req, res) {
   const q = matchedData(req, { locations: ['query'] });
   const { page, limit, skip } = getPagination(q);
