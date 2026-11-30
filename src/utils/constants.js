@@ -35,7 +35,6 @@ export const QUESTION_STATUS = {
 export const QUESTION_SOURCES = {
   MANUAL: 'manual',
   CSV: 'csv',
-  ALOC: 'aloc',
   AI: 'ai',
 };
 

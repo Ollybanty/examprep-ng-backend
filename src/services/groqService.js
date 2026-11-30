@@ -34,12 +34,21 @@ export function lastJsonObject(text) {
 }
 
 // Returns the reply parsed as JSON. Turn jsonMode off when the model should show working first.
-export async function groqJson({ model, messages, options = {}, jsonMode = true, retries = 6 }) {
+// Inside an API request, pass a small `retries` and `timeoutMs` so nobody waits for minutes
+export async function groqJson({
+  model,
+  messages,
+  options = {},
+  jsonMode = true,
+  retries = 6,
+  timeoutMs = 120_000,
+}) {
   if (!env.groqApiKey) throw new Error('GROQ_API_KEY is not set in .env');
 
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(GROQ_URL, {
       method: 'POST',
+      signal: AbortSignal.timeout(timeoutMs),
       headers: {
         Authorization: `Bearer ${env.groqApiKey}`,
         'Content-Type': 'application/json',

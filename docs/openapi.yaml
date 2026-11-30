@@ -11,7 +11,6 @@ info:
     **Responses:** success is `{ data }`, plus `message` when useful and `pagination` for lists.
     Errors are always `{ error: { code, message } }`. Validation errors also include `details`.
 
-    Endpoints that aren't built yet return `501 NOT_IMPLEMENTED` and are not listed here yet.
     When you build an endpoint, add it to this file in the same PR.
 
 servers:
@@ -1838,15 +1837,14 @@ paths:
       summary: List questions in any status
       description: |
         Newest first, with the correct answer and explanation. `search` looks in the question text.
-        `source=aloc&status=draft` is the review queue for imported questions. `source=ai` lists the
-        AI written bank loaded by `npm run seed:questions`.
+        `source=ai` lists the AI written bank loaded by `npm run seed:questions`.
       parameters:
         - name: status
           in: query
           schema: { type: string, enum: [draft, reviewed, published, flagged] }
         - name: source
           in: query
-          schema: { type: string, enum: [manual, csv, aloc, ai] }
+          schema: { type: string, enum: [manual, csv, ai] }
         - name: exam_id
           in: query
           schema: { $ref: '#/components/schemas/ObjectId' }
@@ -1879,6 +1877,80 @@ paths:
         '400': { $ref: '#/components/responses/ValidationError' }
         '401': { $ref: '#/components/responses/Unauthenticated' }
         '403': { $ref: '#/components/responses/Forbidden' }
+
+  /admin/questions/{id}/draft-explanation:
+    post:
+      tags: [Admin questions]
+      summary: Draft an explanation (and a topic) with AI
+      description: |
+        For the "Draft explanation with AI" button on the edit screen. The AI works out the answer
+        itself, then writes an explanation for students. If the question has no topic, it also
+        suggests one from that subject's topics. **Nothing is saved**: show the draft in the form,
+        let the admin edit it, then save with `PATCH /admin/questions/{id}` as usual.
+
+        If the AI thinks a different option is right, `agrees_with_answer` is false and `warning`
+        says so. The explanation then explains the AI's answer, so check before saving.
+        `agrees_with_answer` is null when the AI didn't give a clear letter.
+
+        Works on a question in any status. Takes a few seconds. Limited to 30 requests per admin
+        every 15 minutes.
+      parameters:
+        - $ref: '#/components/parameters/Id'
+      responses:
+        '200':
+          description: A draft to show in the form
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message: { type: string }
+                  data:
+                    type: object
+                    properties:
+                      explanation: { type: string }
+                      ai_answer: { type: string, enum: [A, B, C, D], nullable: true }
+                      agrees_with_answer: { type: boolean, nullable: true }
+                      suggested_topic:
+                        type: object
+                        nullable: true
+                        description: Only when the question has no topic
+                        properties:
+                          _id: { $ref: '#/components/schemas/ObjectId' }
+                          name: { type: string }
+                      warning: { type: string, nullable: true }
+              example:
+                message: Draft ready. Check it, edit it if needed, then save.
+                data:
+                  explanation: For resistors in parallel, 1/R = 1/4 + 1/12 = 4/12, so R = 3 Ω.
+                  ai_answer: C
+                  agrees_with_answer: true
+                  suggested_topic: { _id: 6650f1a2b3c4d5e6f7a8b9c0, name: Current Electricity }
+                  warning: null
+        '400': { $ref: '#/components/responses/ValidationError' }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404':
+          description: Question not found
+          content:
+            application/json:
+              example: { error: { code: QUESTION_NOT_FOUND, message: This question was not found } }
+        '429': { $ref: '#/components/responses/TooManyRequests' }
+        '503':
+          description: |
+            The AI can't help right now: `AI_NOT_CONFIGURED` (no Groq key on the server),
+            `AI_LIMIT_REACHED` (today's free allowance is used up) or `AI_UNAVAILABLE` (Groq is
+            busy or slow, try again in a minute). Let the admin write the explanation themselves.
+          content:
+            application/json:
+              example:
+                {
+                  error:
+                    {
+                      code: AI_UNAVAILABLE,
+                      message: "The AI couldn't draft an explanation right now. Try again in a minute",
+                    },
+                }
 
   /admin/questions/bulk-csv:
     post:
@@ -2377,7 +2449,7 @@ components:
         explanation_text: { type: string }
         status: { type: string, enum: [draft, reviewed, published, flagged] }
         version: { type: integer, example: 1 }
-        source: { type: string, enum: [manual, csv, aloc, ai] }
+        source: { type: string, enum: [manual, csv, ai] }
         first_published_at: { type: string, format: date-time, nullable: true }
         created_by: { $ref: '#/components/schemas/ObjectId' }
         created_at: { type: string, format: date-time }

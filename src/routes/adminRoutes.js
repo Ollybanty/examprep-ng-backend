@@ -2,6 +2,7 @@ import { Router } from 'express';
 import { requireAuth, requireRole } from '../middleware/auth.js';
 import { ROLES } from '../utils/constants.js';
 import { uploadCsv } from '../middleware/upload.js';
+import { draftExplanationLimiter } from '../middleware/rateLimit.js';
 import { validate } from '../middleware/validate.js';
 import {
   listTeachersRules,
@@ -19,6 +20,7 @@ import {
   changeQuestionStatusRules,
   listReportsRules,
   resolveReportRules,
+  draftExplanationRules,
 } from '../validators/questionValidators.js';
 import { createQuestion } from '../controllers/admin/createQuestion.js';
 import { listAdminQuestions } from '../controllers/admin/listAdminQuestions.js';
@@ -26,6 +28,7 @@ import { getAdminQuestion } from '../controllers/admin/getAdminQuestion.js';
 import { updateQuestion } from '../controllers/admin/updateQuestion.js';
 import { changeQuestionStatus } from '../controllers/admin/changeQuestionStatus.js';
 import { bulkUploadQuestions } from '../controllers/admin/bulkUploadQuestions.js';
+import { draftExplanation } from '../controllers/admin/draftExplanation.js';
 import { listReports } from '../controllers/admin/listReports.js';
 import { resolveReport } from '../controllers/admin/resolveReport.js';
 import { listTeachers } from '../controllers/admin/listTeachers.js';
@@ -76,6 +79,15 @@ router.patch(
   changeQuestionStatusRules,
   validate,
   changeQuestionStatus,
+);
+router.post(
+  '/admin/questions/:id/draft-explanation',
+  requireAuth,
+  requireRole(ROLES.ADMIN),
+  draftExplanationLimiter,
+  draftExplanationRules,
+  validate,
+  draftExplanation,
 );
 router.post(
   '/admin/questions/bulk-csv',

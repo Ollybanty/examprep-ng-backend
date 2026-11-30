@@ -4,8 +4,10 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import {
   checkDraft,
+  explanationPrompt,
   leastUsedLabel,
   normalise,
+  readExplanationReply,
   toQuestion,
   topicTargets,
 } from '../src/services/aiQuestionService.js';
@@ -67,6 +69,72 @@ test('topicTargets: 100 over 16 topics adds up to 100', () => {
     100,
   );
   assert.ok(Object.values(targets).every((n) => n === 6 || n === 7));
+});
+
+// ---------- drafting an explanation ----------
+
+const marked = {
+  stem_text: 'A car travels 100 m in 5 s. What is its speed?',
+  options: [
+    { label: 'A', text: '10 m/s' },
+    { label: 'B', text: '20 m/s' },
+    { label: 'C', text: '500 m/s' },
+  ],
+  correct_option: 'B',
+};
+const topics = [
+  { _id: 't1', name: 'Motion' },
+  { _id: 't2', name: "Newton's Laws of Motion" },
+];
+
+test('explanationPrompt: lists topics only when asked to choose one', () => {
+  const withTopics = explanationPrompt({
+    examName: 'JAMB (UTME)',
+    subjectName: 'Physics',
+    question: marked,
+    topics,
+  });
+  assert.match(withTopics[1].content, /"Motion"/);
+  assert.match(withTopics[1].content, /marked B/);
+  const without = explanationPrompt({
+    examName: 'JAMB (UTME)',
+    subjectName: 'Physics',
+    question: marked,
+    topics: [],
+  });
+  assert.doesNotMatch(without[1].content, /topic/i);
+});
+
+test('readExplanationReply: agrees, and matches the topic ignoring case', () => {
+  const draft = readExplanationReply(
+    { your_answer: 'b', explanation: ' Speed = 100 ÷ 5 = 20 m/s. ', topic: 'motion' },
+    marked,
+    topics,
+  );
+  assert.deepEqual(draft, {
+    explanation: 'Speed = 100 ÷ 5 = 20 m/s.',
+    ai_answer: 'B',
+    agrees_with_answer: true,
+    suggested_topic: { _id: 't1', name: 'Motion' },
+  });
+});
+
+test('readExplanationReply: disagreeing, an unknown topic and a bad letter', () => {
+  const disagrees = readExplanationReply({ your_answer: 'A', explanation: 'x' }, marked, topics);
+  assert.equal(disagrees.agrees_with_answer, false);
+  const madeUp = readExplanationReply(
+    { your_answer: 'B', explanation: 'x', topic: 'Kinematics' },
+    marked,
+    topics,
+  );
+  assert.equal(madeUp.suggested_topic, null);
+  const badLetter = readExplanationReply({ your_answer: 'D', explanation: 'x' }, marked, topics);
+  assert.equal(badLetter.ai_answer, null);
+  assert.equal(badLetter.agrees_with_answer, null);
+});
+
+test('readExplanationReply: no explanation throws', () => {
+  assert.throws(() => readExplanationReply({ your_answer: 'B', explanation: '  ' }, marked, []));
 });
 
 // ---------- every question file ----------
