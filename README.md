@@ -141,6 +141,6 @@ Lists also return `pagination: { page, limit, total, pages }`.
 | Classes    | `POST /classes` · `POST /classes/:id/assignments` · `GET /classes/:id/results` · `GET /classes/:id/results/export`                                                                             | Approved teacher   |
 | Classes    | `GET /classes` · `GET /classes/:id/assignments`                                                                                                                                                | Teacher or student |
 | Classes    | `POST /classes/join`                                                                                                                                                                           | Student            |
-| Admin      | `/admin/questions` (CRUD, status, `bulk-csv`) · `/admin/reports` · `/admin/teachers` · `/admin/invites` · `/admin/users` · `/admin/analytics`                                                  | Admin              |
+| Admin      | `/admin/questions` (CRUD, status, `bulk-csv`, `draft-explanation`) · `/admin/reports` · `/admin/teachers` · `/admin/invites` · `/admin/users` · `/admin/analytics`                             | Admin              |
 
-Endpoints that haven't been built yet return `501 NOT_IMPLEMENTED`. Full request and response examples for the built ones are in the [API docs](#api-docs-swagger).
+Full request and response examples are in the [API docs](#api-docs-swagger).
