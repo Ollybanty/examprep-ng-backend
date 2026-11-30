@@ -121,6 +121,8 @@ export const listAdminQuestionsRules = [
 
 export const getAdminQuestionRules = [idParamRule];
 
+export const draftExplanationRules = [idParamRule];
+
 // Students get at most 50 a page
 const STUDENT_PAGE_MAX = 50;
 const studentPaginationRules = [
