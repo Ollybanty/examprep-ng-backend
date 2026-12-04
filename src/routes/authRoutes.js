@@ -1,5 +1,6 @@
 import { Router } from 'express';
 import { validate } from '../middleware/validate.js';
+import { requireAuth } from '../middleware/auth.js';
 import {
   registerLimiter,
   verifyOtpLimiter,
@@ -25,6 +26,7 @@ import { login } from '../controllers/auth/login.js';
 import { forgotPassword } from '../controllers/auth/forgotPassword.js';
 import { resetPassword } from '../controllers/auth/resetPassword.js';
 import { acceptAdminInvite } from '../controllers/auth/acceptAdminInvite.js';
+import { logout } from '../controllers/auth/logout.js';
 
 const router = Router();
 
@@ -54,5 +56,6 @@ router.post(
   validate,
   acceptAdminInvite,
 );
+router.post('/auth/logout', requireAuth, logout);
 
 export default router;

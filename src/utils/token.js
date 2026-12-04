@@ -3,9 +3,11 @@ import jwt from 'jsonwebtoken';
 import { env } from '../config/env.js';
 
 // Login token; clients send it as Authorization: Bearer <token>
+// jti is a random id for this one token, so logout can block just this token
 export function signToken(user) {
   return jwt.sign({ sub: user._id.toString(), role: user.role }, env.jwtSecret, {
     expiresIn: env.jwtExpiresIn,
+    jwtid: crypto.randomUUID(),
   });
 }
 

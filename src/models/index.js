@@ -2,6 +2,7 @@
 export { User } from './User.js';
 export { Otp } from './Otp.js';
 export { AdminInvite } from './AdminInvite.js';
+export { RevokedToken } from './RevokedToken.js';
 export { Exam } from './Exam.js';
 export { Subject } from './Subject.js';
 export { Topic } from './Topic.js';
