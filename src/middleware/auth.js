@@ -1,4 +1,4 @@
-import { User } from '../models/index.js';
+import { User, RevokedToken } from '../models/index.js';
 import { AppError } from '../utils/AppError.js';
 import { verifyToken } from '../utils/token.js';
 import { ROLES, TEACHER_STATUS } from '../utils/constants.js';
@@ -23,9 +23,22 @@ export async function requireAuth(req, res, next) {
     );
   }
 
-  // Reload the user so a deactivation or role change applies immediately
-  const user = await User.findById(payload.sub);
-  if (!user || !user.is_active) {
+  // Tokens made before logout existed have no jti and can't be logged out, so refuse them
+  if (!payload.jti) {
+    throw new AppError(
+      401,
+      'INVALID_TOKEN',
+      'Your session is invalid or has expired. Log in again',
+    );
+  }
+
+  // Reload the user so a deactivation or role change applies immediately,
+  // and check this token wasn't logged out. Both run at the same time.
+  const [user, loggedOut] = await Promise.all([
+    User.findById(payload.sub),
+    RevokedToken.exists({ jti: payload.jti }),
+  ]);
+  if (!user || !user.is_active || loggedOut) {
     throw new AppError(
       401,
       'INVALID_TOKEN',
@@ -37,6 +50,7 @@ export async function requireAuth(req, res, next) {
   }
 
   req.user = user;
+  req.token = { jti: payload.jti, exp: payload.exp }; // used by logout
   next();
 }
 
