@@ -1,7 +1,7 @@
 // to be handled by: Taiwo Ganiyu (finished with Oladele Ogunyemi)
 import { Question, QuestionReport } from '../../models/index.js';
 import { AppError } from '../../utils/AppError.js';
-import { QUESTION_STATUS } from '../../utils/constants.js';
+import { QUESTION_STATUS, RULES } from '../../utils/constants.js';
 import { notFound } from '../../services/questionService.js';
 
 const { PUBLISHED, FLAGGED } = QUESTION_STATUS;
@@ -13,6 +13,18 @@ const { PUBLISHED, FLAGGED } = QUESTION_STATUS;
 export async function reportQuestion(req, res) {
   const { reason } = req.body;
   const reporter = req.user._id;
+
+  // A report flags the question straight away (PRD), so cap how many one student can make.
+  // Counted from the database, so it still holds after a server restart.
+  const dayAgo = new Date(Date.now() - 24 * 60 * 60 * 1000);
+  const recent = await QuestionReport.countDocuments({ reporter, created_at: { $gte: dayAgo } });
+  if (recent >= RULES.REPORTS_PER_DAY) {
+    throw new AppError(
+      429,
+      'TOO_MANY_REPORTS',
+      `You can report up to ${RULES.REPORTS_PER_DAY} questions a day. Kindly try again tomorrow`,
+    );
+  }
 
   // Already flagged is fine: several students may spot the same mistake
   const question = await Question.findOne({

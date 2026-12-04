@@ -45,6 +45,16 @@ export async function requireAuth(req, res, next) {
       'Your session is invalid or has expired. Log in again',
     );
   }
+  // A token issued before the last password reset no longer works, on any device.
+  // iat is in seconds, so compare in seconds.
+  if (user.password_changed_at && payload.iat < Math.floor(user.password_changed_at / 1000)) {
+    throw new AppError(
+      401,
+      'INVALID_TOKEN',
+      'Your session is invalid or has expired. Log in again',
+    );
+  }
+
   if (!user.is_verified) {
     throw new AppError(403, 'ACCOUNT_NOT_VERIFIED', 'Verify your account to continue');
   }
@@ -78,4 +88,11 @@ export function requireApprovedTeacher(req, res, next) {
     throw new AppError(403, 'TEACHER_NOT_APPROVED', message);
   }
   next();
+}
+
+// For routes students and teachers share, like the class list. Teachers must be approved,
+// so a rejected teacher can't keep using their classes. Use after requireAuth.
+export function requireStudentOrApprovedTeacher(req, res, next) {
+  if (req.user.role === ROLES.STUDENT) return next();
+  return requireApprovedTeacher(req, res, next);
 }

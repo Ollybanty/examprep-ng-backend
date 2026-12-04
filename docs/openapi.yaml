@@ -304,7 +304,8 @@ paths:
       summary: Set a new password with the reset code
       description: |
         Same code rules as verify-otp. Using a reset code also verifies the email.
-        Rate limit: 10 requests per 15 minutes.
+        Every token issued before the reset stops working, so the account is logged out on
+        every device. Rate limit: 10 requests per 15 minutes.
       security: []
       requestBody:
         required: true
@@ -699,6 +700,7 @@ paths:
         sessions, mocks, assignments, the question list and bookmarks until an admin deals with it.
         Sessions already in progress keep it. The student gets an email when an admin closes the report.
         One open report per student per question. Several students can report the same question.
+        A student can make up to 10 reports a day: more gets `429 TOO_MANY_REPORTS`.
       parameters:
         - $ref: '#/components/parameters/Id'
       requestBody:
@@ -801,6 +803,8 @@ paths:
       description: |
         **Practice:** pick how many questions (default 10, max 40) and optionally a topic, a year,
         or your weak topics. Free students get at most what's left of today's 15 questions.
+        Practice can't start while a CBT mock or timed assignment is running
+        (`409 MOCK_IN_PROGRESS`), since it shows answers as you go.
 
         **CBT:** always the exam's own length and time (JAMB 40 questions in 30 minutes,
         WAEC 50 in 60). Free students get 1 mock a month. If a mock is already running,
@@ -949,6 +953,7 @@ paths:
       description: |
         **Practice:** the answer is final, and the reply says whether it was right, with the
         explanation. Each first answer uses one of a free student's 15 daily questions.
+        Refused with `409 MOCK_IN_PROGRESS` while a CBT mock or timed assignment is running.
 
         **CBT:** answers can be changed or cleared (`null`) until time runs out, and the
         reply is only `{ saved: true }`. Answers up to 5 seconds late are accepted.
@@ -1086,6 +1091,12 @@ paths:
         the explanation and an `outcome` (correct, wrong or skipped) for colours and filters.
         Only available once the session is finished. For a CBT mock, this is the only place
         answers are shown. A mock whose time ran out is submitted first.
+
+        **Practice:** skipped questions have `correct_option` and `explanation_text` as null.
+        Answers are only shown for questions the student answered.
+
+        No review of any session while a CBT mock or timed assignment is running
+        (`409 MOCK_IN_PROGRESS`).
       parameters:
         - $ref: '#/components/parameters/Id'
       responses:
@@ -1295,6 +1306,8 @@ paths:
       description: |
         The code isn't case sensitive and spaces around it are ignored, so `phy7k2 ` works.
         Limited to 20 tries every 15 minutes, to stop anyone guessing codes.
+        A class whose teacher isn't approved (or was disabled) can't be joined, and gives the
+        same 404 as a wrong code.
       requestBody:
         required: true
         content:

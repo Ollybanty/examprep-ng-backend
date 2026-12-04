@@ -20,6 +20,9 @@ export const reviewTeacherRules = [
 
 export const inviteAdminRules = [
   body('email')
+    .isString()
+    .withMessage('Email is required')
+    .bail()
     .trim()
     .notEmpty()
     .withMessage('Email is required')

@@ -4,7 +4,11 @@ import { ROLES, RULES } from '../utils/constants.js';
 // Nigerian numbers like 0803..., 234803... or +234803...
 const NIGERIAN_PHONE = /^(?:\+?234|0)([789][01]\d{8})$/;
 
+// isString first: an array here would reach the database query as $in, and crash bcrypt
 const emailRule = body('email')
+  .isString()
+  .withMessage('Email is required')
+  .bail()
   .trim()
   .notEmpty()
   .withMessage('Email is required')
@@ -14,6 +18,9 @@ const emailRule = body('email')
   .toLowerCase();
 
 const codeRule = body('code')
+  .isString()
+  .withMessage(`Code must be ${RULES.OTP_LENGTH} digits`)
+  .bail()
   .trim()
   .matches(new RegExp(`^\\d{${RULES.OTP_LENGTH}}$`))
   .withMessage(`Code must be ${RULES.OTP_LENGTH} digits`);
