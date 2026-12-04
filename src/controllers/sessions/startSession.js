@@ -8,7 +8,7 @@ import {
   checkPracticeQuota,
   useCbtQuota,
 } from '../../services/quotaService.js';
-import { findRunningMock } from '../../services/sessionTimer.js';
+import { findRunningMock, refuseIfMockRunning } from '../../services/sessionTimer.js';
 import { buildSessionView } from '../../services/sessionView.js';
 import { startAssignmentSession } from '../../services/assignmentService.js';
 
@@ -33,6 +33,8 @@ export async function startSession(req, res) {
       data: { session: await buildSessionView(session) },
     });
   }
+
+  if (!isCbt) await refuseIfMockRunning(user._id);
 
   const exam = await Exam.findOne({ _id: exam_id, is_active: true });
   if (!exam) throw new AppError(404, 'EXAM_NOT_FOUND', 'This exam was not found');

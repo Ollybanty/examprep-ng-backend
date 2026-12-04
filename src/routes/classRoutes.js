@@ -1,5 +1,10 @@
 import { Router } from 'express';
-import { requireAuth, requireRole, requireApprovedTeacher } from '../middleware/auth.js';
+import {
+  requireAuth,
+  requireRole,
+  requireApprovedTeacher,
+  requireStudentOrApprovedTeacher,
+} from '../middleware/auth.js';
 import { ROLES } from '../utils/constants.js';
 import { validate } from '../middleware/validate.js';
 import { joinClassLimiter } from '../middleware/rateLimit.js';
@@ -32,7 +37,7 @@ router.post(
   validate,
   createClass,
 );
-router.get('/classes', requireAuth, requireRole(ROLES.TEACHER, ROLES.STUDENT), listMyClasses);
+router.get('/classes', requireAuth, requireStudentOrApprovedTeacher, listMyClasses);
 router.post(
   '/classes/join',
   requireAuth,
@@ -61,7 +66,7 @@ router.post(
 router.get(
   '/classes/:id/assignments',
   requireAuth,
-  requireRole(ROLES.TEACHER, ROLES.STUDENT),
+  requireStudentOrApprovedTeacher,
   listAssignmentsRules,
   validate,
   listAssignments,

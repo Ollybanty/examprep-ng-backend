@@ -1,5 +1,6 @@
 // to be handled by: Oladele Ogunyemi
 import { Session } from '../models/index.js';
+import { AppError } from '../utils/AppError.js';
 import { RULES, SESSION_MODES, SESSION_STATUS } from '../utils/constants.js';
 import { finishSession } from './sessionService.js';
 
@@ -41,4 +42,17 @@ export async function findRunningMock(userId) {
 
   const current = await autoSubmitIfExpired(running);
   return current.status === SESSION_STATUS.IN_PROGRESS ? current : null;
+}
+
+// Practice shows answers right after each question, and reviews show them all. During a
+// CBT mock or timed assignment the student could use either to look up the mock's answers,
+// so both wait until the mock is finished, like a real exam hall.
+export async function refuseIfMockRunning(userId) {
+  if (await findRunningMock(userId)) {
+    throw new AppError(
+      409,
+      'MOCK_IN_PROGRESS',
+      'Finish the mock you are taking first. Practice and reviews open again after it',
+    );
+  }
 }

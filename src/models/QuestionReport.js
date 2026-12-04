@@ -18,6 +18,7 @@ const questionReportSchema = new Schema(
 );
 
 questionReportSchema.index({ status: 1, created_at: 1 }); // the admin queue, oldest first
+questionReportSchema.index({ reporter: 1, created_at: -1 }); // the daily report limit
 questionReportSchema.index({ question: 1 });
 
 // One open report per student per question. Closed reports don't count, so they can report again.

@@ -37,6 +37,8 @@ const userSchema = new Schema(
     focus_mode_enabled: { type: Boolean, default: true }, // Focus Mode is on by default (PRD)
     is_active: { type: Boolean, default: true }, // admins can deactivate an account
     last_login_at: { type: Date, default: null },
+    // Set when the password is reset. requireAuth refuses tokens issued before it.
+    password_changed_at: { type: Date, default: null },
   },
   TIMESTAMPS,
 );
@@ -65,6 +67,7 @@ userSchema.pre('validate', function () {
 userSchema.set('toJSON', {
   transform: (doc, ret) => {
     delete ret.password_hash;
+    delete ret.password_changed_at;
     delete ret.__v;
     return ret;
   },

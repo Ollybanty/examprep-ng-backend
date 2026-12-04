@@ -8,12 +8,19 @@ import { signToken } from '../../utils/token.js';
 const invalidCredentials = () =>
   new AppError(401, 'INVALID_CREDENTIALS', 'Email or password is incorrect');
 
+// Made once at startup. An unknown email is still compared against this, so it takes as long
+// as a wrong password and the timing doesn't reveal which emails are registered.
+const DUMMY_HASH = bcrypt.hashSync('not-a-real-password', 10);
+
 // POST /api/v1/auth/login  (Public)
 export async function login(req, res) {
   const { email, password } = req.body;
 
   const user = await User.findOne({ email }).select('+password_hash');
-  if (!user) throw invalidCredentials();
+  if (!user) {
+    await bcrypt.compare(password, DUMMY_HASH);
+    throw invalidCredentials();
+  }
 
   const isMatch = await bcrypt.compare(password, user.password_hash);
   if (!isMatch) throw invalidCredentials();
