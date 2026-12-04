@@ -344,6 +344,21 @@ paths:
                 }
         '429': { $ref: '#/components/responses/TooManyRequests' }
 
+  /auth/logout:
+    post:
+      tags: [Auth]
+      summary: Log out this token
+      description: |
+        Only the token sent with this request stops working. Other devices stay logged in.
+        Clients should also delete the token they stored.
+      responses:
+        '200':
+          description: Logged out
+          content:
+            application/json:
+              example: { message: Logged out successfully }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+
   /auth/accept-admin-invite:
     post:
       tags: [Auth]

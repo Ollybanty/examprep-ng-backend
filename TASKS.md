@@ -38,6 +38,7 @@ The foundation is built. What's left is the features, split into **4 blocks**. E
 | `src/controllers/auth/forgotPassword.js`      | `POST /auth/forgot-password`                |
 | `src/controllers/auth/resetPassword.js`       | `POST /auth/reset-password`                 |
 | `src/controllers/auth/acceptAdminInvite.js`   | `POST /auth/accept-admin-invite`            |
+| `src/controllers/auth/logout.js`              | `POST /auth/logout`                         |
 | `src/controllers/users/getMe.js`              | `GET /users/me`                             |
 | `src/controllers/users/completeOnboarding.js` | `PATCH /users/me/onboarding`                |
 | `src/controllers/users/updateSettings.js`     | `PATCH /users/me/settings`                  |
