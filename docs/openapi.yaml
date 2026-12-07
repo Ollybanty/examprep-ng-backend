@@ -425,6 +425,41 @@ paths:
         '401': { $ref: '#/components/responses/Unauthenticated' }
         '403': { $ref: '#/components/responses/Forbidden' }
 
+  /users/me/usage:
+    get:
+      tags: [Profile]
+      summary: Today's practice and mock usage (students only)
+      description: |
+        How many practice questions the student answered today in each subject, and how many
+        mocks they started, against the free plan limits: 50 practice questions a day in each
+        subject and 1 mock a day. Lists every subject the student chose, plus any other subject
+        practised today. For Pro students `limit` and `remaining` are null, meaning unlimited.
+        Counts reset at midnight Lagos time (`resets_at`).
+      responses:
+        '200':
+          description: Today's usage
+          content:
+            application/json:
+              example:
+                data:
+                  day: '2026-12-07'
+                  resets_at: '2026-12-07T23:00:00.000Z'
+                  plan_tier: free
+                  practice:
+                    - subject_id: 6743a1f2c9e77b0012ab34cd
+                      subject_name: English Language
+                      answered: 0
+                      limit: 50
+                      remaining: 50
+                    - subject_id: 6743a1f2c9e77b0012ab34ce
+                      subject_name: Mathematics
+                      answered: 20
+                      limit: 50
+                      remaining: 30
+                  mocks: { started: 0, limit: 1, remaining: 1 }
+        '401': { $ref: '#/components/responses/Unauthenticated' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+
   /users/me/onboarding:
     patch:
       tags: [Profile]
@@ -801,13 +836,14 @@ paths:
       tags: [Sessions]
       summary: Start a practice session or a CBT mock
       description: |
-        **Practice:** pick how many questions (default 10, max 40) and optionally a topic, a year,
-        or your weak topics. Free students get at most what's left of today's 15 questions.
+        **Practice:** pick how many questions (default 10, max 50) and optionally a topic, a year,
+        or your weak topics. Free students get 50 questions a day in each subject, so a session
+        gets at most what's left of today's 50 in that subject.
         Practice can't start while a CBT mock or timed assignment is running
         (`409 MOCK_IN_PROGRESS`), since it shows answers as you go.
 
         **CBT:** always the exam's own length and time (JAMB 40 questions in 30 minutes,
-        WAEC 50 in 60). Free students get 1 mock a month. If a mock is already running,
+        WAEC 50 in 60). Free students get 1 mock a day, in any subject. If a mock is already running,
         this returns it (200) instead of starting another.
 
         **Class assignment:** send only `assignment_id`. The assignment sets the mode, exam,
@@ -835,7 +871,7 @@ paths:
                   {
                     type: integer,
                     minimum: 1,
-                    maximum: 40,
+                    maximum: 50,
                     default: 10,
                     description: Practice only,
                   }
@@ -873,7 +909,7 @@ paths:
                   error:
                     {
                       code: QUOTA_EXCEEDED,
-                      message: 'Free plan: 15 practice questions a day. Come back tomorrow or upgrade to Pro',
+                      message: 'Free plan: 50 practice questions a day in each subject. Practise another subject, come back tomorrow, or upgrade to Pro',
                     },
                 }
         '404':
@@ -1009,7 +1045,7 @@ paths:
                 }
         '401': { $ref: '#/components/responses/Unauthenticated' }
         '403':
-          description: Not a student, or no practice questions left today
+          description: Not a student, or no practice questions left today in this subject
           content:
             application/json:
               example:
@@ -1017,7 +1053,7 @@ paths:
                   error:
                     {
                       code: QUOTA_EXCEEDED,
-                      message: 'Free plan: 15 practice questions a day. Come back tomorrow or upgrade to Pro',
+                      message: 'Free plan: 50 practice questions a day in each subject. Practise another subject, come back tomorrow, or upgrade to Pro',
                     },
                 }
         '404':

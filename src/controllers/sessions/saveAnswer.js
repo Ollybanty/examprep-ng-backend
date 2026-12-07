@@ -83,11 +83,11 @@ export async function saveAnswer(req, res) {
       throw err;
     }
 
-    // If no practice questions are left today, take the answer back.
+    // If none are left today in this subject, take the answer back.
     // Class assignments don't use the quota.
     if (!session.assignment) {
       try {
-        await usePracticeQuestion(req.user);
+        await usePracticeQuestion(req.user, session.subject);
       } catch (err) {
         await answer.deleteOne();
         throw err;

@@ -87,9 +87,9 @@ export async function startSession(req, res) {
 
     if (year) match.year = year;
 
-    // A free student with 4 questions left today gets 4, even if they asked for 10
-    await checkPracticeQuota(user);
-    const remaining = await getPracticeRemaining(user);
+    // A free student with 4 left today in this subject gets 4, even if they asked for 10
+    await checkPracticeQuota(user, subject._id);
+    const remaining = await getPracticeRemaining(user, subject._id);
     count = Math.min(question_count ?? RULES.PRACTICE_DEFAULT_QUESTIONS, remaining);
   }
 
