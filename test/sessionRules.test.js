@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { calculateScore } from '../src/services/scoringService.js';
 import { calculateWeightedAccuracy, classifyMastery } from '../src/services/masteryService.js';
-import { getPeriodKeys } from '../src/services/quotaService.js';
+import { getDayKey, nextResetTime } from '../src/services/quotaService.js';
 import { isExpired, secondsRemaining } from '../src/services/sessionTimer.js';
 
 // ---------- Scoring: +1 correct, 0 wrong or skipped ----------
@@ -56,20 +56,17 @@ test('mastery: 5 or more answers are classified at the 60 and 80 boundaries', ()
   assert.equal(classifyMastery(5, 80), 'strong');
 });
 
-// ---------- Quota: days and months in Lagos time ----------
+// ---------- Quota: days in Lagos time ----------
 
 test('quota: the day changes at midnight Lagos time, not midnight UTC', () => {
   // Lagos is UTC+1, so 22:59 UTC is 23:59 in Lagos (still the 23rd)
-  assert.equal(getPeriodKeys(new Date('2026-11-23T22:59:59Z')).dayKey, '2026-11-23');
+  assert.equal(getDayKey(new Date('2026-11-23T22:59:59Z')), '2026-11-23');
   // and 23:00 UTC is already midnight on the 24th in Lagos
-  assert.equal(getPeriodKeys(new Date('2026-11-23T23:00:00Z')).dayKey, '2026-11-24');
+  assert.equal(getDayKey(new Date('2026-11-23T23:00:00Z')), '2026-11-24');
 });
 
-test('quota: the month changes at midnight Lagos time too', () => {
-  assert.deepEqual(getPeriodKeys(new Date('2026-11-30T23:30:00Z')), {
-    dayKey: '2026-12-01',
-    monthKey: '2026-12',
-  });
+test('quota: a new month starts a new day like any other', () => {
+  assert.equal(getDayKey(new Date('2026-11-30T23:30:00Z')), '2026-12-01');
 });
 
 // ---------- CBT timer ----------
@@ -98,4 +95,9 @@ test('timer: practice sessions never expire', () => {
 test('timer: seconds remaining counts down and stops at 0', () => {
   assert.equal(secondsRemaining(cbt(END), new Date('2026-11-24T10:00:00Z')), 1800); // 30 minutes
   assert.equal(secondsRemaining(cbt(END), new Date('2026-11-24T10:45:00Z')), 0);
+});
+
+test('quota: limits reset at the next midnight in Lagos (23:00 UTC)', () => {
+  assert.equal(nextResetTime('2026-12-07').toISOString(), '2026-12-07T23:00:00.000Z');
+  assert.equal(nextResetTime('2026-12-31').toISOString(), '2026-12-31T23:00:00.000Z');
 });

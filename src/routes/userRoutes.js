@@ -6,10 +6,12 @@ import { onboardingRules, settingsRules } from '../validators/userValidators.js'
 import { getMe } from '../controllers/users/getMe.js';
 import { completeOnboarding } from '../controllers/users/completeOnboarding.js';
 import { updateSettings } from '../controllers/users/updateSettings.js';
+import { getUsage } from '../controllers/users/getUsage.js';
 
 const router = Router();
 
 router.get('/users/me', requireAuth, getMe);
+router.get('/users/me/usage', requireAuth, requireRole(ROLES.STUDENT), getUsage);
 router.patch(
   '/users/me/onboarding',
   requireAuth,
