@@ -34,8 +34,22 @@ export async function createOtp(userId, purpose) {
 
 // Checks the code and deletes it once it's used. Throws an error if it's wrong or expired
 export async function verifyOtpCode(userId, purpose, code) {
-  const otp = await Otp.findOne({ user: userId, purpose, expires_at: { $gt: new Date() } });
+  const live = { user: userId, purpose, expires_at: { $gt: new Date() } };
+
+  // Use up one attempt BEFORE checking the code, in one database step.
+  // The old way (read attempts, add 1, save) let 20 guesses sent at the same moment all read
+  // the same count, so the 5 attempt limit never kicked in. $inc with attempts < 5 in the
+  // filter can't be raced: once 5 attempts are used, this finds nothing.
+  const otp = await Otp.findOneAndUpdate(
+    { ...live, attempts: { $lt: RULES.OTP_MAX_ATTEMPTS } },
+    { $inc: { attempts: 1 } },
+    { new: true },
+  );
+
   if (!otp) {
+    // Either there's no live code, or its attempts are all used up
+    const usedUp = await Otp.findOneAndDelete(live);
+    if (usedUp) throw tooManyAttempts();
     throw new AppError(
       400,
       'OTP_EXPIRED',
@@ -45,22 +59,25 @@ export async function verifyOtpCode(userId, purpose, code) {
 
   const isMatch = await bcrypt.compare(code, otp.code_hash);
   if (!isMatch) {
-    otp.attempts += 1;
     const attemptsLeft = RULES.OTP_MAX_ATTEMPTS - otp.attempts;
-
     if (attemptsLeft <= 0) {
-      await otp.deleteOne();
-      throw new AppError(
-        429,
-        'OTP_TOO_MANY_ATTEMPTS',
-        'Too many wrong codes. Kindly request a new one',
-      );
+      await Otp.deleteOne({ _id: otp._id });
+      throw tooManyAttempts();
     }
-
-    await otp.save();
     throw new AppError(400, 'OTP_INVALID', `Incorrect code. ${attemptsLeft} attempt(s) left`);
   }
 
-  // Each code works only once
-  await otp.deleteOne();
+  // Each code works only once. If two requests with the right code arrive together,
+  // only the one that actually deletes it gets through.
+  const { deletedCount } = await Otp.deleteOne({ _id: otp._id });
+  if (deletedCount === 0) {
+    throw new AppError(
+      400,
+      'OTP_EXPIRED',
+      'This code has expired or was not found. Kindly request a new one',
+    );
+  }
 }
+
+const tooManyAttempts = () =>
+  new AppError(429, 'OTP_TOO_MANY_ATTEMPTS', 'Too many wrong codes. Kindly request a new one');

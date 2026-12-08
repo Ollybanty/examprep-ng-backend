@@ -37,8 +37,9 @@ export async function startAssignmentSession(user, assignmentId) {
 
   const isCbt = assignment.mode === SESSION_MODES.CBT;
 
-  // One running mock per student, and a timed assignment counts as one
-  if (isCbt && (await findRunningMock(user._id))) {
+  // One running mock per student, and a timed assignment counts as one.
+  // A practice assignment waits too, since practice shows answers as you go.
+  if (await findRunningMock(user._id)) {
     throw new AppError(
       409,
       'MOCK_IN_PROGRESS',

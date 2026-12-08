@@ -23,6 +23,8 @@ export async function resetPassword(req, res) {
   await verifyOtpCode(user._id, OTP_PURPOSES.RESET_PASSWORD, code);
 
   user.password_hash = await bcrypt.hash(new_password, 10);
+  // Logs out every device: requireAuth refuses tokens issued before this moment
+  user.password_changed_at = new Date();
   // Using the code proves they own the email, so an unverified account can log in after this
   user.is_verified = true;
   await user.save();

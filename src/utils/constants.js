@@ -90,10 +90,12 @@ export const RULES = {
   CLASS_WEAK_TOPICS_MAX: 5, // topics shown in a teacher's class results
   ANALYTICS_DEFAULT_DAYS: 7, // the admin dashboard's default period
   ANALYTICS_MAX_DAYS: 90,
-  FREE_PRACTICE_PER_DAY: 15,
-  FREE_CBT_PER_MONTH: 1,
+  FREE_PRACTICE_PER_SUBJECT_PER_DAY: 50,
+  FREE_CBT_PER_DAY: 1,
+  // Each report hides a question for everyone until an admin looks, so one student can't hide a whole subject
+  REPORTS_PER_DAY: 10,
   PRACTICE_DEFAULT_QUESTIONS: 10, // when the student doesn't say how many
-  PRACTICE_MAX_QUESTIONS: 40,
+  PRACTICE_MAX_QUESTIONS: 50,
   QUOTA_TIMEZONE: 'Africa/Lagos', // quotas reset at midnight Lagos time (DEC 05)
   JOIN_CODE_LENGTH: 6,
   ASSIGNMENT_MAX_QUESTIONS: 100,

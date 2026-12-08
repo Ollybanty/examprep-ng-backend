@@ -3,7 +3,11 @@ import { Session, Question, Answer } from '../../models/index.js';
 import { AppError } from '../../utils/AppError.js';
 import { RULES, SESSION_MODES, SESSION_STATUS } from '../../utils/constants.js';
 import { usePracticeQuestion } from '../../services/quotaService.js';
-import { isExpired, autoSubmitIfExpired } from '../../services/sessionTimer.js';
+import {
+  isExpired,
+  autoSubmitIfExpired,
+  refuseIfMockRunning,
+} from '../../services/sessionTimer.js';
 
 // PATCH /api/v1/sessions/:id/answer  (Students, own sessions only)
 // Practice answers are final and get feedback at once. CBT answers can change until time is up.
@@ -57,6 +61,8 @@ export async function saveAnswer(req, res) {
     if (!selected_option) {
       throw new AppError(400, 'ANSWER_REQUIRED', 'Choose an option to answer this question');
     }
+    // This reply shows the answer, so not while a mock is running (practice started earlier)
+    await refuseIfMockRunning(req.user._id);
 
     // create, not update, so the unique index stops a second answer to the same question
     let answer;
@@ -77,11 +83,11 @@ export async function saveAnswer(req, res) {
       throw err;
     }
 
-    // If no practice questions are left today, take the answer back.
+    // If none are left today in this subject, take the answer back.
     // Class assignments don't use the quota.
     if (!session.assignment) {
       try {
-        await usePracticeQuestion(req.user);
+        await usePracticeQuestion(req.user, session.subject);
       } catch (err) {
         await answer.deleteOne();
         throw err;

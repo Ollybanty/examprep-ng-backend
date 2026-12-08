@@ -2,6 +2,7 @@
 import { matchedData } from 'express-validator';
 import { Class, ClassMember } from '../../models/index.js';
 import { AppError } from '../../utils/AppError.js';
+import { TEACHER_STATUS } from '../../utils/constants.js';
 
 // POST /api/v1/classes/join  (Students)
 export async function joinClass(req, res) {
@@ -10,8 +11,12 @@ export async function joinClass(req, res) {
   // A wrong code and a closed class get the same reply, so codes can't be probed
   const found = await Class.findOne({ join_code, is_active: true })
     .populate('subject', 'name code')
-    .populate('teacher', 'full_name');
-  if (!found) {
+    .populate('teacher', 'full_name teacher_status is_active');
+
+  // A class whose teacher was rejected or disabled gets the same reply as a wrong code
+  const teacherOk =
+    found?.teacher?.is_active && found.teacher.teacher_status === TEACHER_STATUS.APPROVED;
+  if (!found || !teacherOk) {
     throw new AppError(
       404,
       'INVALID_JOIN_CODE',
@@ -36,7 +41,7 @@ export async function joinClass(req, res) {
         _id: found._id,
         name: found.name,
         subject: found.subject,
-        teacher: found.teacher,
+        teacher: { _id: found.teacher._id, full_name: found.teacher.full_name },
       },
       joined_at: member.joined_at,
     },
