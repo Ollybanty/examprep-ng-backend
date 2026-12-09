@@ -428,13 +428,26 @@ paths:
   /users/me/usage:
     get:
       tags: [Profile]
-      summary: Today's practice and mock usage (students only)
+      summary: Today's practice and mock usage in one exam (students only)
       description: |
-        How many practice questions the student answered today in each subject, and how many
-        mocks they started, against the free plan limits: 50 practice questions a day in each
-        subject and 1 mock a day. Lists every subject the student chose, plus any other subject
-        practised today. For Pro students `limit` and `remaining` are null, meaning unlimited.
-        Counts reset at midnight Lagos time (`resets_at`).
+        Free plan limits are counted for each exam and subject: 50 practice questions and 1 mock
+        a day. JAMB English and WAEC English are separate. This shows one exam, `exam_id` or the
+        student's target exam if it's left out.
+
+        `practice` lists every subject the student chose that the exam offers, plus any other
+        subject used today in it. Each one has its practice count and its `mock` count.
+        `mocks.started` is every mock started today in this exam. `mocks.limit` is the number of
+        chosen subjects (one mock each), and `mocks.remaining` is how many of them still have
+        their mock left. When it reaches 0 the student has done a mock in all their subjects today.
+
+        For Pro students `limit` and `remaining` are null, meaning unlimited. Counts reset at
+        midnight Lagos time (`resets_at`).
+      parameters:
+        - in: query
+          name: exam_id
+          required: false
+          schema: { $ref: '#/components/schemas/ObjectId' }
+          description: Leave out for the student's target exam
       responses:
         '200':
           description: Today's usage
@@ -445,18 +458,26 @@ paths:
                   day: '2026-12-07'
                   resets_at: '2026-12-07T23:00:00.000Z'
                   plan_tier: free
+                  exam_id: 6743a1f2c9e77b0012ab34aa
                   practice:
                     - subject_id: 6743a1f2c9e77b0012ab34cd
                       subject_name: English Language
                       answered: 0
                       limit: 50
                       remaining: 50
+                      mock: { started: 1, limit: 1, remaining: 0 }
                     - subject_id: 6743a1f2c9e77b0012ab34ce
                       subject_name: Mathematics
                       answered: 20
                       limit: 50
                       remaining: 30
-                  mocks: { started: 0, limit: 1, remaining: 1 }
+                      mock: { started: 0, limit: 1, remaining: 1 }
+                  mocks: { started: 1, limit: 4, remaining: 3 }
+        '400':
+          description: exam_id is not a valid id
+          content:
+            application/json:
+              example: { error: { code: VALIDATION_ERROR, message: Choose a valid exam } }
         '401': { $ref: '#/components/responses/Unauthenticated' }
         '403': { $ref: '#/components/responses/Forbidden' }
 
@@ -837,14 +858,17 @@ paths:
       summary: Start a practice session or a CBT mock
       description: |
         **Practice:** pick how many questions (default 10, max 50) and optionally a topic, a year,
-        or your weak topics. Free students get 50 questions a day in each subject, so a session
-        gets at most what's left of today's 50 in that subject.
+        or your weak topics. Free students get 50 questions a day in each exam and subject, so a
+        session gets at most what's left of today's 50 there. JAMB English and WAEC English are
+        counted separately.
         Practice can't start while a CBT mock or timed assignment is running
         (`409 MOCK_IN_PROGRESS`), since it shows answers as you go.
 
         **CBT:** always the exam's own length and time (JAMB 40 questions in 30 minutes,
-        WAEC 50 in 60). Free students get 1 mock a day, in any subject. If a mock is already running,
-        this returns it (200) instead of starting another.
+        WAEC 50 in 60). Free students get 1 mock a day in each exam and subject, so a mock in
+        English still leaves Mathematics and the rest. Once every chosen subject has had its
+        mock, the 403 message says so. If a mock is already running, this returns it (200)
+        instead of starting another.
 
         **Class assignment:** send only `assignment_id`. The assignment sets the mode, exam,
         subject and questions (the same set, in the same order, for every student). It doesn't
