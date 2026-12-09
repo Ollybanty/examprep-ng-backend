@@ -1,4 +1,4 @@
-import { body } from 'express-validator';
+import { body, query } from 'express-validator';
 import { RULES } from '../utils/constants.js';
 
 export const onboardingRules = [
@@ -19,4 +19,8 @@ export const settingsRules = [
     .optional()
     .isBoolean({ strict: true })
     .withMessage('focus_mode_enabled must be true or false'),
+];
+
+export const usageRules = [
+  query('exam_id').optional().isMongoId().withMessage('Choose a valid exam'),
 ];

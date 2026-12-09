@@ -87,7 +87,7 @@ export async function saveAnswer(req, res) {
     // Class assignments don't use the quota.
     if (!session.assignment) {
       try {
-        await usePracticeQuestion(req.user, session.subject);
+        await usePracticeQuestion(req.user, session.exam, session.subject);
       } catch (err) {
         await answer.deleteOne();
         throw err;

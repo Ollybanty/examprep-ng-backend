@@ -87,9 +87,9 @@ export async function startSession(req, res) {
 
     if (year) match.year = year;
 
-    // A free student with 4 left today in this subject gets 4, even if they asked for 10
-    await checkPracticeQuota(user, subject._id);
-    const remaining = await getPracticeRemaining(user, subject._id);
+    // A free student with 4 left today gets 4, even if they asked for 10
+    await checkPracticeQuota(user, exam._id, subject._id);
+    const remaining = await getPracticeRemaining(user, exam._id, subject._id);
     count = Math.min(question_count ?? RULES.PRACTICE_DEFAULT_QUESTIONS, remaining);
   }
 
@@ -117,9 +117,9 @@ export async function startSession(req, res) {
 
   if (isCbt) {
     try {
-      await useCbtQuota(user);
+      await useCbtQuota(user, exam, subject);
     } catch (err) {
-      // A double tap: the first tap used this month's mock, so return that mock
+      // A double tap: the first tap used today's mock, so return that mock
       const running = await findRunningMock(user._id);
       if (running) return sendRunningMock(res, running);
       throw err;
