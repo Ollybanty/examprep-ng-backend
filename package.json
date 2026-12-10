@@ -15,7 +15,8 @@
     "seed:dev-questions": "node scripts/seedDevQuestions.js",
     "preview:emails": "node scripts/previewEmails.js",
     "questions:generate": "node scripts/generateQuestions.js",
-    "seed:questions": "node scripts/seedQuestions.js"
+    "seed:questions": "node scripts/seedQuestions.js",
+    "focus-mode:off": "node scripts/focusModeOff.js"
   },
   "keywords": [],
   "author": "",
