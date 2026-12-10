@@ -34,7 +34,8 @@ const userSchema = new Schema(
 
     plan_tier: { type: String, enum: Object.values(PLAN_TIERS), default: PLAN_TIERS.FREE },
     is_verified: { type: Boolean, default: false },
-    focus_mode_enabled: { type: Boolean, default: true }, // Focus Mode is on by default (PRD)
+    // Off until the student turns it on themselves (the team changed this from the PRD default)
+    focus_mode_enabled: { type: Boolean, default: false },
     // When the user finished or skipped the first time tour. Null means show it.
     tour_seen: {
       web: { type: Date, default: null },

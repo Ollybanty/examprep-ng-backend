@@ -2699,7 +2699,7 @@ components:
               - $ref: '#/components/schemas/NameAndCode'
         plan_tier: { type: string, enum: [free, pro] }
         is_verified: { type: boolean }
-        focus_mode_enabled: { type: boolean }
+        focus_mode_enabled: { type: boolean, description: Off for new accounts until the student turns it on }
         tour_seen:
           type: object
           description: When the first time tour was finished or skipped. Null means the app should show it.
