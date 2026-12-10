@@ -540,6 +540,11 @@ paths:
               type: object
               properties:
                 focus_mode_enabled: { type: boolean, example: false }
+                tour_seen:
+                  type: string
+                  enum: [web, mobile]
+                  example: web
+                  description: Marks that tour as taken. The server saves the time in user.tour_seen.
       responses:
         '200':
           description: Saved
@@ -2695,6 +2700,12 @@ components:
         plan_tier: { type: string, enum: [free, pro] }
         is_verified: { type: boolean }
         focus_mode_enabled: { type: boolean }
+        tour_seen:
+          type: object
+          description: When the first time tour was finished or skipped. Null means the app should show it.
+          properties:
+            web: { type: string, format: date-time, nullable: true }
+            mobile: { type: string, format: date-time, nullable: true }
         is_active: { type: boolean }
         last_login_at: { type: string, format: date-time, nullable: true }
         created_at: { type: string, format: date-time }
