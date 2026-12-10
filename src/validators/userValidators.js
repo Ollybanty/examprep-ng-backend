@@ -1,5 +1,5 @@
 import { body, query } from 'express-validator';
-import { RULES } from '../utils/constants.js';
+import { RULES, TOUR_PLATFORMS } from '../utils/constants.js';
 
 export const onboardingRules = [
   // Checking the id format here stops Mongoose from throwing a 500 on values like "abc"
@@ -19,6 +19,10 @@ export const settingsRules = [
     .optional()
     .isBoolean({ strict: true })
     .withMessage('focus_mode_enabled must be true or false'),
+  body('tour_seen')
+    .optional()
+    .isIn(TOUR_PLATFORMS)
+    .withMessage(`tour_seen must be one of: ${TOUR_PLATFORMS.join(', ')}`),
 ];
 
 export const usageRules = [

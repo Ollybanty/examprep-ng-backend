@@ -40,6 +40,10 @@ export const QUESTION_SOURCES = {
 
 export const OPTION_LABELS = ['A', 'B', 'C', 'D'];
 
+// Where a user can take the app tour. The web and mobile tours are tracked apart
+// because the two apps are laid out differently.
+export const TOUR_PLATFORMS = ['web', 'mobile'];
+
 export const SESSION_MODES = {
   PRACTICE: 'practice',
   CBT: 'cbt',
